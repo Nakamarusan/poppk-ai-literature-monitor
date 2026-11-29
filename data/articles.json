@@ -1,6 +1,87 @@
 {
   "articles": [
     {
+      "abstract": "Dalbavancin is a long-acting lipoglycopeptide increasingly used off-label for complex Gram-positive infections requiring prolonged therapy. Its extended half-life enables simplified regimens, but interindividual pharmacokinetic variability and pathogen MIC heterogeneity complicate dosing. We developed and externally validated machine learning (ML) models to predict whether dalbavancin plasma concentrations remain above predefined pharmacokinetic/pharmacodynamic targets after two standard 1,500 mg doses (day 1/day 8 or day 1/day 15). Predictions were binary (adequate vs subtherapeutic concentration), directly reflecting the clinical decision to readminister a 1,500 mg dose. Models were trained on simulated PK profiles from a published population PK (popPK) model and evaluated in three independent settings: (i) simulated validation data sets from two alternative published popPK models, (ii) a real-world cohort from Limoges University Hospital ( n = 31), and (iii) a secondary cohort from Nantes University Hospital ( n = 7). Input features included age, body weight, creatinine clearance, MIC, and a single plasma concentration obtained before the second dose. Support vector machine models achieved high accuracy (>88%) and sensitivity (>90%) across testing sets and clinical validation cohorts. In clinical data sets, no false negatives were observed (limited by sample size), with overall accuracy approaching 95%. Compared with maximum a posteriori Bayesian estimation, ML achieved higher accuracy and sensitivity across validation cohorts, particularly by reducing false negatives. Predictions remained reliable through week 8, the clinically relevant exposure window. This ML-based approach enables early individualized redosing decisions using minimal clinical inputs. By complementing Bayesian forecasting and reducing reliance on serial sampling, it represents a pragmatic strategy to support model-informed precision dosing of dalbavancin.",
+      "authors": [
+        "Sayadi H",
+        "Gregoire M",
+        "Fromage Y",
+        "Ksentini M",
+        "Labriffe M",
+        "Monchaud C",
+        "Codde C",
+        "Faucher J-F",
+        "Boutoille D",
+        "Marquet P",
+        "Woillard J-B"
+      ],
+      "doi": "10.1128/aac.01363-25",
+      "evidence": {
+        "abstract_terms": {
+          "ai": [
+            "machine learning"
+          ],
+          "method": [
+            "estimation",
+            "validation"
+          ],
+          "pk": [
+            "poppk",
+            "model informed precision dosing"
+          ]
+        },
+        "basis": "abstract-only",
+        "terms": {
+          "ai": [
+            "machine learning"
+          ],
+          "method": [
+            "estimation",
+            "validation"
+          ],
+          "pk": [
+            "poppk",
+            "model informed precision dosing"
+          ]
+        },
+        "title_terms": {
+          "ai": [
+            "machine learning"
+          ],
+          "method": [],
+          "pk": []
+        }
+      },
+      "id": "doi:10.1128/aac.01363-25",
+      "publication_date": "2025-12-10",
+      "reported_at": "2026-11-29 11:46 JST",
+      "score": {
+        "components": {
+          "ai": 30,
+          "intersection": 0,
+          "method": 10,
+          "pk": 10,
+          "total": 50
+        },
+        "priority": "Medium",
+        "total": 50
+      },
+      "selection_type": "historical",
+      "sources": [
+        "Europe PMC"
+      ],
+      "summary": {
+        "contribution": "We developed and externally validated machine learning (ML) models to predict whether dalbavancin plasma concentrations remain above predefined pharmacokinetic/pharmacodynamic targets after two standard 1,500 mg doses (day 1/day 8 or day 1/day 15).",
+        "new_capability": "This ML-based approach enables early individualized redosing decisions using minimal clinical inputs.",
+        "prior_limitation": "Its extended half-life enables simplified regimens, but interindividual pharmacokinetic variability and pathogen MIC heterogeneity complicate dosing.",
+        "significance": "By complementing Bayesian forecasting and reducing reliance on serial sampling, it represents a pragmatic strategy to support model-informed precision dosing of dalbavancin.",
+        "source": "Abstract-only extractive summary"
+      },
+      "title": "Predicting prolonged dalbavancin exposure using machine learning: a validated strategy for individualized redosing.",
+      "url": "https://europepmc.org/article/MED/41369581",
+      "venue": "Antimicrobial agents and chemotherapy"
+    },
+    {
       "abstract": "Introduction Valganciclovir, a prodrug of ganciclovir (GCV), is used to prevent cytomegalovirus infection after transplantation, with doses adjusted based on creatinine clearance (CrCL) to target GCV AUC0-24 h of 40-60 mg*h/L. This sometimes leads to overexposure or underexposure. This study aimed to train, test and validate machine learning (ML) algorithms for accurate GCV AUC0-24 h estimation in solid organ transplantation. Methods We simulated patients for different dosing regimen (900 mg/24 h, 450 mg/24 h, 450 mg/48 h, 450 mg/72 h) using two literature population pharmacokinetic models, allocating 75% for training and 25% for testing. Simulations from two other literature models and real patients provided validation datasets. Three independent sets of ML algorithms were created for each regimen, incorporating CrCL and 2 or 3 concentrations. We evaluated their performance on testing and validation datasets and compared them with MAP-BE. Results XGBoost using 3 concentrations generated the most accurate predictions. In testing dataset, they exhibited a relative bias of -0.02 to 1.5% and a relative RMSE of 2.6 to 8.5%. In the validation dataset, a relative bias of 1.5 to 5.8% and 8.9 to 16.5%, and a relative RMSE of 8.5 to 9.6% and 10.7% to 19.7% were observed depending on the model used. XGBoost algorithms outperformed or matched MAP-BE, showing enhanced generalization and robustness in their estimates. When applied to real patients' data, algorithms using 2 concentrations showed relative bias of 1.26% and relative RMSE of 12.68%. Conclusions XGBoost ML models accurately estimated GCV AUC0-24 h from limited samples and CrCL, providing a strategy for optimized therapeutic drug monitoring.",
       "authors": [
         "Sayadi H",
@@ -7772,24 +7853,24 @@
       "venue": "Europe PMC"
     }
   ],
-  "last_scan_at": "2026-11-28 12:41 JST",
+  "last_scan_at": "2026-11-29 11:46 JST",
   "run_status": {
     "archive": {
-      "cached_candidates_before": 27,
+      "cached_candidates_before": 26,
       "completed_windows": 2,
-      "eligible_candidates": 27,
+      "eligible_candidates": 26,
       "exhausted": false,
       "note": "Screening counts are per retrieved page; a record can recur across queries or split windows.",
-      "pending_windows": 929,
+      "pending_windows": 948,
       "repeated_pages": 0,
       "requests": 0,
       "screening": {},
       "split_windows": 0
     },
-    "checked_at": "2026-11-28 12:41 JST",
+    "checked_at": "2026-11-29 11:46 JST",
     "delivery_status": "sent",
     "notification_urls": [
-      "https://github.com/Nakamarusan/poppk-ai-literature-monitor/issues/112"
+      "https://github.com/Nakamarusan/poppk-ai-literature-monitor/issues/113"
     ],
     "recent_coverage": {
       "Crossref": {
@@ -7809,13 +7890,13 @@
       }
     },
     "recent_screening": {
-      "already_reported": 3,
-      "duplicates": 2459,
-      "excluded_publication_type": 152,
+      "already_reported": 2,
+      "duplicates": 2465,
+      "excluded_publication_type": 145,
       "missing_ai_evidence": 11,
-      "missing_pk_evidence": 2533,
+      "missing_pk_evidence": 2535,
       "retrieved": 5158,
-      "unique": 2699
+      "unique": 2693
     },
     "selected_count": 1,
     "selection_status": "selected",

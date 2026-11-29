@@ -1,23 +1,23 @@
 {
-  "last_delivery_date_jst": "2026-11-28",
-  "last_notification_url": "https://github.com/Nakamarusan/poppk-ai-literature-monitor/issues/112",
+  "last_delivery_date_jst": "2026-11-29",
+  "last_notification_url": "https://github.com/Nakamarusan/poppk-ai-literature-monitor/issues/113",
   "last_run": {
     "archive": {
-      "cached_candidates_before": 27,
+      "cached_candidates_before": 26,
       "completed_windows": 2,
-      "eligible_candidates": 27,
+      "eligible_candidates": 26,
       "exhausted": false,
       "note": "Screening counts are per retrieved page; a record can recur across queries or split windows.",
-      "pending_windows": 929,
+      "pending_windows": 948,
       "repeated_pages": 0,
       "requests": 0,
       "screening": {},
       "split_windows": 0
     },
-    "checked_at": "2026-11-28 12:41 JST",
+    "checked_at": "2026-11-29 11:46 JST",
     "delivery_status": "sent",
     "notification_urls": [
-      "https://github.com/Nakamarusan/poppk-ai-literature-monitor/issues/112"
+      "https://github.com/Nakamarusan/poppk-ai-literature-monitor/issues/113"
     ],
     "recent_coverage": {
       "Crossref": {
@@ -37,13 +37,13 @@
       }
     },
     "recent_screening": {
-      "already_reported": 3,
-      "duplicates": 2459,
-      "excluded_publication_type": 152,
+      "already_reported": 2,
+      "duplicates": 2465,
+      "excluded_publication_type": 145,
       "missing_ai_evidence": 11,
-      "missing_pk_evidence": 2533,
+      "missing_pk_evidence": 2535,
       "retrieved": 5158,
-      "unique": 2699
+      "unique": 2693
     },
     "selected_count": 1,
     "selection_status": "selected",
@@ -51,8 +51,8 @@
     "source_status": "ok",
     "warnings": {}
   },
-  "last_selection_date_jst": "2026-11-28",
-  "last_success_utc": "2026-11-28T03:41:05.586463+00:00",
+  "last_selection_date_jst": "2026-11-29",
+  "last_success_utc": "2026-11-29T02:46:04.644663+00:00",
   "pending_notifications": [],
   "schema_version": 1,
   "seen": {
@@ -354,6 +354,12 @@
       "selected_at": "2026-10-15T00:15:07.112834+00:00",
       "selection_type": "new",
       "title": "A machine learning framework for precision dosing of daptomycin across diverse disease states"
+    },
+    "doi:10.1128/aac.01363-25": {
+      "doi": "10.1128/aac.01363-25",
+      "selected_at": "2026-11-29T02:46:04.644663+00:00",
+      "selection_type": "historical",
+      "title": "Predicting prolonged dalbavancin exposure using machine learning: a validated strategy for individualized redosing."
     },
     "doi:10.1177/00368504261486163": {
       "doi": "10.1177/00368504261486163",
@@ -862,6 +868,12 @@
       "selected_at": "2026-11-01T00:36:52.833971+00:00",
       "selection_type": "historical",
       "title": "Artificial intelligence coupled to pharmacometrics modelling to tailor malaria and tuberculosis treatment in Africa."
+    },
+    "source:europe pmc:med:41369581": {
+      "doi": "10.1128/aac.01363-25",
+      "selected_at": "2026-11-29T02:46:04.644663+00:00",
+      "selection_type": "historical",
+      "title": "Predicting prolonged dalbavancin exposure using machine learning: a validated strategy for individualized redosing."
     },
     "source:europe pmc:med:41521293": {
       "doi": "10.1186/s13321-026-01152-2",
@@ -1402,6 +1414,12 @@
       "selection_type": "historical",
       "title": "Raltegravir Plasma Exposure: A Machine Learning-Based Model for its Prediction Using Limited Sampling Strategy."
     },
+    "title:2c6f33883871fabf4f8e63ce": {
+      "doi": "10.1128/aac.01363-25",
+      "selected_at": "2026-11-29T02:46:04.644663+00:00",
+      "selection_type": "historical",
+      "title": "Predicting prolonged dalbavancin exposure using machine learning: a validated strategy for individualized redosing."
+    },
     "title:303f9ae91ede682fab2a0339": {
       "doi": "10.1002/psp4.70147",
       "selected_at": "2026-10-13T02:48:06.795623+00:00",
@@ -1864,22 +1882,22 @@
     }
   },
   "source_attempt_dates": {
-    "arxiv": "2026-11-28"
+    "arxiv": "2026-11-29"
   },
   "source_health": {
     "arxiv": {
-      "last_attempt_utc": "2026-11-28T03:41:05.586463+00:00",
+      "last_attempt_utc": "2026-11-29T02:46:04.644663+00:00",
       "records": 1,
       "status": "ok"
     },
     "crossref": {
-      "last_attempt_utc": "2026-11-28T03:41:05.586463+00:00",
-      "records": 5154,
+      "last_attempt_utc": "2026-11-29T02:46:04.644663+00:00",
+      "records": 5156,
       "status": "ok"
     },
     "europe_pmc": {
-      "last_attempt_utc": "2026-11-28T03:41:05.586463+00:00",
-      "records": 3,
+      "last_attempt_utc": "2026-11-29T02:46:04.644663+00:00",
+      "records": 1,
       "status": "ok"
     }
   }

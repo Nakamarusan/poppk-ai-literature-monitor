@@ -1,14 +1,14 @@
 {
   "completed_windows": 2,
   "cycle_started": "2026-10-01",
-  "last_check": "2026-11-28",
+  "last_check": "2026-11-29",
   "last_run": {
-    "cached_candidates_before": 27,
+    "cached_candidates_before": 26,
     "completed_windows": 2,
-    "eligible_candidates": 27,
+    "eligible_candidates": 26,
     "exhausted": false,
     "note": "Screening counts are per retrieved page; a record can recur across queries or split windows.",
-    "pending_windows": 929,
+    "pending_windows": 948,
     "repeated_pages": 0,
     "requests": 0,
     "screening": {},
@@ -6517,6 +6517,139 @@
       "since": "2026-11-28",
       "source": "crossref",
       "until": "2026-11-28"
+    },
+    {
+      "content_type": "",
+      "query": "",
+      "since": "2026-11-29",
+      "source": "europe_pmc",
+      "until": "2026-11-29"
+    },
+    {
+      "content_type": "journal-article",
+      "query": "population pharmacokinetic machine learning",
+      "since": "2026-11-29",
+      "source": "crossref",
+      "until": "2026-11-29"
+    },
+    {
+      "content_type": "posted-content",
+      "query": "population pharmacokinetic machine learning",
+      "since": "2026-11-29",
+      "source": "crossref",
+      "until": "2026-11-29"
+    },
+    {
+      "content_type": "journal-article",
+      "query": "population pharmacokinetics artificial intelligence",
+      "since": "2026-11-29",
+      "source": "crossref",
+      "until": "2026-11-29"
+    },
+    {
+      "content_type": "posted-content",
+      "query": "population pharmacokinetics artificial intelligence",
+      "since": "2026-11-29",
+      "source": "crossref",
+      "until": "2026-11-29"
+    },
+    {
+      "content_type": "journal-article",
+      "query": "pharmacometrics machine learning",
+      "since": "2026-11-29",
+      "source": "crossref",
+      "until": "2026-11-29"
+    },
+    {
+      "content_type": "posted-content",
+      "query": "pharmacometrics machine learning",
+      "since": "2026-11-29",
+      "source": "crossref",
+      "until": "2026-11-29"
+    },
+    {
+      "content_type": "journal-article",
+      "query": "nonlinear mixed effects neural network pharmacokinetics",
+      "since": "2026-11-29",
+      "source": "crossref",
+      "until": "2026-11-29"
+    },
+    {
+      "content_type": "posted-content",
+      "query": "nonlinear mixed effects neural network pharmacokinetics",
+      "since": "2026-11-29",
+      "source": "crossref",
+      "until": "2026-11-29"
+    },
+    {
+      "content_type": "journal-article",
+      "query": "model informed precision dosing artificial intelligence",
+      "since": "2026-11-29",
+      "source": "crossref",
+      "until": "2026-11-29"
+    },
+    {
+      "content_type": "posted-content",
+      "query": "model informed precision dosing artificial intelligence",
+      "since": "2026-11-29",
+      "source": "crossref",
+      "until": "2026-11-29"
+    },
+    {
+      "content_type": "journal-article",
+      "query": "federated learning pharmacokinetics",
+      "since": "2026-11-29",
+      "source": "crossref",
+      "until": "2026-11-29"
+    },
+    {
+      "content_type": "posted-content",
+      "query": "federated learning pharmacokinetics",
+      "since": "2026-11-29",
+      "source": "crossref",
+      "until": "2026-11-29"
+    },
+    {
+      "content_type": "journal-article",
+      "query": "quantitative systems pharmacology machine learning",
+      "since": "2026-11-29",
+      "source": "crossref",
+      "until": "2026-11-29"
+    },
+    {
+      "content_type": "posted-content",
+      "query": "quantitative systems pharmacology machine learning",
+      "since": "2026-11-29",
+      "source": "crossref",
+      "until": "2026-11-29"
+    },
+    {
+      "content_type": "journal-article",
+      "query": "neural ordinary differential equation pharmacokinetics",
+      "since": "2026-11-29",
+      "source": "crossref",
+      "until": "2026-11-29"
+    },
+    {
+      "content_type": "posted-content",
+      "query": "neural ordinary differential equation pharmacokinetics",
+      "since": "2026-11-29",
+      "source": "crossref",
+      "until": "2026-11-29"
+    },
+    {
+      "content_type": "journal-article",
+      "query": "mechanistic machine learning pharmacometrics",
+      "since": "2026-11-29",
+      "source": "crossref",
+      "until": "2026-11-29"
+    },
+    {
+      "content_type": "posted-content",
+      "query": "mechanistic machine learning pharmacometrics",
+      "since": "2026-11-29",
+      "source": "crossref",
+      "until": "2026-11-29"
     }
   ],
   "pool": [
@@ -7108,31 +7241,6 @@
       "venue": "British journal of clinical pharmacology"
     },
     {
-      "abstract": "Introduction Valganciclovir, a prodrug of ganciclovir (GCV), is used to prevent cytomegalovirus infection after transplantation, with doses adjusted based on creatinine clearance (CrCL) to target GCV AUC0-24 h of 40-60 mg*h/L. This sometimes leads to overexposure or underexposure. This study aimed to train, test and validate machine learning (ML) algorithms for accurate GCV AUC0-24 h estimation in solid organ transplantation. Methods We simulated patients for different dosing regimen (900 mg/24 h, 450 mg/24 h, 450 mg/48 h, 450 mg/72 h) using two literature population pharmacokinetic models, allocating 75% for training and 25% for testing. Simulations from two other literature models and real patients provided validation datasets. Three independent sets of ML algorithms were created for each regimen, incorporating CrCL and 2 or 3 concentrations. We evaluated their performance on testing and validation datasets and compared them with MAP-BE. Results XGBoost using 3 concentrations generated the most accurate predictions. In testing dataset, they exhibited a relative bias of -0.02 to 1.5% and a relative RMSE of 2.6 to 8.5%. In the validation dataset, a relative bias of 1.5 to 5.8% and 8.9 to 16.5%, and a relative RMSE of 8.5 to 9.6% and 10.7% to 19.7% were observed depending on the model used. XGBoost algorithms outperformed or matched MAP-BE, showing enhanced generalization and robustness in their estimates. When applied to real patients' data, algorithms using 2 concentrations showed relative bias of 1.26% and relative RMSE of 12.68%. Conclusions XGBoost ML models accurately estimated GCV AUC0-24 h from limited samples and CrCL, providing a strategy for optimized therapeutic drug monitoring.",
-      "authors": [
-        "Sayadi H",
-        "Fromage Y",
-        "Labriffe M",
-        "Billat PA",
-        "Codde C",
-        "Arraki Zava S",
-        "Marquet P",
-        "Woillard JB"
-      ],
-      "date": "2025-02-28",
-      "doi": "10.1208/s12248-025-01034-9",
-      "publication_type": "Research Support, Non-U.S. Gov't, Validation Study, Journal Article",
-      "source_ids": [
-        "MED:40021573"
-      ],
-      "sources": [
-        "Europe PMC"
-      ],
-      "title": "Estimation of Ganciclovir Exposure in Adults Transplant Patients by Machine Learning.",
-      "url": "https://europepmc.org/article/MED/40021573",
-      "venue": "The AAPS journal"
-    },
-    {
       "abstract": "Disease activity scores are efficacy endpoints in clinical trials of inflammatory bowel disease (IBD) therapies. Crohn's disease activity index (CDAI), Mayo endoscopic score (MES) and Mayo score are frequently used in clinical trials. They rely on either the physician's observation of the inflammatory state of the patient's gastrointestinal tissue alone or combined with the patient's subjective evaluation of general wellbeing. Given the importance of these scores in evaluating the efficacy of drug treatment and disease severity, there has been interest in developing a computational approach to reliably predict these scores. A promising approach is using mechanistic models such as quantitative systems pharmacology (QSP) which simulate the mechanisms of the disease and its modulation by the drug pharmacology. However, extending QSP model simulations to clinical score predictions has been challenging due to the limited availability of gut biopsy measurements and the subjective nature of some of the evaluation criteria for these scores that cannot be described using mechanistic relationships. In this perspective, we examine details of IBD disease activity scores and current progress in building predictive models for these scores (such as biomarkers for disease activity). Then, we propose a method to leverage simulated markers of inflammation from a QSP model to predict IBD clinical scores using a machine learning algorithm. We will demonstrate how this combined approach can be used to (1) explore mechanistic insights underlying clinical observations; and (2) simulate novel therapeutic strategies that could potentially improve clinical outcomes.",
       "authors": [
         "Shim JV",
@@ -7157,5 +7265,5 @@
   ],
   "query_signature": "99c968c60adf51ea1aee6d9dd550c16617e33f3fec561936df509fd0d1063bcc",
   "schema_version": 1,
-  "through": "2026-11-28"
+  "through": "2026-11-29"
 }

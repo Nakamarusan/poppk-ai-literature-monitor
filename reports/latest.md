@@ -2,7 +2,7 @@
 
 # PopPK × AI Methodology Literature Report
 
-Run time: 2026-11-28 12:41 JST
+Run time: 2026-11-29 11:46 JST
 Source retrieval: **Complete**
 New articles: **0**
 Archive selections: **1** (unreported papers published since 2020)
@@ -11,7 +11,7 @@ Evidence basis: titles and abstracts are used for screening; all interpretations
 
 Source counts and warnings describe this run. Daily selections are retained when a later retry refreshes the report status.
 
-Recent-search records: Crossref 5154, Europe PMC 3, arXiv 1
+Recent-search records: Crossref 5156, Europe PMC 1, arXiv 1
 
 ## Selection and search coverage
 
@@ -25,40 +25,40 @@ Retrieval success does not mean that a paper was selected or that all literature
 
 Recent screening (one exclusion reason per unique record):
 - retrieved: 5158
-- unique: 2699
-- duplicates: 2459
-- already reported: 3
-- excluded publication type: 152
-- missing pk evidence: 2533
+- unique: 2693
+- duplicates: 2465
+- already reported: 2
+- missing pk evidence: 2535
+- excluded publication type: 145
 - missing ai evidence: 11
 
-Archive candidates available: 27; unvisited/unfinished windows: 929; completed windows: 2.
+Archive candidates available: 26; unvisited/unfinished windows: 948; completed windows: 2.
 Unfinished date windows are resumed on the next eligible run. API cursors are not stored across days.
 
 
-## 1. [Estimation of Ganciclovir Exposure in Adults Transplant Patients by Machine Learning.](https://europepmc.org/article/MED/40021573)
+## 1. [Predicting prolonged dalbavancin exposure using machine learning: a validated strategy for individualized redosing.](https://europepmc.org/article/MED/41369581)
 
 - **Selection:** Archive article (2020+ fallback)
-- **Authors:** Sayadi H, Fromage Y, Labriffe M, Billat PA, Codde C, Arraki Zava S, Marquet P, Woillard JB
-- **Venue/source:** The AAPS journal
-- **Publication date:** 2025-02-28
-- **DOI:** 10.1208/s12248-025-01034-9
+- **Authors:** Sayadi H, Gregoire M, Fromage Y, Ksentini M, Labriffe M, Monchaud C, Codde C, Faucher J-F, et al.
+- **Venue/source:** Antimicrobial agents and chemotherapy
+- **Publication date:** 2025-12-10
+- **DOI:** 10.1128/aac.01363-25
 
 ### Abstract-only interpretation
 
-- **Prior limitation:** Conclusions XGBoost ML models accurately estimated GCV AUC0-24 h from limited samples and CrCL, providing a strategy for optimized therapeutic drug monitoring.
-- **Methodological contribution:** This study aimed to train, test and validate machine learning (ML) algorithms for accurate GCV AUC0-24 h estimation in solid organ transplantation.
-- **What becomes possible:** XGBoost algorithms outperformed or matched MAP-BE, showing enhanced generalization and robustness in their estimates.
-- **Why it matters:** Methods We simulated patients for different dosing regimen (900 mg/24 h, 450 mg/24 h, 450 mg/48 h, 450 mg/72 h) using two literature population pharmacokinetic models, allocating 75% for training and 25% for testing.
+- **Prior limitation:** Its extended half-life enables simplified regimens, but interindividual pharmacokinetic variability and pathogen MIC heterogeneity complicate dosing.
+- **Methodological contribution:** We developed and externally validated machine learning (ML) models to predict whether dalbavancin plasma concentrations remain above predefined pharmacokinetic/pharmacodynamic targets after two standard 1,500 mg doses (day 1/day 8 or day 1/day 15).
+- **What becomes possible:** This ML-based approach enables early individualized redosing decisions using minimal clinical inputs.
+- **Why it matters:** By complementing Bayesian forecasting and reducing reliance on serial sampling, it represents a pragmatic strategy to support model-informed precision dosing of dalbavancin.
 
-- **Relevance score:** 70/100 — PK 10, AI 30, method 30, title intersection 0
+- **Relevance score:** 50/100 — PK 10, AI 30, method 10, title intersection 0
 - **Summary method:** Abstract-only extractive summary
 
 <details>
 <summary>Abstract and screening evidence</summary>
 
-- **Abstract:** Introduction Valganciclovir, a prodrug of ganciclovir (GCV), is used to prevent cytomegalovirus infection after transplantation, with doses adjusted based on creatinine clearance (CrCL) to target GCV AUC0-24 h of 40-60 mg*h/L. This sometimes leads to overexposure or underexposure. This study aimed to train, test and validate machine learning (ML) algorithms for accurate GCV AUC0-24 h estimation in solid organ transplantation. Methods We simulated patients for different dosing regimen (900 mg/24 h, 450 mg/24 h, 450 mg/48 h, 450 mg/72 h) using two literature population pharmacokinetic models, allocating 75% for training and 25% for testing. Simulations from two other literature models and real patients provided validation datasets. Three independent sets of ML algorithms were created for each regimen, incorporating CrCL and 2 or 3 concentrations. We evaluated their performance on testing and validation datasets and compared them with MAP-BE. Results XGBoost using 3 concentrations generated the most accurate predictions. In testing dataset, they exhibited a relative bias of -0.02 to 1.5% and a relative RMSE of 2.6 to 8.5%. In the validation dataset, a relative bias of 1.5 to 5.8% and 8.9 to 16.5%, and a relative RMSE of 8.5 to 9.6% and 10.7% to 19.7% were observed depending on the model used. XGBoost algorithms outperformed or matched MAP-BE, showing enhanced generalization and r…
-- **PopPK/pharmacometrics terms:** population pharmacokinetic
+- **Abstract:** Dalbavancin is a long-acting lipoglycopeptide increasingly used off-label for complex Gram-positive infections requiring prolonged therapy. Its extended half-life enables simplified regimens, but interindividual pharmacokinetic variability and pathogen MIC heterogeneity complicate dosing. We developed and externally validated machine learning (ML) models to predict whether dalbavancin plasma concentrations remain above predefined pharmacokinetic/pharmacodynamic targets after two standard 1,500 mg doses (day 1/day 8 or day 1/day 15). Predictions were binary (adequate vs subtherapeutic concentration), directly reflecting the clinical decision to readminister a 1,500 mg dose. Models were trained on simulated PK profiles from a published population PK (popPK) model and evaluated in three independent settings: (i) simulated validation data sets from two alternative published popPK models, (ii) a real-world cohort from Limoges University Hospital ( n = 31), and (iii) a secondary cohort from Nantes University Hospital ( n = 7). Input features included age, body weight, creatinine clearance, MIC, and a single plasma concentration obtained before the second dose. Support vector machine models achieved high accuracy (>88%) and sensitivity (>90%) across testing sets and clinical validation cohorts. In clinical data sets, no false negatives were observed (limited by sample size), with ove…
+- **PopPK/pharmacometrics terms:** poppk, model informed precision dosing
 - **AI/ML terms:** machine learning
 - **Method terms:** estimation, validation
 
