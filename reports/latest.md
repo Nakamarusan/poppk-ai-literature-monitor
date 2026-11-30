@@ -2,16 +2,16 @@
 
 # PopPK × AI Methodology Literature Report
 
-Run time: 2026-11-29 11:46 JST
+Run time: 2026-11-30 12:05 JST
 Source retrieval: **Complete**
-New articles: **0**
-Archive selections: **1** (unreported papers published since 2020)
+New articles: **1**
+Archive selections: **0** (unreported papers published since 2020)
 
 Evidence basis: titles and abstracts are used for screening; all interpretations use the abstract only. Full text is not fetched.
 
 Source counts and warnings describe this run. Daily selections are retained when a later retry refreshes the report status.
 
-Recent-search records: Crossref 5156, Europe PMC 1, arXiv 1
+Recent-search records: Crossref 5171, Europe PMC 2, arXiv 1
 
 ## Selection and search coverage
 
@@ -24,43 +24,41 @@ Retrieval success does not mean that a paper was selected or that all literature
 - arXiv: 1 pages; 0 capped queries; 0 failed queries.
 
 Recent screening (one exclusion reason per unique record):
-- retrieved: 5158
-- unique: 2693
-- duplicates: 2465
+- retrieved: 5174
+- unique: 2710
+- duplicates: 2464
+- eligible unreported: 1
 - already reported: 2
-- missing pk evidence: 2535
-- excluded publication type: 145
-- missing ai evidence: 11
-
-Archive candidates available: 26; unvisited/unfinished windows: 948; completed windows: 2.
-Unfinished date windows are resumed on the next eligible run. API cursors are not stored across days.
+- missing pk evidence: 2545
+- excluded publication type: 150
+- missing ai evidence: 12
 
 
-## 1. [Predicting prolonged dalbavancin exposure using machine learning: a validated strategy for individualized redosing.](https://europepmc.org/article/MED/41369581)
+## 1. [A unified deep reinforcement learning framework for precision dosing across multiple drugs: a proof of concept.](https://europepmc.org/article/MED/43106630)
 
-- **Selection:** Archive article (2020+ fallback)
-- **Authors:** Sayadi H, Gregoire M, Fromage Y, Ksentini M, Labriffe M, Monchaud C, Codde C, Faucher J-F, et al.
-- **Venue/source:** Antimicrobial agents and chemotherapy
-- **Publication date:** 2025-12-10
-- **DOI:** 10.1128/aac.01363-25
+- **Selection:** New article
+- **Authors:** Sánchez F, Otalvaro J, Hovd M, Yamada WM, Hernández AM, Zuluaga AF, Neely M
+- **Venue/source:** Journal of pharmacokinetics and pharmacodynamics
+- **Publication date:** 2026-11-28
+- **DOI:** 10.1007/s10928-026-10080-5
 
 ### Abstract-only interpretation
 
-- **Prior limitation:** Its extended half-life enables simplified regimens, but interindividual pharmacokinetic variability and pathogen MIC heterogeneity complicate dosing.
-- **Methodological contribution:** We developed and externally validated machine learning (ML) models to predict whether dalbavancin plasma concentrations remain above predefined pharmacokinetic/pharmacodynamic targets after two standard 1,500 mg doses (day 1/day 8 or day 1/day 15).
-- **What becomes possible:** This ML-based approach enables early individualized redosing decisions using minimal clinical inputs.
-- **Why it matters:** By complementing Bayesian forecasting and reducing reliance on serial sampling, it represents a pragmatic strategy to support model-informed precision dosing of dalbavancin.
+- **Prior limitation:** However, MIPD population pharmacokinetic (popPK) models are typically drug- and population-specific, complicating their integration into unified dosing systems across multiple drugs.
+- **Methodological contribution:** To address this limitation, as a proof-of-concept, we evaluated whether a single deep reinforcement learning (deep-RL) framework could learn dosing policies across multiple drug-specific popPK models and achieve target drug exposures comparable to drug-specific agents.
+- **What becomes possible:** Our unified reinforcement learning framework achieved close model-based exposure-target agreement across two simulated drug-specific PK environments, supporting its potential as a scalable and flexible approach to MIPD.
+- **Why it matters:** Drug exposure inter-individual variability reduces the effectiveness and safety of fixed dosing strategies and motivates the use of model-informed personalized dosing (MIPD).
 
-- **Relevance score:** 50/100 — PK 10, AI 30, method 10, title intersection 0
+- **Relevance score:** 70/100 — PK 10, AI 30, method 30, title intersection 0
 - **Summary method:** Abstract-only extractive summary
 
 <details>
 <summary>Abstract and screening evidence</summary>
 
-- **Abstract:** Dalbavancin is a long-acting lipoglycopeptide increasingly used off-label for complex Gram-positive infections requiring prolonged therapy. Its extended half-life enables simplified regimens, but interindividual pharmacokinetic variability and pathogen MIC heterogeneity complicate dosing. We developed and externally validated machine learning (ML) models to predict whether dalbavancin plasma concentrations remain above predefined pharmacokinetic/pharmacodynamic targets after two standard 1,500 mg doses (day 1/day 8 or day 1/day 15). Predictions were binary (adequate vs subtherapeutic concentration), directly reflecting the clinical decision to readminister a 1,500 mg dose. Models were trained on simulated PK profiles from a published population PK (popPK) model and evaluated in three independent settings: (i) simulated validation data sets from two alternative published popPK models, (ii) a real-world cohort from Limoges University Hospital ( n = 31), and (iii) a secondary cohort from Nantes University Hospital ( n = 7). Input features included age, body weight, creatinine clearance, MIC, and a single plasma concentration obtained before the second dose. Support vector machine models achieved high accuracy (>88%) and sensitivity (>90%) across testing sets and clinical validation cohorts. In clinical data sets, no false negatives were observed (limited by sample size), with ove…
-- **PopPK/pharmacometrics terms:** poppk, model informed precision dosing
-- **AI/ML terms:** machine learning
-- **Method terms:** estimation, validation
+- **Abstract:** Drug exposure inter-individual variability reduces the effectiveness and safety of fixed dosing strategies and motivates the use of model-informed personalized dosing (MIPD). However, MIPD population pharmacokinetic (popPK) models are typically drug- and population-specific, complicating their integration into unified dosing systems across multiple drugs. To address this limitation, as a proof-of-concept, we evaluated whether a single deep reinforcement learning (deep-RL) framework could learn dosing policies across multiple drug-specific popPK models and achieve target drug exposures comparable to drug-specific agents. We developed non-parametric popPK models for vancomycin and voriconazole in pediatric patients and simulated patient trajectories generated from the popPK models were used to train three deep-RL agents: a vancomycin-specific agent, a voriconazole-specific agent, and a unified agent trained across both drugs. We evaluated agent ability to find dosing that achieved set exposure targets in independent subjects from the source datasets, quantified by standard error metrics between the targets and expected Bayesian posterior exposures. For voriconazole, both the single-drug and combined agents achieved average percent exposure-target bias of 1% and - 1%, and exposure/target geometric mean ratio [GMR] 90% confidence interval [CI] of 1.01 [0.98, 1.02] and 0.99 [0.98,…
+- **PopPK/pharmacometrics terms:** population pharmacokinetic, poppk, mipd
+- **AI/ML terms:** reinforcement learning
+- **Method terms:** framework
 
 </details>
 
