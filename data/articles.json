@@ -1,6 +1,86 @@
 {
   "articles": [
     {
+      "abstract": "Model-informed drug development (MIDD) plays an important role in pharmacometrics by leveraging mathematical models to optimize drug dosing strategies. Traditional methods such as nonlinear mixed effects modeling (NONMEM) have long been the gold standard in population pharmacokinetic (PPK) modeling. However, the development of artificial intelligence (AI) presents a potential improvement in predictive performance and computational efficiency. This study evaluates the effectiveness of AI-based MIDD methods for PPK analysis by comparing them against traditional nonlinear mixed-effects (NLME)-based methods (e.g., NONMEM). We tested five machine learning (ML) models, three deep learning (DL) models, and a neural ordinary differential equations (ODE) model on both simulated and real clinical datasets under different scenarios, assessing predictive performance with metrics such as root mean squared error (RMSE), mean absolute error (MAE), and coefficient of determination (R 2 ). Simulated datasets with known ground truth were created using a two-compartment model, while the real clinical dataset included data from 1,770 patients pooled from multiple clinical trials. Results indicate that AI/ML models often outperform NONMEM, with variations in performance depending on model type and data characteristics. Neural ODE models showed good performance, providing strong performance and explainability with large datasets. These findings underscore the potential of AI/ML methodologies to complement or enhance traditional PPK modeling approaches in MIDD, highlighting their applicability in future pharmacometrics workflows.",
+      "authors": [
+        "Mao B",
+        "Gao Y",
+        "Xu C",
+        "Macha S",
+        "Shao S",
+        "Ahamadi M"
+      ],
+      "doi": "10.1208/s12248-025-01121-x",
+      "evidence": {
+        "abstract_terms": {
+          "ai": [
+            "machine learning",
+            "artificial intelligence",
+            "deep learning",
+            "neural ode"
+          ],
+          "method": [],
+          "pk": [
+            "population pharmacokinetic",
+            "pharmacometrics",
+            "nonlinear mixed effects",
+            "nlme"
+          ]
+        },
+        "basis": "abstract-only",
+        "terms": {
+          "ai": [
+            "machine learning",
+            "artificial intelligence",
+            "deep learning",
+            "neural ode"
+          ],
+          "method": [],
+          "pk": [
+            "population pharmacokinetic",
+            "pharmacometrics",
+            "nonlinear mixed effects",
+            "nlme"
+          ]
+        },
+        "title_terms": {
+          "ai": [],
+          "method": [],
+          "pk": [
+            "population pharmacokinetic"
+          ]
+        }
+      },
+      "id": "doi:10.1208/s12248-025-01121-x",
+      "publication_date": "2025-11-18",
+      "reported_at": "2026-12-01 19:20 JST",
+      "score": {
+        "components": {
+          "ai": 10,
+          "intersection": 0,
+          "method": 10,
+          "pk": 30,
+          "total": 50
+        },
+        "priority": "Medium",
+        "total": 50
+      },
+      "selection_type": "historical",
+      "sources": [
+        "Europe PMC"
+      ],
+      "summary": {
+        "contribution": "This study evaluates the effectiveness of AI-based MIDD methods for PPK analysis by comparing them against traditional nonlinear mixed-effects (NLME)-based methods (e.g., NONMEM).",
+        "new_capability": "Neural ODE models showed good performance, providing strong performance and explainability with large datasets.",
+        "prior_limitation": "However, the development of artificial intelligence (AI) presents a potential improvement in predictive performance and computational efficiency.",
+        "significance": "These findings underscore the potential of AI/ML methodologies to complement or enhance traditional PPK modeling approaches in MIDD, highlighting their applicability in future pharmacometrics workflows.",
+        "source": "Abstract-only extractive summary"
+      },
+      "title": "Opportunities for AI-based Model-informed Drug Development: A Comparative Analysis of NONMEM and AI-based Models for Population Pharmacokinetic Prediction.",
+      "url": "https://europepmc.org/article/MED/41254220",
+      "venue": "The AAPS journal"
+    },
+    {
       "abstract": "Drug exposure inter-individual variability reduces the effectiveness and safety of fixed dosing strategies and motivates the use of model-informed personalized dosing (MIPD). However, MIPD population pharmacokinetic (popPK) models are typically drug- and population-specific, complicating their integration into unified dosing systems across multiple drugs. To address this limitation, as a proof-of-concept, we evaluated whether a single deep reinforcement learning (deep-RL) framework could learn dosing policies across multiple drug-specific popPK models and achieve target drug exposures comparable to drug-specific agents. We developed non-parametric popPK models for vancomycin and voriconazole in pediatric patients and simulated patient trajectories generated from the popPK models were used to train three deep-RL agents: a vancomycin-specific agent, a voriconazole-specific agent, and a unified agent trained across both drugs. We evaluated agent ability to find dosing that achieved set exposure targets in independent subjects from the source datasets, quantified by standard error metrics between the targets and expected Bayesian posterior exposures. For voriconazole, both the single-drug and combined agents achieved average percent exposure-target bias of 1% and - 1%, and exposure/target geometric mean ratio [GMR] 90% confidence interval [CI] of 1.01 [0.98, 1.02] and 0.99 [0.98, 1.03], respectively. For vancomycin, the single-drug agent achieved %bias of 1%, with GMR 90% CI of 1.01 [0.98, 1.03], while the combined agent achieved - 3% and 0.97 [0.95, 0.99]. Our unified reinforcement learning framework achieved close model-based exposure-target agreement across two simulated drug-specific PK environments, supporting its potential as a scalable and flexible approach to MIPD.",
       "authors": [
         "Sánchez F",
@@ -7933,13 +8013,24 @@
       "venue": "Europe PMC"
     }
   ],
-  "last_scan_at": "2026-11-30 12:05 JST",
+  "last_scan_at": "2026-12-01 19:20 JST",
   "run_status": {
-    "archive": {},
-    "checked_at": "2026-11-30 12:05 JST",
+    "archive": {
+      "cached_candidates_before": 25,
+      "completed_windows": 2,
+      "eligible_candidates": 25,
+      "exhausted": false,
+      "note": "Screening counts are per retrieved page; a record can recur across queries or split windows.",
+      "pending_windows": 967,
+      "repeated_pages": 0,
+      "requests": 0,
+      "screening": {},
+      "split_windows": 0
+    },
+    "checked_at": "2026-12-01 19:20 JST",
     "delivery_status": "sent",
     "notification_urls": [
-      "https://github.com/Nakamarusan/poppk-ai-literature-monitor/issues/114"
+      "https://github.com/Nakamarusan/poppk-ai-literature-monitor/issues/115"
     ],
     "recent_coverage": {
       "Crossref": {
@@ -7959,18 +8050,17 @@
       }
     },
     "recent_screening": {
-      "already_reported": 2,
-      "duplicates": 2464,
-      "eligible_unreported": 1,
-      "excluded_publication_type": 150,
-      "missing_ai_evidence": 12,
-      "missing_pk_evidence": 2545,
-      "retrieved": 5174,
-      "unique": 2710
+      "already_reported": 3,
+      "duplicates": 2392,
+      "excluded_publication_type": 154,
+      "missing_ai_evidence": 15,
+      "missing_pk_evidence": 2615,
+      "retrieved": 5179,
+      "unique": 2787
     },
     "selected_count": 1,
     "selection_status": "selected",
-    "selection_type": "new",
+    "selection_type": "historical",
     "source_status": "ok",
     "warnings": {}
   },

@@ -1,14 +1,14 @@
 {
   "completed_windows": 2,
   "cycle_started": "2026-10-01",
-  "last_check": "2026-11-29",
+  "last_check": "2026-12-01",
   "last_run": {
-    "cached_candidates_before": 26,
+    "cached_candidates_before": 25,
     "completed_windows": 2,
-    "eligible_candidates": 26,
+    "eligible_candidates": 25,
     "exhausted": false,
     "note": "Screening counts are per retrieved page; a record can recur across queries or split windows.",
-    "pending_windows": 948,
+    "pending_windows": 967,
     "repeated_pages": 0,
     "requests": 0,
     "screening": {},
@@ -6650,6 +6650,139 @@
       "since": "2026-11-29",
       "source": "crossref",
       "until": "2026-11-29"
+    },
+    {
+      "content_type": "",
+      "query": "",
+      "since": "2026-11-30",
+      "source": "europe_pmc",
+      "until": "2026-12-01"
+    },
+    {
+      "content_type": "journal-article",
+      "query": "population pharmacokinetic machine learning",
+      "since": "2026-11-30",
+      "source": "crossref",
+      "until": "2026-12-01"
+    },
+    {
+      "content_type": "posted-content",
+      "query": "population pharmacokinetic machine learning",
+      "since": "2026-11-30",
+      "source": "crossref",
+      "until": "2026-12-01"
+    },
+    {
+      "content_type": "journal-article",
+      "query": "population pharmacokinetics artificial intelligence",
+      "since": "2026-11-30",
+      "source": "crossref",
+      "until": "2026-12-01"
+    },
+    {
+      "content_type": "posted-content",
+      "query": "population pharmacokinetics artificial intelligence",
+      "since": "2026-11-30",
+      "source": "crossref",
+      "until": "2026-12-01"
+    },
+    {
+      "content_type": "journal-article",
+      "query": "pharmacometrics machine learning",
+      "since": "2026-11-30",
+      "source": "crossref",
+      "until": "2026-12-01"
+    },
+    {
+      "content_type": "posted-content",
+      "query": "pharmacometrics machine learning",
+      "since": "2026-11-30",
+      "source": "crossref",
+      "until": "2026-12-01"
+    },
+    {
+      "content_type": "journal-article",
+      "query": "nonlinear mixed effects neural network pharmacokinetics",
+      "since": "2026-11-30",
+      "source": "crossref",
+      "until": "2026-12-01"
+    },
+    {
+      "content_type": "posted-content",
+      "query": "nonlinear mixed effects neural network pharmacokinetics",
+      "since": "2026-11-30",
+      "source": "crossref",
+      "until": "2026-12-01"
+    },
+    {
+      "content_type": "journal-article",
+      "query": "model informed precision dosing artificial intelligence",
+      "since": "2026-11-30",
+      "source": "crossref",
+      "until": "2026-12-01"
+    },
+    {
+      "content_type": "posted-content",
+      "query": "model informed precision dosing artificial intelligence",
+      "since": "2026-11-30",
+      "source": "crossref",
+      "until": "2026-12-01"
+    },
+    {
+      "content_type": "journal-article",
+      "query": "federated learning pharmacokinetics",
+      "since": "2026-11-30",
+      "source": "crossref",
+      "until": "2026-12-01"
+    },
+    {
+      "content_type": "posted-content",
+      "query": "federated learning pharmacokinetics",
+      "since": "2026-11-30",
+      "source": "crossref",
+      "until": "2026-12-01"
+    },
+    {
+      "content_type": "journal-article",
+      "query": "quantitative systems pharmacology machine learning",
+      "since": "2026-11-30",
+      "source": "crossref",
+      "until": "2026-12-01"
+    },
+    {
+      "content_type": "posted-content",
+      "query": "quantitative systems pharmacology machine learning",
+      "since": "2026-11-30",
+      "source": "crossref",
+      "until": "2026-12-01"
+    },
+    {
+      "content_type": "journal-article",
+      "query": "neural ordinary differential equation pharmacokinetics",
+      "since": "2026-11-30",
+      "source": "crossref",
+      "until": "2026-12-01"
+    },
+    {
+      "content_type": "posted-content",
+      "query": "neural ordinary differential equation pharmacokinetics",
+      "since": "2026-11-30",
+      "source": "crossref",
+      "until": "2026-12-01"
+    },
+    {
+      "content_type": "journal-article",
+      "query": "mechanistic machine learning pharmacometrics",
+      "since": "2026-11-30",
+      "source": "crossref",
+      "until": "2026-12-01"
+    },
+    {
+      "content_type": "posted-content",
+      "query": "mechanistic machine learning pharmacometrics",
+      "since": "2026-11-30",
+      "source": "crossref",
+      "until": "2026-12-01"
     }
   ],
   "pool": [
@@ -6771,34 +6904,6 @@
       "title": "State-space models are accurate and efficient neural operators for dynamical systems.",
       "url": "https://europepmc.org/article/MED/41447828",
       "venue": "Neural networks : the official journal of the International Neural Network Society"
-    },
-    {
-      "abstract": "Dalbavancin is a long-acting lipoglycopeptide increasingly used off-label for complex Gram-positive infections requiring prolonged therapy. Its extended half-life enables simplified regimens, but interindividual pharmacokinetic variability and pathogen MIC heterogeneity complicate dosing. We developed and externally validated machine learning (ML) models to predict whether dalbavancin plasma concentrations remain above predefined pharmacokinetic/pharmacodynamic targets after two standard 1,500 mg doses (day 1/day 8 or day 1/day 15). Predictions were binary (adequate vs subtherapeutic concentration), directly reflecting the clinical decision to readminister a 1,500 mg dose. Models were trained on simulated PK profiles from a published population PK (popPK) model and evaluated in three independent settings: (i) simulated validation data sets from two alternative published popPK models, (ii) a real-world cohort from Limoges University Hospital ( n = 31), and (iii) a secondary cohort from Nantes University Hospital ( n = 7). Input features included age, body weight, creatinine clearance, MIC, and a single plasma concentration obtained before the second dose. Support vector machine models achieved high accuracy (>88%) and sensitivity (>90%) across testing sets and clinical validation cohorts. In clinical data sets, no false negatives were observed (limited by sample size), with overall accuracy approaching 95%. Compared with maximum a posteriori Bayesian estimation, ML achieved higher accuracy and sensitivity across validation cohorts, particularly by reducing false negatives. Predictions remained reliable through week 8, the clinically relevant exposure window. This ML-based approach enables early individualized redosing decisions using minimal clinical inputs. By complementing Bayesian forecasting and reducing reliance on serial sampling, it represents a pragmatic strategy to support model-informed precision dosing of dalbavancin.",
-      "authors": [
-        "Sayadi H",
-        "Gregoire M",
-        "Fromage Y",
-        "Ksentini M",
-        "Labriffe M",
-        "Monchaud C",
-        "Codde C",
-        "Faucher J-F",
-        "Boutoille D",
-        "Marquet P",
-        "Woillard J-B"
-      ],
-      "date": "2025-12-10",
-      "doi": "10.1128/aac.01363-25",
-      "publication_type": "research-article, Journal Article",
-      "source_ids": [
-        "MED:41369581"
-      ],
-      "sources": [
-        "Europe PMC"
-      ],
-      "title": "Predicting prolonged dalbavancin exposure using machine learning: a validated strategy for individualized redosing.",
-      "url": "https://europepmc.org/article/MED/41369581",
-      "venue": "Antimicrobial agents and chemotherapy"
     },
     {
       "abstract": "Model-informed drug development (MIDD) plays an important role in pharmacometrics by leveraging mathematical models to optimize drug dosing strategies. Traditional methods such as nonlinear mixed effects modeling (NONMEM) have long been the gold standard in population pharmacokinetic (PPK) modeling. However, the development of artificial intelligence (AI) presents a potential improvement in predictive performance and computational efficiency. This study evaluates the effectiveness of AI-based MIDD methods for PPK analysis by comparing them against traditional nonlinear mixed-effects (NLME)-based methods (e.g., NONMEM). We tested five machine learning (ML) models, three deep learning (DL) models, and a neural ordinary differential equations (ODE) model on both simulated and real clinical datasets under different scenarios, assessing predictive performance with metrics such as root mean squared error (RMSE), mean absolute error (MAE), and coefficient of determination (R 2 ). Simulated datasets with known ground truth were created using a two-compartment model, while the real clinical dataset included data from 1,770 patients pooled from multiple clinical trials. Results indicate that AI/ML models often outperform NONMEM, with variations in performance depending on model type and data characteristics. Neural ODE models showed good performance, providing strong performance and explainability with large datasets. These findings underscore the potential of AI/ML methodologies to complement or enhance traditional PPK modeling approaches in MIDD, highlighting their applicability in future pharmacometrics workflows.",
@@ -7265,5 +7370,5 @@
   ],
   "query_signature": "99c968c60adf51ea1aee6d9dd550c16617e33f3fec561936df509fd0d1063bcc",
   "schema_version": 1,
-  "through": "2026-11-29"
+  "through": "2026-12-01"
 }
