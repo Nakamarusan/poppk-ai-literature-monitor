@@ -1,6 +1,84 @@
 {
   "articles": [
     {
+      "abstract": "Artificial intelligence (AI) is increasingly being explored as a tool to support pharmacometric modeling, particularly in addressing the coding challenges associated with NONMEM. In this study, we evaluated the ability of seven Large Language Models (LLMs) to generate NONMEM codes across 13 pharmacometrics tasks, including a range of population pharmacokinetic (PK) and pharmacodynamic (PD) models. We further developed a standardized scoring rubric to assess code accuracy and created an optimized prompt to improve LLM performance. Our results showed that the OpenAI o1 and gpt-4.1 models achieved the best performance, both generating codes with great accuracy for all tasks when using our optimized prompt. Overall, LLMs performed well in writing basic NONMEM model structures, providing a useful foundation for pharmacometrics model coding. However, user review and refinement remain essential, especially for complex models with special dataset alignment or advanced coding techniques. We also discussed the applications of AI in pharmacometrics education, particularly strategies to prevent overreliance on AI for coding. This work provides a benchmark for current LLMs' performance in NONMEM coding and introduces a practical prompt that can facilitate more accurate and efficient use of AI in pharmacometrics research and education.",
+      "authors": [
+        "Zheng W",
+        "Wang W",
+        "Kirkpatrick CMJ",
+        "Landersdorfer CB",
+        "Yao H",
+        "Zhou J"
+      ],
+      "doi": "10.1002/psp4.70125",
+      "evidence": {
+        "abstract_terms": {
+          "ai": [
+            "artificial intelligence",
+            "llm"
+          ],
+          "method": [
+            "benchmark"
+          ],
+          "pk": [
+            "population pharmacokinetic",
+            "pharmacometrics",
+            "pharmacometric"
+          ]
+        },
+        "basis": "abstract-only",
+        "terms": {
+          "ai": [
+            "artificial intelligence",
+            "llm"
+          ],
+          "method": [
+            "benchmark"
+          ],
+          "pk": [
+            "pharmacometrics",
+            "population pharmacokinetic",
+            "pharmacometric"
+          ]
+        },
+        "title_terms": {
+          "ai": [],
+          "method": [],
+          "pk": [
+            "pharmacometrics"
+          ]
+        }
+      },
+      "id": "doi:10.1002/psp4.70125",
+      "publication_date": "2025-11-04",
+      "reported_at": "2026-12-03 02:12 JST",
+      "score": {
+        "components": {
+          "ai": 10,
+          "intersection": 0,
+          "method": 10,
+          "pk": 30,
+          "total": 50
+        },
+        "priority": "Medium",
+        "total": 50
+      },
+      "selection_type": "historical",
+      "sources": [
+        "Europe PMC"
+      ],
+      "summary": {
+        "contribution": "In this study, we evaluated the ability of seven Large Language Models (LLMs) to generate NONMEM codes across 13 pharmacometrics tasks, including a range of population pharmacokinetic (PK) and pharmacodynamic (PD) models.",
+        "new_capability": "This work provides a benchmark for current LLMs' performance in NONMEM coding and introduces a practical prompt that can facilitate more accurate and efficient use of AI in pharmacometrics research and education.",
+        "prior_limitation": "However, user review and refinement remain essential, especially for complex models with special dataset alignment or advanced coding techniques.",
+        "significance": "Not stated in the available abstract.",
+        "source": "Abstract-only extractive summary"
+      },
+      "title": "AI for NONMEM Coding in Pharmacometrics Research and Education: Shortcut or Pitfall?",
+      "url": "https://europepmc.org/article/MED/41187068",
+      "venue": "CPT: pharmacometrics & systems pharmacology"
+    },
+    {
       "abstract": "Model-informed drug development (MIDD) plays an important role in pharmacometrics by leveraging mathematical models to optimize drug dosing strategies. Traditional methods such as nonlinear mixed effects modeling (NONMEM) have long been the gold standard in population pharmacokinetic (PPK) modeling. However, the development of artificial intelligence (AI) presents a potential improvement in predictive performance and computational efficiency. This study evaluates the effectiveness of AI-based MIDD methods for PPK analysis by comparing them against traditional nonlinear mixed-effects (NLME)-based methods (e.g., NONMEM). We tested five machine learning (ML) models, three deep learning (DL) models, and a neural ordinary differential equations (ODE) model on both simulated and real clinical datasets under different scenarios, assessing predictive performance with metrics such as root mean squared error (RMSE), mean absolute error (MAE), and coefficient of determination (R 2 ). Simulated datasets with known ground truth were created using a two-compartment model, while the real clinical dataset included data from 1,770 patients pooled from multiple clinical trials. Results indicate that AI/ML models often outperform NONMEM, with variations in performance depending on model type and data characteristics. Neural ODE models showed good performance, providing strong performance and explainability with large datasets. These findings underscore the potential of AI/ML methodologies to complement or enhance traditional PPK modeling approaches in MIDD, highlighting their applicability in future pharmacometrics workflows.",
       "authors": [
         "Mao B",
@@ -8013,24 +8091,24 @@
       "venue": "Europe PMC"
     }
   ],
-  "last_scan_at": "2026-12-01 19:20 JST",
+  "last_scan_at": "2026-12-03 02:12 JST",
   "run_status": {
     "archive": {
-      "cached_candidates_before": 25,
+      "cached_candidates_before": 24,
       "completed_windows": 2,
-      "eligible_candidates": 25,
+      "eligible_candidates": 24,
       "exhausted": false,
       "note": "Screening counts are per retrieved page; a record can recur across queries or split windows.",
-      "pending_windows": 967,
+      "pending_windows": 986,
       "repeated_pages": 0,
       "requests": 0,
       "screening": {},
       "split_windows": 0
     },
-    "checked_at": "2026-12-01 19:20 JST",
+    "checked_at": "2026-12-03 02:12 JST",
     "delivery_status": "sent",
     "notification_urls": [
-      "https://github.com/Nakamarusan/poppk-ai-literature-monitor/issues/115"
+      "https://github.com/Nakamarusan/poppk-ai-literature-monitor/issues/116"
     ],
     "recent_coverage": {
       "Crossref": {
@@ -8050,13 +8128,14 @@
       }
     },
     "recent_screening": {
-      "already_reported": 3,
-      "duplicates": 2392,
-      "excluded_publication_type": 154,
-      "missing_ai_evidence": 15,
-      "missing_pk_evidence": 2615,
-      "retrieved": 5179,
-      "unique": 2787
+      "already_reported": 2,
+      "duplicates": 2375,
+      "excluded_publication_type": 144,
+      "missing_ai_evidence": 13,
+      "missing_method_evidence": 1,
+      "missing_pk_evidence": 2616,
+      "retrieved": 5151,
+      "unique": 2776
     },
     "selected_count": 1,
     "selection_status": "selected",

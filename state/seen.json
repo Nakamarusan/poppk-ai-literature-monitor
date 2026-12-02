@@ -1,23 +1,23 @@
 {
-  "last_delivery_date_jst": "2026-12-01",
-  "last_notification_url": "https://github.com/Nakamarusan/poppk-ai-literature-monitor/issues/115",
+  "last_delivery_date_jst": "2026-12-03",
+  "last_notification_url": "https://github.com/Nakamarusan/poppk-ai-literature-monitor/issues/116",
   "last_run": {
     "archive": {
-      "cached_candidates_before": 25,
+      "cached_candidates_before": 24,
       "completed_windows": 2,
-      "eligible_candidates": 25,
+      "eligible_candidates": 24,
       "exhausted": false,
       "note": "Screening counts are per retrieved page; a record can recur across queries or split windows.",
-      "pending_windows": 967,
+      "pending_windows": 986,
       "repeated_pages": 0,
       "requests": 0,
       "screening": {},
       "split_windows": 0
     },
-    "checked_at": "2026-12-01 19:20 JST",
+    "checked_at": "2026-12-03 02:12 JST",
     "delivery_status": "sent",
     "notification_urls": [
-      "https://github.com/Nakamarusan/poppk-ai-literature-monitor/issues/115"
+      "https://github.com/Nakamarusan/poppk-ai-literature-monitor/issues/116"
     ],
     "recent_coverage": {
       "Crossref": {
@@ -37,13 +37,14 @@
       }
     },
     "recent_screening": {
-      "already_reported": 3,
-      "duplicates": 2392,
-      "excluded_publication_type": 154,
-      "missing_ai_evidence": 15,
-      "missing_pk_evidence": 2615,
-      "retrieved": 5179,
-      "unique": 2787
+      "already_reported": 2,
+      "duplicates": 2375,
+      "excluded_publication_type": 144,
+      "missing_ai_evidence": 13,
+      "missing_method_evidence": 1,
+      "missing_pk_evidence": 2616,
+      "retrieved": 5151,
+      "unique": 2776
     },
     "selected_count": 1,
     "selection_status": "selected",
@@ -51,8 +52,8 @@
     "source_status": "ok",
     "warnings": {}
   },
-  "last_selection_date_jst": "2026-12-01",
-  "last_success_utc": "2026-12-01T10:20:15.718661+00:00",
+  "last_selection_date_jst": "2026-12-03",
+  "last_success_utc": "2026-12-02T17:12:37.753286+00:00",
   "pending_notifications": [],
   "schema_version": 1,
   "seen": {
@@ -109,6 +110,12 @@
       "selected_at": "2026-11-15T01:28:40.482365+00:00",
       "selection_type": "historical",
       "title": "Machine Learning-Based Model Selection and Averaging Outperform Single-Model Approaches for a Priori Vancomycin Precision Dosing."
+    },
+    "doi:10.1002/psp4.70125": {
+      "doi": "10.1002/psp4.70125",
+      "selected_at": "2026-12-02T17:12:37.753286+00:00",
+      "selection_type": "historical",
+      "title": "AI for NONMEM Coding in Pharmacometrics Research and Education: Shortcut or Pitfall?"
     },
     "doi:10.1002/psp4.70147": {
       "doi": "10.1002/psp4.70147",
@@ -887,6 +894,12 @@
       "selection_type": "historical",
       "title": "Artificial intelligence coupled to pharmacometrics modelling to tailor malaria and tuberculosis treatment in Africa."
     },
+    "source:europe pmc:med:41187068": {
+      "doi": "10.1002/psp4.70125",
+      "selected_at": "2026-12-02T17:12:37.753286+00:00",
+      "selection_type": "historical",
+      "title": "AI for NONMEM Coding in Pharmacometrics Research and Education: Shortcut or Pitfall?"
+    },
     "source:europe pmc:med:41254220": {
       "doi": "10.1208/s12248-025-01121-x",
       "selected_at": "2026-12-01T10:20:15.718661+00:00",
@@ -1654,6 +1667,12 @@
       "selection_type": "historical",
       "title": "PD Union An Automated Pharmacodynamic Modeling Framework Based on a Unified Mechanistic Skeleton and Machine Learning Assistance"
     },
+    "title:8d856cc796cf36f9665fa5ea": {
+      "doi": "10.1002/psp4.70125",
+      "selected_at": "2026-12-02T17:12:37.753286+00:00",
+      "selection_type": "historical",
+      "title": "AI for NONMEM Coding in Pharmacometrics Research and Education: Shortcut or Pitfall?"
+    },
     "title:95603215f77d65bd016f7b0c": {
       "doi": "10.20944/preprints202609.0069.v1",
       "notified_at": "2026-09-03T23:44:24.145261+00:00",
@@ -1924,22 +1943,22 @@
     }
   },
   "source_attempt_dates": {
-    "arxiv": "2026-12-01"
+    "arxiv": "2026-12-03"
   },
   "source_health": {
     "arxiv": {
-      "last_attempt_utc": "2026-12-01T10:20:15.718661+00:00",
-      "records": 1,
+      "last_attempt_utc": "2026-12-02T17:12:37.753286+00:00",
+      "records": 0,
       "status": "ok"
     },
     "crossref": {
-      "last_attempt_utc": "2026-12-01T10:20:15.718661+00:00",
-      "records": 5176,
+      "last_attempt_utc": "2026-12-02T17:12:37.753286+00:00",
+      "records": 5148,
       "status": "ok"
     },
     "europe_pmc": {
-      "last_attempt_utc": "2026-12-01T10:20:15.718661+00:00",
-      "records": 2,
+      "last_attempt_utc": "2026-12-02T17:12:37.753286+00:00",
+      "records": 3,
       "status": "ok"
     }
   }

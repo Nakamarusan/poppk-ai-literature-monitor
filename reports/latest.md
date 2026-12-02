@@ -2,7 +2,7 @@
 
 # PopPK × AI Methodology Literature Report
 
-Run time: 2026-12-01 19:20 JST
+Run time: 2026-12-03 02:12 JST
 Source retrieval: **Complete**
 New articles: **0**
 Archive selections: **1** (unreported papers published since 2020)
@@ -11,7 +11,7 @@ Evidence basis: titles and abstracts are used for screening; all interpretations
 
 Source counts and warnings describe this run. Daily selections are retained when a later retry refreshes the report status.
 
-Recent-search records: Crossref 5176, Europe PMC 2, arXiv 1
+Recent-search records: Crossref 5148, Europe PMC 3, arXiv 0
 
 ## Selection and search coverage
 
@@ -24,32 +24,33 @@ Retrieval success does not mean that a paper was selected or that all literature
 - arXiv: 1 pages; 0 capped queries; 0 failed queries.
 
 Recent screening (one exclusion reason per unique record):
-- retrieved: 5179
-- unique: 2787
-- duplicates: 2392
-- already reported: 3
-- missing pk evidence: 2615
-- excluded publication type: 154
-- missing ai evidence: 15
+- retrieved: 5151
+- unique: 2776
+- duplicates: 2375
+- missing method evidence: 1
+- already reported: 2
+- missing pk evidence: 2616
+- missing ai evidence: 13
+- excluded publication type: 144
 
-Archive candidates available: 25; unvisited/unfinished windows: 967; completed windows: 2.
+Archive candidates available: 24; unvisited/unfinished windows: 986; completed windows: 2.
 Unfinished date windows are resumed on the next eligible run. API cursors are not stored across days.
 
 
-## 1. [Opportunities for AI-based Model-informed Drug Development: A Comparative Analysis of NONMEM and AI-based Models for Population Pharmacokinetic Prediction.](https://europepmc.org/article/MED/41254220)
+## 1. [AI for NONMEM Coding in Pharmacometrics Research and Education: Shortcut or Pitfall?](https://europepmc.org/article/MED/41187068)
 
 - **Selection:** Archive article (2020+ fallback)
-- **Authors:** Mao B, Gao Y, Xu C, Macha S, Shao S, Ahamadi M
-- **Venue/source:** The AAPS journal
-- **Publication date:** 2025-11-18
-- **DOI:** 10.1208/s12248-025-01121-x
+- **Authors:** Zheng W, Wang W, Kirkpatrick CMJ, Landersdorfer CB, Yao H, Zhou J
+- **Venue/source:** CPT: pharmacometrics & systems pharmacology
+- **Publication date:** 2025-11-04
+- **DOI:** 10.1002/psp4.70125
 
 ### Abstract-only interpretation
 
-- **Prior limitation:** However, the development of artificial intelligence (AI) presents a potential improvement in predictive performance and computational efficiency.
-- **Methodological contribution:** This study evaluates the effectiveness of AI-based MIDD methods for PPK analysis by comparing them against traditional nonlinear mixed-effects (NLME)-based methods (e.g., NONMEM).
-- **What becomes possible:** Neural ODE models showed good performance, providing strong performance and explainability with large datasets.
-- **Why it matters:** These findings underscore the potential of AI/ML methodologies to complement or enhance traditional PPK modeling approaches in MIDD, highlighting their applicability in future pharmacometrics workflows.
+- **Prior limitation:** However, user review and refinement remain essential, especially for complex models with special dataset alignment or advanced coding techniques.
+- **Methodological contribution:** In this study, we evaluated the ability of seven Large Language Models (LLMs) to generate NONMEM codes across 13 pharmacometrics tasks, including a range of population pharmacokinetic (PK) and pharmacodynamic (PD) models.
+- **What becomes possible:** This work provides a benchmark for current LLMs' performance in NONMEM coding and introduces a practical prompt that can facilitate more accurate and efficient use of AI in pharmacometrics research and education.
+- **Why it matters:** Not stated in the available abstract.
 
 - **Relevance score:** 50/100 — PK 30, AI 10, method 10, title intersection 0
 - **Summary method:** Abstract-only extractive summary
@@ -57,10 +58,10 @@ Unfinished date windows are resumed on the next eligible run. API cursors are no
 <details>
 <summary>Abstract and screening evidence</summary>
 
-- **Abstract:** Model-informed drug development (MIDD) plays an important role in pharmacometrics by leveraging mathematical models to optimize drug dosing strategies. Traditional methods such as nonlinear mixed effects modeling (NONMEM) have long been the gold standard in population pharmacokinetic (PPK) modeling. However, the development of artificial intelligence (AI) presents a potential improvement in predictive performance and computational efficiency. This study evaluates the effectiveness of AI-based MIDD methods for PPK analysis by comparing them against traditional nonlinear mixed-effects (NLME)-based methods (e.g., NONMEM). We tested five machine learning (ML) models, three deep learning (DL) models, and a neural ordinary differential equations (ODE) model on both simulated and real clinical datasets under different scenarios, assessing predictive performance with metrics such as root mean squared error (RMSE), mean absolute error (MAE), and coefficient of determination (R 2 ). Simulated datasets with known ground truth were created using a two-compartment model, while the real clinical dataset included data from 1,770 patients pooled from multiple clinical trials. Results indicate that AI/ML models often outperform NONMEM, with variations in performance depending on model type and data characteristics. Neural ODE models showed good performance, providing strong performance and exp…
-- **PopPK/pharmacometrics terms:** population pharmacokinetic, pharmacometrics, nonlinear mixed effects, nlme
-- **AI/ML terms:** machine learning, artificial intelligence, deep learning, neural ode
-- **Method terms:** None
+- **Abstract:** Artificial intelligence (AI) is increasingly being explored as a tool to support pharmacometric modeling, particularly in addressing the coding challenges associated with NONMEM. In this study, we evaluated the ability of seven Large Language Models (LLMs) to generate NONMEM codes across 13 pharmacometrics tasks, including a range of population pharmacokinetic (PK) and pharmacodynamic (PD) models. We further developed a standardized scoring rubric to assess code accuracy and created an optimized prompt to improve LLM performance. Our results showed that the OpenAI o1 and gpt-4.1 models achieved the best performance, both generating codes with great accuracy for all tasks when using our optimized prompt. Overall, LLMs performed well in writing basic NONMEM model structures, providing a useful foundation for pharmacometrics model coding. However, user review and refinement remain essential, especially for complex models with special dataset alignment or advanced coding techniques. We also discussed the applications of AI in pharmacometrics education, particularly strategies to prevent overreliance on AI for coding. This work provides a benchmark for current LLMs' performance in NONMEM coding and introduces a practical prompt that can facilitate more accurate and efficient use of AI in pharmacometrics research and education.
+- **PopPK/pharmacometrics terms:** pharmacometrics, population pharmacokinetic, pharmacometric
+- **AI/ML terms:** artificial intelligence, llm
+- **Method terms:** benchmark
 
 </details>
 
