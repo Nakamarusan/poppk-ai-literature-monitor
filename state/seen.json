@@ -1,36 +1,37 @@
 {
-  "last_delivery_date_jst": "2026-12-03",
-  "last_notification_url": "https://github.com/Nakamarusan/poppk-ai-literature-monitor/issues/116",
+  "last_delivery_date_jst": "2026-12-04",
+  "last_notification_url": "https://github.com/Nakamarusan/poppk-ai-literature-monitor/issues/117",
+  "last_optional_source_errors": {
+    "arXiv": {
+      "at_utc": "2026-12-03T21:17:32.255475+00:00",
+      "message": "HTTP 429: Rate exceeded."
+    }
+  },
   "last_run": {
     "archive": {
-      "cached_candidates_before": 24,
+      "cached_candidates_before": 23,
       "completed_windows": 2,
-      "eligible_candidates": 24,
+      "eligible_candidates": 23,
       "exhausted": false,
       "note": "Screening counts are per retrieved page; a record can recur across queries or split windows.",
-      "pending_windows": 986,
+      "pending_windows": 1005,
       "repeated_pages": 0,
       "requests": 0,
       "screening": {},
       "split_windows": 0
     },
-    "checked_at": "2026-12-03 02:12 JST",
+    "checked_at": "2026-12-04 06:17 JST",
     "delivery_status": "sent",
     "notification_urls": [
-      "https://github.com/Nakamarusan/poppk-ai-literature-monitor/issues/116"
+      "https://github.com/Nakamarusan/poppk-ai-literature-monitor/issues/117"
     ],
     "recent_coverage": {
       "Crossref": {
         "failed_queries": 0,
-        "limited_queries": 16,
+        "limited_queries": 17,
         "pages": 35
       },
       "Europe PMC": {
-        "failed_queries": 0,
-        "limited_queries": 0,
-        "pages": 1
-      },
-      "arXiv": {
         "failed_queries": 0,
         "limited_queries": 0,
         "pages": 1
@@ -38,13 +39,13 @@
     },
     "recent_screening": {
       "already_reported": 2,
-      "duplicates": 2375,
-      "excluded_publication_type": 144,
-      "missing_ai_evidence": 13,
+      "duplicates": 2400,
+      "excluded_publication_type": 146,
+      "missing_ai_evidence": 22,
       "missing_method_evidence": 1,
-      "missing_pk_evidence": 2616,
-      "retrieved": 5151,
-      "unique": 2776
+      "missing_pk_evidence": 2607,
+      "retrieved": 5178,
+      "unique": 2778
     },
     "selected_count": 1,
     "selection_status": "selected",
@@ -52,8 +53,8 @@
     "source_status": "ok",
     "warnings": {}
   },
-  "last_selection_date_jst": "2026-12-03",
-  "last_success_utc": "2026-12-02T17:12:37.753286+00:00",
+  "last_selection_date_jst": "2026-12-04",
+  "last_success_utc": "2026-12-03T21:17:32.255475+00:00",
   "pending_notifications": [],
   "schema_version": 1,
   "seen": {
@@ -116,6 +117,12 @@
       "selected_at": "2026-12-02T17:12:37.753286+00:00",
       "selection_type": "historical",
       "title": "AI for NONMEM Coding in Pharmacometrics Research and Education: Shortcut or Pitfall?"
+    },
+    "doi:10.1002/psp4.70129": {
+      "doi": "10.1002/psp4.70129",
+      "selected_at": "2026-12-03T21:17:32.255475+00:00",
+      "selection_type": "historical",
+      "title": "Redefining Parameter Estimation and Covariate Selection via Variational Autoencoders: One Run Is All You Need."
     },
     "doi:10.1002/psp4.70147": {
       "doi": "10.1002/psp4.70147",
@@ -893,6 +900,12 @@
       "selected_at": "2026-11-01T00:36:52.833971+00:00",
       "selection_type": "historical",
       "title": "Artificial intelligence coupled to pharmacometrics modelling to tailor malaria and tuberculosis treatment in Africa."
+    },
+    "source:europe pmc:med:41186137": {
+      "doi": "10.1002/psp4.70129",
+      "selected_at": "2026-12-03T21:17:32.255475+00:00",
+      "selection_type": "historical",
+      "title": "Redefining Parameter Estimation and Covariate Selection via Variational Autoencoders: One Run Is All You Need."
     },
     "source:europe pmc:med:41187068": {
       "doi": "10.1002/psp4.70125",
@@ -1750,6 +1763,12 @@
       "selection_type": "new",
       "title": "A unified deep reinforcement learning framework for precision dosing across multiple drugs: a proof of concept."
     },
+    "title:b82f4870a2174c4ecfee67f4": {
+      "doi": "10.1002/psp4.70129",
+      "selected_at": "2026-12-03T21:17:32.255475+00:00",
+      "selection_type": "historical",
+      "title": "Redefining Parameter Estimation and Covariate Selection via Variational Autoencoders: One Run Is All You Need."
+    },
     "title:b940fa785af583e96d32a3c3": {
       "doi": "10.1002/psp4.70239",
       "selected_at": "2026-10-10T01:26:31.002513+00:00",
@@ -1943,21 +1962,21 @@
     }
   },
   "source_attempt_dates": {
-    "arxiv": "2026-12-03"
+    "arxiv": "2026-12-04"
   },
   "source_health": {
     "arxiv": {
-      "last_attempt_utc": "2026-12-02T17:12:37.753286+00:00",
-      "records": 0,
-      "status": "ok"
+      "last_attempt_utc": "2026-12-03T21:17:32.255475+00:00",
+      "message": "HTTP 429: Rate exceeded.",
+      "status": "error"
     },
     "crossref": {
-      "last_attempt_utc": "2026-12-02T17:12:37.753286+00:00",
-      "records": 5148,
+      "last_attempt_utc": "2026-12-03T21:17:32.255475+00:00",
+      "records": 5175,
       "status": "ok"
     },
     "europe_pmc": {
-      "last_attempt_utc": "2026-12-02T17:12:37.753286+00:00",
+      "last_attempt_utc": "2026-12-03T21:17:32.255475+00:00",
       "records": 3,
       "status": "ok"
     }
