@@ -2,7 +2,7 @@
 
 # PopPK × AI Methodology Literature Report
 
-Run time: 2026-12-04 06:17 JST
+Run time: 2026-12-04 19:53 JST
 Source retrieval: **Complete**
 New articles: **0**
 Archive selections: **1** (unreported papers published since 2020)
@@ -11,30 +11,27 @@ Evidence basis: titles and abstracts are used for screening; all interpretations
 
 Source counts and warnings describe this run. Daily selections are retained when a later retry refreshes the report status.
 
-Recent-search records: Crossref 5175, Europe PMC 3
+Recent-search records: Crossref 5219, Europe PMC 3
+
 
 ## Selection and search coverage
 
-Selection outcome: **selected**
-Papers selected in this run: **1**
+Selection outcome: **already_selected_today**
+Papers selected in this run: **0**
 Retrieval success does not mean that a paper was selected or that all literature was searched.
 
 - Europe PMC: 1 pages; 0 capped queries; 0 failed queries.
-- Crossref: 35 pages; 17 capped queries; 0 failed queries.
+- Crossref: 35 pages; 16 capped queries; 0 failed queries.
 
 Recent screening (one exclusion reason per unique record):
-- retrieved: 5178
-- unique: 2778
-- duplicates: 2400
+- retrieved: 5222
+- unique: 2832
+- duplicates: 2390
 - missing method evidence: 1
 - already reported: 2
-- missing pk evidence: 2607
+- missing pk evidence: 2658
 - missing ai evidence: 22
-- excluded publication type: 146
-
-Archive candidates available: 23; unvisited/unfinished windows: 1005; completed windows: 2.
-Unfinished date windows are resumed on the next eligible run. API cursors are not stored across days.
-
+- excluded publication type: 149
 
 ## 1. [Redefining Parameter Estimation and Covariate Selection via Variational Autoencoders: One Run Is All You Need.](https://europepmc.org/article/MED/41186137)
 
