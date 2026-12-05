@@ -1,6 +1,86 @@
 {
   "articles": [
     {
+      "abstract": "Background : Large Language Models (LLMs) have driven significant advances in artificial intelligence (AI), with transformative applications across numerous scientific fields, including biomedical research and drug development. However, despite growing interest in adjacent domains, their adoption in pharmacometrics, a discipline central to model-informed drug development (MIDD), remains limited. This study aims to systematically explore the potential role of LLMs across the pharmacometrics workflow, from data processing to model development and reporting. Methods : We conducted a comprehensive literature review to identify documented applications of LLMs in pharmacometrics. We also analyzed relevant use cases from related scientific domains and structured these insights into a conceptual framework outlining potential pharmacometrics tasks that could benefit from LLMs. Results: Our analysis revealed that studies reporting LLMs in pharmacometrics are few and mainly limited to code generation in general-purpose programming languages. Nonetheless, broader applications are theoretically plausible and technically feasible, including information retrieval and synthesis, data collection and formatting, model coding, PK/PD model development, support to PBPK and QSP modeling, report writing and pharmacometrics education. We also discussed visionary applications such as LLM-enabled predictive modeling and digital twins. However, challenges such as hallucinations, lack of reproducibility, and the underrepresentation of pharmacometrics data in training corpora limit the actual applicability. Conclusions : LLMs are unlikely to replace mechanistic pharmacometrics models but hold great potential as assistive tools. Realizing this potential will require domain-specific fine-tuning, retrieval-augmented strategies, and rigorous validation. A hybrid future, integrating human expertise, traditional modeling, and AI, could define the next frontier for innovation in MIDD.",
+      "authors": [
+        "Tosca EM",
+        "Aiello L",
+        "De Carlo A",
+        "Magni P"
+      ],
+      "doi": "10.3390/pharmaceutics17101274",
+      "evidence": {
+        "abstract_terms": {
+          "ai": [
+            "artificial intelligence",
+            "llm"
+          ],
+          "method": [
+            "framework",
+            "model development",
+            "workflow",
+            "validation"
+          ],
+          "pk": [
+            "pharmacometrics",
+            "qsp"
+          ]
+        },
+        "basis": "abstract-only",
+        "terms": {
+          "ai": [
+            "artificial intelligence",
+            "llm"
+          ],
+          "method": [
+            "framework",
+            "model development",
+            "workflow",
+            "validation"
+          ],
+          "pk": [
+            "pharmacometrics",
+            "qsp"
+          ]
+        },
+        "title_terms": {
+          "ai": [],
+          "method": [],
+          "pk": [
+            "pharmacometrics"
+          ]
+        }
+      },
+      "id": "doi:10.3390/pharmaceutics17101274",
+      "publication_date": "2025-09-29",
+      "reported_at": "2026-12-05 12:16 JST",
+      "score": {
+        "components": {
+          "ai": 10,
+          "intersection": 0,
+          "method": 10,
+          "pk": 30,
+          "total": 50
+        },
+        "priority": "Medium",
+        "total": 50
+      },
+      "selection_type": "historical",
+      "sources": [
+        "Europe PMC"
+      ],
+      "summary": {
+        "contribution": "This study aims to systematically explore the potential role of LLMs across the pharmacometrics workflow, from data processing to model development and reporting.",
+        "new_capability": "A hybrid future, integrating human expertise, traditional modeling, and AI, could define the next frontier for innovation in MIDD.",
+        "prior_limitation": "However, despite growing interest in adjacent domains, their adoption in pharmacometrics, a discipline central to model-informed drug development (MIDD), remains limited.",
+        "significance": "However, challenges such as hallucinations, lack of reproducibility, and the underrepresentation of pharmacometrics data in training corpora limit the actual applicability.",
+        "source": "Abstract-only extractive summary"
+      },
+      "title": "Pharmacometrics in the Age of Large Language Models: A Vision of the Future.",
+      "url": "https://europepmc.org/article/MED/41155911",
+      "venue": "Pharmaceutics"
+    },
+    {
       "abstract": "Generative Artificial Intelligence (AI) frameworks, such as Variational Autoencoders (VAEs), have proven powerful in learning structured representations from complex, high-dimensional data. In pharmacometrics (PMX), nonlinear mixed effects (NLME) modeling is widely used to capture inter-individual variability and link covariates to characterize parameters with the goal of informing key decisions in drug research and development. This research combines the strengths of both approaches by introducing a VAE framework specifically designed for NLME modeling. The proposed method integrates the flexibility of generative AI with the interpretability and robustness of mechanism-based PMX modeling. To advance covariate selection in PMX, we replace the Evidence Lower Bound objective in VAEs with an objective function based on the corrected Bayesian information criterion. This enables the simultaneous evaluation of all potential covariate-parameter combinations, thereby allowing for automated and joint estimation of population parameters and covariate selection within a single run. Manual selection and repeated model fitting across covariate combinations are no longer required. We demonstrate the effectiveness of this combined AI-PMX approach with two representative cases. As the first generative AI-based optimization method for NLME modeling, the VAE achieves high-quality results in a single run, outperforming traditional stepwise procedures in terms of efficiency. As such, the presented approach facilitates automated model development, advancing PMX and its applications in model-informed drug development.",
       "authors": [
         "Rohleff J",
@@ -8180,12 +8260,25 @@
       "venue": "Europe PMC"
     }
   ],
-  "last_scan_at": "2026-12-04 19:53 JST",
+  "last_scan_at": "2026-12-05 12:16 JST",
   "run_status": {
-    "archive": {},
-    "checked_at": "2026-12-04 19:53 JST",
-    "delivery_status": "no_new_notice",
-    "notification_urls": [],
+    "archive": {
+      "cached_candidates_before": 22,
+      "completed_windows": 2,
+      "eligible_candidates": 22,
+      "exhausted": false,
+      "note": "Screening counts are per retrieved page; a record can recur across queries or split windows.",
+      "pending_windows": 1024,
+      "repeated_pages": 0,
+      "requests": 0,
+      "screening": {},
+      "split_windows": 0
+    },
+    "checked_at": "2026-12-05 12:16 JST",
+    "delivery_status": "sent",
+    "notification_urls": [
+      "https://github.com/Nakamarusan/poppk-ai-literature-monitor/issues/118"
+    ],
     "recent_coverage": {
       "Crossref": {
         "failed_queries": 0,
@@ -8196,21 +8289,26 @@
         "failed_queries": 0,
         "limited_queries": 0,
         "pages": 1
+      },
+      "arXiv": {
+        "failed_queries": 0,
+        "limited_queries": 0,
+        "pages": 1
       }
     },
     "recent_screening": {
-      "already_reported": 2,
-      "duplicates": 2390,
-      "excluded_publication_type": 149,
-      "missing_ai_evidence": 22,
+      "already_reported": 1,
+      "duplicates": 2427,
+      "excluded_publication_type": 151,
+      "missing_ai_evidence": 21,
       "missing_method_evidence": 1,
-      "missing_pk_evidence": 2658,
-      "retrieved": 5222,
-      "unique": 2832
+      "missing_pk_evidence": 2616,
+      "retrieved": 5217,
+      "unique": 2790
     },
-    "selected_count": 0,
-    "selection_status": "already_selected_today",
-    "selection_type": "none",
+    "selected_count": 1,
+    "selection_status": "selected",
+    "selection_type": "historical",
     "source_status": "ok",
     "warnings": {}
   },

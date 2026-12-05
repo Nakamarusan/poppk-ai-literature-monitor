@@ -1,11 +1,24 @@
 {
-  "last_delivery_date_jst": "2026-12-04",
-  "last_notification_url": "https://github.com/Nakamarusan/poppk-ai-literature-monitor/issues/117",
+  "last_delivery_date_jst": "2026-12-05",
+  "last_notification_url": "https://github.com/Nakamarusan/poppk-ai-literature-monitor/issues/118",
   "last_run": {
-    "archive": {},
-    "checked_at": "2026-12-04 19:53 JST",
-    "delivery_status": "no_new_notice",
-    "notification_urls": [],
+    "archive": {
+      "cached_candidates_before": 22,
+      "completed_windows": 2,
+      "eligible_candidates": 22,
+      "exhausted": false,
+      "note": "Screening counts are per retrieved page; a record can recur across queries or split windows.",
+      "pending_windows": 1024,
+      "repeated_pages": 0,
+      "requests": 0,
+      "screening": {},
+      "split_windows": 0
+    },
+    "checked_at": "2026-12-05 12:16 JST",
+    "delivery_status": "sent",
+    "notification_urls": [
+      "https://github.com/Nakamarusan/poppk-ai-literature-monitor/issues/118"
+    ],
     "recent_coverage": {
       "Crossref": {
         "failed_queries": 0,
@@ -16,26 +29,31 @@
         "failed_queries": 0,
         "limited_queries": 0,
         "pages": 1
+      },
+      "arXiv": {
+        "failed_queries": 0,
+        "limited_queries": 0,
+        "pages": 1
       }
     },
     "recent_screening": {
-      "already_reported": 2,
-      "duplicates": 2390,
-      "excluded_publication_type": 149,
-      "missing_ai_evidence": 22,
+      "already_reported": 1,
+      "duplicates": 2427,
+      "excluded_publication_type": 151,
+      "missing_ai_evidence": 21,
       "missing_method_evidence": 1,
-      "missing_pk_evidence": 2658,
-      "retrieved": 5222,
-      "unique": 2832
+      "missing_pk_evidence": 2616,
+      "retrieved": 5217,
+      "unique": 2790
     },
-    "selected_count": 0,
-    "selection_status": "already_selected_today",
-    "selection_type": "none",
+    "selected_count": 1,
+    "selection_status": "selected",
+    "selection_type": "historical",
     "source_status": "ok",
     "warnings": {}
   },
-  "last_selection_date_jst": "2026-12-04",
-  "last_success_utc": "2026-12-04T10:53:48.072431+00:00",
+  "last_selection_date_jst": "2026-12-05",
+  "last_success_utc": "2026-12-05T03:16:12.158348+00:00",
   "pending_notifications": [],
   "schema_version": 1,
   "seen": {
@@ -572,6 +590,12 @@
       "selection_type": "new",
       "title": "From Drug Levels to Precision Pharmacotherapy: Integrating Pharmacokinetics, Pharmacodynamics and Biomarkers for Individualized Antiseizure Medication Optimization"
     },
+    "doi:10.3390/pharmaceutics17101274": {
+      "doi": "10.3390/pharmaceutics17101274",
+      "selected_at": "2026-12-05T03:16:12.158348+00:00",
+      "selection_type": "historical",
+      "title": "Pharmacometrics in the Age of Large Language Models: A Vision of the Future."
+    },
     "doi:10.3390/pharmaceutics18040501": {
       "doi": "10.3390/pharmaceutics18040501",
       "notified_at": "2026-09-02T23:46:45.286041+00:00",
@@ -881,6 +905,12 @@
       "selected_at": "2026-11-01T00:36:52.833971+00:00",
       "selection_type": "historical",
       "title": "Artificial intelligence coupled to pharmacometrics modelling to tailor malaria and tuberculosis treatment in Africa."
+    },
+    "source:europe pmc:med:41155911": {
+      "doi": "10.3390/pharmaceutics17101274",
+      "selected_at": "2026-12-05T03:16:12.158348+00:00",
+      "selection_type": "historical",
+      "title": "Pharmacometrics in the Age of Large Language Models: A Vision of the Future."
     },
     "source:europe pmc:med:41186137": {
       "doi": "10.1002/psp4.70129",
@@ -1481,6 +1511,12 @@
       "selection_type": "historical",
       "title": "Multi-objective optimization in population pharmacokinetic model selection and optimization: application of NSGA-II in pyDarwin."
     },
+    "title:35c1ede348e615f937da5e5d": {
+      "doi": "10.3390/pharmaceutics17101274",
+      "selected_at": "2026-12-05T03:16:12.158348+00:00",
+      "selection_type": "historical",
+      "title": "Pharmacometrics in the Age of Large Language Models: A Vision of the Future."
+    },
     "title:35d96c811ded48ad6c3f0f31": {
       "doi": "10.1002/bcp.70448",
       "selected_at": "2026-10-24T23:56:29.642026+00:00",
@@ -1943,22 +1979,22 @@
     }
   },
   "source_attempt_dates": {
-    "arxiv": "2026-12-04"
+    "arxiv": "2026-12-05"
   },
   "source_health": {
     "arxiv": {
-      "last_attempt_utc": "2026-12-03T21:17:32.255475+00:00",
-      "message": "HTTP 429: Rate exceeded.",
-      "status": "error"
+      "last_attempt_utc": "2026-12-05T03:16:12.158348+00:00",
+      "records": 0,
+      "status": "ok"
     },
     "crossref": {
-      "last_attempt_utc": "2026-12-04T10:53:48.072431+00:00",
-      "records": 5219,
+      "last_attempt_utc": "2026-12-05T03:16:12.158348+00:00",
+      "records": 5215,
       "status": "ok"
     },
     "europe_pmc": {
-      "last_attempt_utc": "2026-12-04T10:53:48.072431+00:00",
-      "records": 3,
+      "last_attempt_utc": "2026-12-05T03:16:12.158348+00:00",
+      "records": 2,
       "status": "ok"
     }
   }
