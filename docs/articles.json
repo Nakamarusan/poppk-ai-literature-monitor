@@ -1,24 +1,24 @@
 {
   "schema_version": 2,
   "evidence_basis": "abstract-only",
-  "last_scan_at": "2026-12-05 12:16 JST",
+  "last_scan_at": "2026-12-06 11:55 JST",
   "run_status": {
     "archive": {
-      "cached_candidates_before": 22,
+      "cached_candidates_before": 21,
       "completed_windows": 2,
-      "eligible_candidates": 22,
+      "eligible_candidates": 21,
       "exhausted": false,
       "note": "Screening counts are per retrieved page; a record can recur across queries or split windows.",
-      "pending_windows": 1024,
+      "pending_windows": 1043,
       "repeated_pages": 0,
       "requests": 0,
       "screening": {},
       "split_windows": 0
     },
-    "checked_at": "2026-12-05 12:16 JST",
+    "checked_at": "2026-12-06 11:55 JST",
     "delivery_status": "sent",
     "notification_urls": [
-      "https://github.com/Nakamarusan/poppk-ai-literature-monitor/issues/118"
+      "https://github.com/Nakamarusan/poppk-ai-literature-monitor/issues/119"
     ],
     "recent_coverage": {
       "Crossref": {
@@ -39,13 +39,13 @@
     },
     "recent_screening": {
       "already_reported": 1,
-      "duplicates": 2427,
-      "excluded_publication_type": 151,
-      "missing_ai_evidence": 21,
+      "duplicates": 2411,
+      "excluded_publication_type": 143,
+      "missing_ai_evidence": 19,
       "missing_method_evidence": 1,
-      "missing_pk_evidence": 2616,
-      "retrieved": 5217,
-      "unique": 2790
+      "missing_pk_evidence": 2635,
+      "retrieved": 5210,
+      "unique": 2799
     },
     "selected_count": 1,
     "selection_status": "selected",
@@ -53,14 +53,89 @@
     "source_status": "ok",
     "warnings": {}
   },
-  "article_count": 105,
+  "article_count": 106,
   "new_count": 33,
-  "historical_count": 72,
+  "historical_count": 73,
   "years": [
     "2026",
     "2025"
   ],
   "articles": [
+    {
+      "abstract": "Background Mycophenolate mofetil (MMF) is widely used as an immunosuppressant in kidney transplantation. The pharmacokinetics (PK) of its active metabolite, mycophenolic acid (MPA), exhibit significant inter- and intra-individual variability. The early post-operative period is crucial for renal function recovery, and MPA exposure is linked to acute rejection. Due to the difficulty of implementing intensive sampling, limited sampling strategies (LSSs) are clinically important for MMF therapeutic drug monitoring for early-stage kidney transplant patients. Methods Demographic data, MPA plasma drug concentrations, and laboratory results for 137 patients in early period after kidney transplantation (within 30 days after surgery) were retrospectively analyzed. A population pharmacokinetic (PPK) model for MMF was developed using nonlinear mixed-effects modeling to assess the impact of covariates on the PK characteristics of MPA. Individualized initial dosing regimens were proposed based on Monte Carlo simulations. Using virtual population data, LSSs were developed through multiple linear regression (MLR), Bayesian estimation, and machine learning (ML). Results A two-compartment model with first-order absorption with a lag time and first-order elimination best described the PK data of MPA. Sex and weight were identified as significant covariates for CL/F and Vc/F, respectively. The recommended initial dose for male patients was 0.75 or 1 g twice daily, while for female patients, it was 0.5 or 0.75 g twice daily. The Bayesian estimation demonstrated the lowest prediction error among the LSSs approaches. Conclusion A PPK model and LSSs for MMF in Chinese kidney transplant patients in the early post-operative period were successfully developed, providing a valuable reference for MMF therapeutic drug monitoring.",
+      "authors": [
+        "Deng K",
+        "Liu J",
+        "Liu Y",
+        "Huang J",
+        "Xi Q",
+        "Yang G"
+      ],
+      "doi": "10.1111/ctr.70275",
+      "evidence": {
+        "abstract_terms": {
+          "ai": [
+            "machine learning"
+          ],
+          "method": [
+            "estimation"
+          ],
+          "pk": [
+            "population pharmacokinetic",
+            "nonlinear mixed effects"
+          ]
+        },
+        "basis": "abstract-only",
+        "terms": {
+          "ai": [
+            "machine learning"
+          ],
+          "method": [
+            "estimation"
+          ],
+          "pk": [
+            "population pharmacokinetics",
+            "population pharmacokinetic",
+            "nonlinear mixed effects"
+          ]
+        },
+        "title_terms": {
+          "ai": [],
+          "method": [],
+          "pk": [
+            "population pharmacokinetics"
+          ]
+        }
+      },
+      "id": "doi:10.1111/ctr.70275",
+      "publication_date": "2025-08-01",
+      "reported_at": "2026-12-06 11:55 JST",
+      "score": {
+        "components": {
+          "ai": 10,
+          "intersection": 0,
+          "method": 10,
+          "pk": 30,
+          "total": 50
+        },
+        "priority": "Medium",
+        "total": 50
+      },
+      "selection_type": "historical",
+      "sources": [
+        "Europe PMC"
+      ],
+      "summary": {
+        "contribution": "Not stated in the available abstract.",
+        "new_capability": "The Bayesian estimation demonstrated the lowest prediction error among the LSSs approaches.",
+        "prior_limitation": "Due to the difficulty of implementing intensive sampling, limited sampling strategies (LSSs) are clinically important for MMF therapeutic drug monitoring for early-stage kidney transplant patients.",
+        "significance": "Conclusion A PPK model and LSSs for MMF in Chinese kidney transplant patients in the early post-operative period were successfully developed, providing a valuable reference for MMF therapeutic drug monitoring.",
+        "source": "Abstract-only extractive summary"
+      },
+      "title": "Population Pharmacokinetics and Limited Sampling Strategy of Mycophenolate Mofetil for Patients in Early Period After Kidney Transplantation.",
+      "url": "https://europepmc.org/article/MED/40802254",
+      "venue": "Clinical transplantation"
+    },
     {
       "abstract": "Background : Large Language Models (LLMs) have driven significant advances in artificial intelligence (AI), with transformative applications across numerous scientific fields, including biomedical research and drug development. However, despite growing interest in adjacent domains, their adoption in pharmacometrics, a discipline central to model-informed drug development (MIDD), remains limited. This study aims to systematically explore the potential role of LLMs across the pharmacometrics workflow, from data processing to model development and reporting. Methods : We conducted a comprehensive literature review to identify documented applications of LLMs in pharmacometrics. We also analyzed relevant use cases from related scientific domains and structured these insights into a conceptual framework outlining potential pharmacometrics tasks that could benefit from LLMs. Results: Our analysis revealed that studies reporting LLMs in pharmacometrics are few and mainly limited to code generation in general-purpose programming languages. Nonetheless, broader applications are theoretically plausible and technically feasible, including information retrieval and synthesis, data collection and formatting, model coding, PK/PD model development, support to PBPK and QSP modeling, report writing and pharmacometrics education. We also discussed visionary applications such as LLM-enabled predictive modeling and digital twins. However, challenges such as hallucinations, lack of reproducibility, and the underrepresentation of pharmacometrics data in training corpora limit the actual applicability. Conclusions : LLMs are unlikely to replace mechanistic pharmacometrics models but hold great potential as assistive tools. Realizing this potential will require domain-specific fine-tuning, retrieval-augmented strategies, and rigorous validation. A hybrid future, integrating human expertise, traditional modeling, and AI, could define the next frontier for innovation in MIDD.",
       "authors": [
