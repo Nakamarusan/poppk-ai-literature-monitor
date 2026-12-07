@@ -1,23 +1,23 @@
 {
-  "last_delivery_date_jst": "2026-12-06",
-  "last_notification_url": "https://github.com/Nakamarusan/poppk-ai-literature-monitor/issues/119",
+  "last_delivery_date_jst": "2026-12-07",
+  "last_notification_url": "https://github.com/Nakamarusan/poppk-ai-literature-monitor/issues/120",
   "last_run": {
     "archive": {
-      "cached_candidates_before": 21,
+      "cached_candidates_before": 20,
       "completed_windows": 2,
-      "eligible_candidates": 21,
+      "eligible_candidates": 20,
       "exhausted": false,
       "note": "Screening counts are per retrieved page; a record can recur across queries or split windows.",
-      "pending_windows": 1043,
+      "pending_windows": 1062,
       "repeated_pages": 0,
       "requests": 0,
       "screening": {},
       "split_windows": 0
     },
-    "checked_at": "2026-12-06 11:55 JST",
+    "checked_at": "2026-12-07 11:58 JST",
     "delivery_status": "sent",
     "notification_urls": [
-      "https://github.com/Nakamarusan/poppk-ai-literature-monitor/issues/119"
+      "https://github.com/Nakamarusan/poppk-ai-literature-monitor/issues/120"
     ],
     "recent_coverage": {
       "Crossref": {
@@ -39,12 +39,12 @@
     "recent_screening": {
       "already_reported": 1,
       "duplicates": 2411,
-      "excluded_publication_type": 143,
-      "missing_ai_evidence": 19,
+      "excluded_publication_type": 145,
+      "missing_ai_evidence": 18,
       "missing_method_evidence": 1,
-      "missing_pk_evidence": 2635,
-      "retrieved": 5210,
-      "unique": 2799
+      "missing_pk_evidence": 2623,
+      "retrieved": 5199,
+      "unique": 2788
     },
     "selected_count": 1,
     "selection_status": "selected",
@@ -52,8 +52,8 @@
     "source_status": "ok",
     "warnings": {}
   },
-  "last_selection_date_jst": "2026-12-06",
-  "last_success_utc": "2026-12-06T02:55:25.605491+00:00",
+  "last_selection_date_jst": "2026-12-07",
+  "last_success_utc": "2026-12-07T02:58:03.882610+00:00",
   "pending_notifications": [],
   "schema_version": 1,
   "seen": {
@@ -104,6 +104,12 @@
       "selected_at": "2026-11-18T03:16:08.199396+00:00",
       "selection_type": "historical",
       "title": "Shap-Cov: An Explainable Machine Learning Based Workflow for Rapid Covariate Identification in Population Modeling."
+    },
+    "doi:10.1002/psp4.70067": {
+      "doi": "10.1002/psp4.70067",
+      "selected_at": "2026-12-07T02:58:03.882610+00:00",
+      "selection_type": "historical",
+      "title": "Pirana and Integrated PMX Tools, a Workbench for NONMEM, NLME, pyDarwin, and RsNLME."
     },
     "doi:10.1002/psp4.70084": {
       "doi": "10.1002/psp4.70084",
@@ -857,6 +863,12 @@
       "selected_at": "2026-11-18T03:16:08.199396+00:00",
       "selection_type": "historical",
       "title": "Shap-Cov: An Explainable Machine Learning Based Workflow for Rapid Covariate Identification in Population Modeling."
+    },
+    "source:europe pmc:med:40613737": {
+      "doi": "10.1002/psp4.70067",
+      "selected_at": "2026-12-07T02:58:03.882610+00:00",
+      "selection_type": "historical",
+      "title": "Pirana and Integrated PMX Tools, a Workbench for NONMEM, NLME, pyDarwin, and RsNLME."
     },
     "source:europe pmc:med:40617982": {
       "doi": "10.1007/s00228-025-03874-y",
@@ -1912,6 +1924,12 @@
       "selection_type": "new",
       "title": "A machine learning framework for precision dosing of daptomycin across diverse disease states"
     },
+    "title:d863139e3dfe9bbcf0fce75e": {
+      "doi": "10.1002/psp4.70067",
+      "selected_at": "2026-12-07T02:58:03.882610+00:00",
+      "selection_type": "historical",
+      "title": "Pirana and Integrated PMX Tools, a Workbench for NONMEM, NLME, pyDarwin, and RsNLME."
+    },
     "title:d91544e06f1a9a12eec9a185": {
       "doi": "10.64898/2026.04.30.26352154",
       "notified_at": "2026-09-28T00:15:09.879864+00:00",
@@ -1997,22 +2015,22 @@
     }
   },
   "source_attempt_dates": {
-    "arxiv": "2026-12-06"
+    "arxiv": "2026-12-07"
   },
   "source_health": {
     "arxiv": {
-      "last_attempt_utc": "2026-12-06T02:55:25.605491+00:00",
+      "last_attempt_utc": "2026-12-07T02:58:03.882610+00:00",
       "records": 0,
       "status": "ok"
     },
     "crossref": {
-      "last_attempt_utc": "2026-12-06T02:55:25.605491+00:00",
-      "records": 5208,
+      "last_attempt_utc": "2026-12-07T02:58:03.882610+00:00",
+      "records": 5196,
       "status": "ok"
     },
     "europe_pmc": {
-      "last_attempt_utc": "2026-12-06T02:55:25.605491+00:00",
-      "records": 2,
+      "last_attempt_utc": "2026-12-07T02:58:03.882610+00:00",
+      "records": 3,
       "status": "ok"
     }
   }

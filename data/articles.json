@@ -1,6 +1,79 @@
 {
   "articles": [
     {
+      "abstract": "Keizer initially described Pirana as a workbench designed to streamline management of NONMEM modeling, visualization, and analysis. Initial versions of Pirana integrated tools included NONMEM and PSN. As new tools have become available to pharmacometricians, new capabilities have been added to Pirana. These capabilities include: Integration of the NLME engine via the R speaks NLME (RsNLME) package for developing NLME models Integration of a Shiny graphical interface for the construction of NLME models Integration of machine learning pyDarwin python package Integration of a Shiny interface for custom diagnostics including Goodness of Fit (GOF) plots, tables, Visual Predictive Check (VPC) and report shell generation Improved setup with support for parallel execution on a wide range of platforms In this tutorial, we present a full workflow demonstrating how to use Pirana to build, fit, post-process, and perform VPC on models using NONMEM and NLME. In addition, we show how to use the machine learning-driven pyDarwin package with Pirana to automatically search model structures, random effects, and covariate models.",
+      "authors": [
+        "Chen R",
+        "Sale M",
+        "Craig J",
+        "Tomashevskiy M",
+        "Mazur A",
+        "Hu S",
+        "Nieforth K"
+      ],
+      "doi": "10.1002/psp4.70067",
+      "evidence": {
+        "abstract_terms": {
+          "ai": [
+            "machine learning"
+          ],
+          "method": [
+            "workflow"
+          ],
+          "pk": [
+            "nlme"
+          ]
+        },
+        "basis": "abstract-only",
+        "terms": {
+          "ai": [
+            "machine learning"
+          ],
+          "method": [
+            "workflow"
+          ],
+          "pk": [
+            "nlme"
+          ]
+        },
+        "title_terms": {
+          "ai": [],
+          "method": [],
+          "pk": [
+            "nlme"
+          ]
+        }
+      },
+      "id": "doi:10.1002/psp4.70067",
+      "publication_date": "2025-07-04",
+      "reported_at": "2026-12-07 11:58 JST",
+      "score": {
+        "components": {
+          "ai": 10,
+          "intersection": 0,
+          "method": 10,
+          "pk": 30,
+          "total": 50
+        },
+        "priority": "Medium",
+        "total": 50
+      },
+      "selection_type": "historical",
+      "sources": [
+        "Europe PMC"
+      ],
+      "summary": {
+        "contribution": "These capabilities include: Integration of the NLME engine via the R speaks NLME (RsNLME) package for developing NLME models Integration of a Shiny graphical interface for the construction of NLME models Integration of machine learning pyDarwin python package Integration of a Shiny interface for custom diagnostics inc…",
+        "new_capability": "Not stated in the available abstract.",
+        "prior_limitation": "Not stated in the available abstract.",
+        "significance": "Not stated in the available abstract.",
+        "source": "Abstract-only extractive summary"
+      },
+      "title": "Pirana and Integrated PMX Tools, a Workbench for NONMEM, NLME, pyDarwin, and RsNLME.",
+      "url": "https://europepmc.org/article/MED/40613737",
+      "venue": "CPT: pharmacometrics & systems pharmacology"
+    },
+    {
       "abstract": "Background Mycophenolate mofetil (MMF) is widely used as an immunosuppressant in kidney transplantation. The pharmacokinetics (PK) of its active metabolite, mycophenolic acid (MPA), exhibit significant inter- and intra-individual variability. The early post-operative period is crucial for renal function recovery, and MPA exposure is linked to acute rejection. Due to the difficulty of implementing intensive sampling, limited sampling strategies (LSSs) are clinically important for MMF therapeutic drug monitoring for early-stage kidney transplant patients. Methods Demographic data, MPA plasma drug concentrations, and laboratory results for 137 patients in early period after kidney transplantation (within 30 days after surgery) were retrospectively analyzed. A population pharmacokinetic (PPK) model for MMF was developed using nonlinear mixed-effects modeling to assess the impact of covariates on the PK characteristics of MPA. Individualized initial dosing regimens were proposed based on Monte Carlo simulations. Using virtual population data, LSSs were developed through multiple linear regression (MLR), Bayesian estimation, and machine learning (ML). Results A two-compartment model with first-order absorption with a lag time and first-order elimination best described the PK data of MPA. Sex and weight were identified as significant covariates for CL/F and Vc/F, respectively. The recommended initial dose for male patients was 0.75 or 1 g twice daily, while for female patients, it was 0.5 or 0.75 g twice daily. The Bayesian estimation demonstrated the lowest prediction error among the LSSs approaches. Conclusion A PPK model and LSSs for MMF in Chinese kidney transplant patients in the early post-operative period were successfully developed, providing a valuable reference for MMF therapeutic drug monitoring.",
       "authors": [
         "Deng K",
@@ -8335,24 +8408,24 @@
       "venue": "Europe PMC"
     }
   ],
-  "last_scan_at": "2026-12-06 11:55 JST",
+  "last_scan_at": "2026-12-07 11:58 JST",
   "run_status": {
     "archive": {
-      "cached_candidates_before": 21,
+      "cached_candidates_before": 20,
       "completed_windows": 2,
-      "eligible_candidates": 21,
+      "eligible_candidates": 20,
       "exhausted": false,
       "note": "Screening counts are per retrieved page; a record can recur across queries or split windows.",
-      "pending_windows": 1043,
+      "pending_windows": 1062,
       "repeated_pages": 0,
       "requests": 0,
       "screening": {},
       "split_windows": 0
     },
-    "checked_at": "2026-12-06 11:55 JST",
+    "checked_at": "2026-12-07 11:58 JST",
     "delivery_status": "sent",
     "notification_urls": [
-      "https://github.com/Nakamarusan/poppk-ai-literature-monitor/issues/119"
+      "https://github.com/Nakamarusan/poppk-ai-literature-monitor/issues/120"
     ],
     "recent_coverage": {
       "Crossref": {
@@ -8374,12 +8447,12 @@
     "recent_screening": {
       "already_reported": 1,
       "duplicates": 2411,
-      "excluded_publication_type": 143,
-      "missing_ai_evidence": 19,
+      "excluded_publication_type": 145,
+      "missing_ai_evidence": 18,
       "missing_method_evidence": 1,
-      "missing_pk_evidence": 2635,
-      "retrieved": 5210,
-      "unique": 2799
+      "missing_pk_evidence": 2623,
+      "retrieved": 5199,
+      "unique": 2788
     },
     "selected_count": 1,
     "selection_status": "selected",
