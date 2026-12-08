@@ -1,24 +1,24 @@
 {
   "schema_version": 2,
   "evidence_basis": "abstract-only",
-  "last_scan_at": "2026-12-07 11:58 JST",
+  "last_scan_at": "2026-12-08 16:22 JST",
   "run_status": {
     "archive": {
-      "cached_candidates_before": 20,
+      "cached_candidates_before": 19,
       "completed_windows": 2,
-      "eligible_candidates": 20,
+      "eligible_candidates": 19,
       "exhausted": false,
       "note": "Screening counts are per retrieved page; a record can recur across queries or split windows.",
-      "pending_windows": 1062,
+      "pending_windows": 1081,
       "repeated_pages": 0,
       "requests": 0,
       "screening": {},
       "split_windows": 0
     },
-    "checked_at": "2026-12-07 11:58 JST",
+    "checked_at": "2026-12-08 16:22 JST",
     "delivery_status": "sent",
     "notification_urls": [
-      "https://github.com/Nakamarusan/poppk-ai-literature-monitor/issues/120"
+      "https://github.com/Nakamarusan/poppk-ai-literature-monitor/issues/121"
     ],
     "recent_coverage": {
       "Crossref": {
@@ -38,14 +38,13 @@
       }
     },
     "recent_screening": {
-      "already_reported": 1,
-      "duplicates": 2411,
-      "excluded_publication_type": 145,
-      "missing_ai_evidence": 18,
+      "duplicates": 2428,
+      "excluded_publication_type": 139,
+      "missing_ai_evidence": 16,
       "missing_method_evidence": 1,
-      "missing_pk_evidence": 2623,
-      "retrieved": 5199,
-      "unique": 2788
+      "missing_pk_evidence": 2624,
+      "retrieved": 5208,
+      "unique": 2780
     },
     "selected_count": 1,
     "selection_status": "selected",
@@ -53,14 +52,87 @@
     "source_status": "ok",
     "warnings": {}
   },
-  "article_count": 107,
+  "article_count": 108,
   "new_count": 33,
-  "historical_count": 74,
+  "historical_count": 75,
   "years": [
     "2026",
     "2025"
   ],
   "articles": [
+    {
+      "abstract": "Advancements in large language models (LLMs) have suggested their potential utility for diverse pharmacometrics tasks. This study investigated the performance of LLM for generating structure diagrams, publication-ready tables, analysis reports, and conducting simulations using output files from pharmacometrics models. Forty-four NONMEM output files were obtained from the GitHub software repository. The performance of Claude 3.5 Sonnet (Claude) and ChatGPT 4o was compared with two other candidate LLMs: Gemini 1.5 Pro and Llama 3.2. Prompt engineering was conducted for Claude for pharmacometrics tasks such as generating model structure diagrams, parameter tables, and analysis reports. Simulations were conducted using ChatGPT. Claude Artifacts was used to visualize model structure diagrams, parameter tables, and analysis reports. A web-based R Shiny application was implemented to provide an accessible interface for automating pharmacometric model structure diagrams, parameter tables, and analysis reports tasks. Claude was selected for investigation following performance comparisons with ChatGPT 4o, Gemini 1.5 Pro, and Llama on model structure diagram and parameter table generation tasks. Claude successfully generated the model structure diagrams for 40 (90.9%) of the 44 NONMEM output files with the initial prompts, and the remaining were resolved with an additional prompt. Claude consistently generated accurate parameter summary tables and succinct model analysis reports. Modest variability in model structure diagrams generated for replicate prompts was identified. ChatGPT demonstrated simulation capabilities but revealed limitations with complex PK/PD models. LLMs have the potential to enhance key pharmacometrics modeling tasks. However, expert review of the results generated is essential.",
+      "authors": [
+        "Cha HJ",
+        "Choe K",
+        "Shin E",
+        "Ramanathan M",
+        "Han S"
+      ],
+      "doi": "10.1007/s10928-025-09982-7",
+      "evidence": {
+        "abstract_terms": {
+          "ai": [
+            "llm"
+          ],
+          "method": [
+            "software"
+          ],
+          "pk": [
+            "pharmacometrics",
+            "pharmacometric"
+          ]
+        },
+        "basis": "abstract-only",
+        "terms": {
+          "ai": [
+            "llm"
+          ],
+          "method": [
+            "software"
+          ],
+          "pk": [
+            "pharmacometrics",
+            "pharmacometric"
+          ]
+        },
+        "title_terms": {
+          "ai": [],
+          "method": [],
+          "pk": [
+            "pharmacometrics"
+          ]
+        }
+      },
+      "id": "doi:10.1007/s10928-025-09982-7",
+      "publication_date": "2025-06-04",
+      "reported_at": "2026-12-08 16:22 JST",
+      "score": {
+        "components": {
+          "ai": 10,
+          "intersection": 0,
+          "method": 10,
+          "pk": 30,
+          "total": 50
+        },
+        "priority": "Medium",
+        "total": 50
+      },
+      "selection_type": "historical",
+      "sources": [
+        "Europe PMC"
+      ],
+      "summary": {
+        "contribution": "This study investigated the performance of LLM for generating structure diagrams, publication-ready tables, analysis reports, and conducting simulations using output files from pharmacometrics models.",
+        "new_capability": "Not stated in the available abstract.",
+        "prior_limitation": "ChatGPT demonstrated simulation capabilities but revealed limitations with complex PK/PD models.",
+        "significance": "LLMs have the potential to enhance key pharmacometrics modeling tasks.",
+        "source": "Abstract-only extractive summary"
+      },
+      "title": "Leveraging large language models in pharmacometrics: evaluation of NONMEM output interpretation and simulation capabilities.",
+      "url": "https://europepmc.org/article/MED/40464844",
+      "venue": "Journal of pharmacokinetics and pharmacodynamics"
+    },
     {
       "abstract": "Keizer initially described Pirana as a workbench designed to streamline management of NONMEM modeling, visualization, and analysis. Initial versions of Pirana integrated tools included NONMEM and PSN. As new tools have become available to pharmacometricians, new capabilities have been added to Pirana. These capabilities include: Integration of the NLME engine via the R speaks NLME (RsNLME) package for developing NLME models Integration of a Shiny graphical interface for the construction of NLME models Integration of machine learning pyDarwin python package Integration of a Shiny interface for custom diagnostics including Goodness of Fit (GOF) plots, tables, Visual Predictive Check (VPC) and report shell generation Improved setup with support for parallel execution on a wide range of platforms In this tutorial, we present a full workflow demonstrating how to use Pirana to build, fit, post-process, and perform VPC on models using NONMEM and NLME. In addition, we show how to use the machine learning-driven pyDarwin package with Pirana to automatically search model structures, random effects, and covariate models.",
       "authors": [
