@@ -1,6 +1,75 @@
 {
   "articles": [
     {
+      "abstract": "Therapeutic peptides have emerged as promising drug candidates owing to their favorable biological activities and high target specificity. As more peptide sequence data become available, machine learning-based methods have become important computational tools for the rapid screening and identification of therapeutic peptides. In this study, we propose iTP-AGN-XGB, a method for identifying therapeutic peptides that integrates feature-space Gaussian noise augmentation with XGBoost. This method extracts eight types of handcrafted sequence descriptors from peptide sequences and constructs fused feature representations. It generates augmented training samples by additive Gaussian noise (AGN) in feature space and uses XGBoost for classification. Furthermore, soft-voting ensembles of different sizes were constructed to assess the additional benefit of combining prediction probabilities. Experimental results show that the mean values of all eight evaluation metrics across tasks are higher for the AGN-augmented model than for the unaugmented model, with MCC increasing from 0.696 to 0.749 and ROC-AUC increasing from 0.877 to 0.911. AGN augmentation yielded larger average performance gains than those obtained by expanding the soft-voting ensemble, with the single XGBoost model trained with AGN-augmented features achieving the best performance among all configurations examined. Among the methods compared, iTP-AGN-XGB achieved the highest mean ROC-AUC and ranked first on the AAP, AVP, PBP, and QSP tasks. Overall, this study provides a simple yet effective computational framework for therapeutic peptide identification and demonstrates the potential of feature-space augmentation for high-dimensional biological sequence classification tasks. The source code is available at https://github.com/AiBioChemLab-codes/iTP-AGN-XGB .",
+      "authors": [
+        "Peng S",
+        "Yang Y",
+        "Li J",
+        "Wang M",
+        "Lv Z"
+      ],
+      "doi": "10.1007/s10822-026-00992-2",
+      "evidence": {
+        "abstract_terms": {
+          "ai": [
+            "machine learning"
+          ],
+          "method": [
+            "framework"
+          ],
+          "pk": [
+            "qsp"
+          ]
+        },
+        "basis": "abstract-only",
+        "terms": {
+          "ai": [
+            "machine learning"
+          ],
+          "method": [
+            "framework"
+          ],
+          "pk": [
+            "qsp"
+          ]
+        },
+        "title_terms": {
+          "ai": [],
+          "method": [],
+          "pk": []
+        }
+      },
+      "id": "doi:10.1007/s10822-026-00992-2",
+      "publication_date": "2026-12-07",
+      "reported_at": "2026-12-09 15:20 JST",
+      "score": {
+        "components": {
+          "ai": 10,
+          "intersection": 0,
+          "method": 10,
+          "pk": 10,
+          "total": 30
+        },
+        "priority": "Low",
+        "total": 30
+      },
+      "selection_type": "new",
+      "sources": [
+        "Europe PMC"
+      ],
+      "summary": {
+        "contribution": "In this study, we propose iTP-AGN-XGB, a method for identifying therapeutic peptides that integrates feature-space Gaussian noise augmentation with XGBoost.",
+        "new_capability": "Overall, this study provides a simple yet effective computational framework for therapeutic peptide identification and demonstrates the potential of feature-space augmentation for high-dimensional biological sequence classification tasks.",
+        "prior_limitation": "Not stated in the available abstract.",
+        "significance": "This method extracts eight types of handcrafted sequence descriptors from peptide sequences and constructs fused feature representations.",
+        "source": "Abstract-only extractive summary"
+      },
+      "title": "Feature-space Gaussian noise augmentation improves therapeutic peptide identification with XGBoost.",
+      "url": "https://europepmc.org/article/MED/43147435",
+      "venue": "Journal of computer-aided molecular design"
+    },
+    {
       "abstract": "Advancements in large language models (LLMs) have suggested their potential utility for diverse pharmacometrics tasks. This study investigated the performance of LLM for generating structure diagrams, publication-ready tables, analysis reports, and conducting simulations using output files from pharmacometrics models. Forty-four NONMEM output files were obtained from the GitHub software repository. The performance of Claude 3.5 Sonnet (Claude) and ChatGPT 4o was compared with two other candidate LLMs: Gemini 1.5 Pro and Llama 3.2. Prompt engineering was conducted for Claude for pharmacometrics tasks such as generating model structure diagrams, parameter tables, and analysis reports. Simulations were conducted using ChatGPT. Claude Artifacts was used to visualize model structure diagrams, parameter tables, and analysis reports. A web-based R Shiny application was implemented to provide an accessible interface for automating pharmacometric model structure diagrams, parameter tables, and analysis reports tasks. Claude was selected for investigation following performance comparisons with ChatGPT 4o, Gemini 1.5 Pro, and Llama on model structure diagram and parameter table generation tasks. Claude successfully generated the model structure diagrams for 40 (90.9%) of the 44 NONMEM output files with the initial prompts, and the remaining were resolved with an additional prompt. Claude consistently generated accurate parameter summary tables and succinct model analysis reports. Modest variability in model structure diagrams generated for replicate prompts was identified. ChatGPT demonstrated simulation capabilities but revealed limitations with complex PK/PD models. LLMs have the potential to enhance key pharmacometrics modeling tasks. However, expert review of the results generated is essential.",
       "authors": [
         "Cha HJ",
@@ -8481,24 +8550,13 @@
       "venue": "Europe PMC"
     }
   ],
-  "last_scan_at": "2026-12-08 16:22 JST",
+  "last_scan_at": "2026-12-09 15:20 JST",
   "run_status": {
-    "archive": {
-      "cached_candidates_before": 19,
-      "completed_windows": 2,
-      "eligible_candidates": 19,
-      "exhausted": false,
-      "note": "Screening counts are per retrieved page; a record can recur across queries or split windows.",
-      "pending_windows": 1081,
-      "repeated_pages": 0,
-      "requests": 0,
-      "screening": {},
-      "split_windows": 0
-    },
-    "checked_at": "2026-12-08 16:22 JST",
+    "archive": {},
+    "checked_at": "2026-12-09 15:20 JST",
     "delivery_status": "sent",
     "notification_urls": [
-      "https://github.com/Nakamarusan/poppk-ai-literature-monitor/issues/121"
+      "https://github.com/Nakamarusan/poppk-ai-literature-monitor/issues/122"
     ],
     "recent_coverage": {
       "Crossref": {
@@ -8518,17 +8576,18 @@
       }
     },
     "recent_screening": {
-      "duplicates": 2428,
-      "excluded_publication_type": 139,
-      "missing_ai_evidence": 16,
+      "duplicates": 2478,
+      "eligible_unreported": 1,
+      "excluded_publication_type": 142,
+      "missing_ai_evidence": 18,
       "missing_method_evidence": 1,
-      "missing_pk_evidence": 2624,
-      "retrieved": 5208,
-      "unique": 2780
+      "missing_pk_evidence": 2580,
+      "retrieved": 5220,
+      "unique": 2742
     },
     "selected_count": 1,
     "selection_status": "selected",
-    "selection_type": "historical",
+    "selection_type": "new",
     "source_status": "ok",
     "warnings": {}
   },

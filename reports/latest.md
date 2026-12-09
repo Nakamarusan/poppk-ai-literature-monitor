@@ -2,16 +2,16 @@
 
 # PopPK × AI Methodology Literature Report
 
-Run time: 2026-12-08 16:22 JST
+Run time: 2026-12-09 15:20 JST
 Source retrieval: **Complete**
-New articles: **0**
-Archive selections: **1** (unreported papers published since 2020)
+New articles: **1**
+Archive selections: **0** (unreported papers published since 2020)
 
 Evidence basis: titles and abstracts are used for screening; all interpretations use the abstract only. Full text is not fetched.
 
 Source counts and warnings describe this run. Daily selections are retained when a later retry refreshes the report status.
 
-Recent-search records: Crossref 5206, Europe PMC 2, arXiv 0
+Recent-search records: Crossref 5217, Europe PMC 3, arXiv 0
 
 ## Selection and search coverage
 
@@ -24,43 +24,41 @@ Retrieval success does not mean that a paper was selected or that all literature
 - arXiv: 1 pages; 0 capped queries; 0 failed queries.
 
 Recent screening (one exclusion reason per unique record):
-- retrieved: 5208
-- unique: 2780
-- duplicates: 2428
-- excluded publication type: 139
+- retrieved: 5220
+- unique: 2742
+- duplicates: 2478
+- eligible unreported: 1
+- excluded publication type: 142
 - missing method evidence: 1
-- missing pk evidence: 2624
-- missing ai evidence: 16
-
-Archive candidates available: 19; unvisited/unfinished windows: 1081; completed windows: 2.
-Unfinished date windows are resumed on the next eligible run. API cursors are not stored across days.
+- missing pk evidence: 2580
+- missing ai evidence: 18
 
 
-## 1. [Leveraging large language models in pharmacometrics: evaluation of NONMEM output interpretation and simulation capabilities.](https://europepmc.org/article/MED/40464844)
+## 1. [Feature-space Gaussian noise augmentation improves therapeutic peptide identification with XGBoost.](https://europepmc.org/article/MED/43147435)
 
-- **Selection:** Archive article (2020+ fallback)
-- **Authors:** Cha HJ, Choe K, Shin E, Ramanathan M, Han S
-- **Venue/source:** Journal of pharmacokinetics and pharmacodynamics
-- **Publication date:** 2025-06-04
-- **DOI:** 10.1007/s10928-025-09982-7
+- **Selection:** New article
+- **Authors:** Peng S, Yang Y, Li J, Wang M, Lv Z
+- **Venue/source:** Journal of computer-aided molecular design
+- **Publication date:** 2026-12-07
+- **DOI:** 10.1007/s10822-026-00992-2
 
 ### Abstract-only interpretation
 
-- **Prior limitation:** ChatGPT demonstrated simulation capabilities but revealed limitations with complex PK/PD models.
-- **Methodological contribution:** This study investigated the performance of LLM for generating structure diagrams, publication-ready tables, analysis reports, and conducting simulations using output files from pharmacometrics models.
-- **What becomes possible:** Not stated in the available abstract.
-- **Why it matters:** LLMs have the potential to enhance key pharmacometrics modeling tasks.
+- **Prior limitation:** Not stated in the available abstract.
+- **Methodological contribution:** In this study, we propose iTP-AGN-XGB, a method for identifying therapeutic peptides that integrates feature-space Gaussian noise augmentation with XGBoost.
+- **What becomes possible:** Overall, this study provides a simple yet effective computational framework for therapeutic peptide identification and demonstrates the potential of feature-space augmentation for high-dimensional biological sequence classification tasks.
+- **Why it matters:** This method extracts eight types of handcrafted sequence descriptors from peptide sequences and constructs fused feature representations.
 
-- **Relevance score:** 50/100 — PK 30, AI 10, method 10, title intersection 0
+- **Relevance score:** 30/100 — PK 10, AI 10, method 10, title intersection 0
 - **Summary method:** Abstract-only extractive summary
 
 <details>
 <summary>Abstract and screening evidence</summary>
 
-- **Abstract:** Advancements in large language models (LLMs) have suggested their potential utility for diverse pharmacometrics tasks. This study investigated the performance of LLM for generating structure diagrams, publication-ready tables, analysis reports, and conducting simulations using output files from pharmacometrics models. Forty-four NONMEM output files were obtained from the GitHub software repository. The performance of Claude 3.5 Sonnet (Claude) and ChatGPT 4o was compared with two other candidate LLMs: Gemini 1.5 Pro and Llama 3.2. Prompt engineering was conducted for Claude for pharmacometrics tasks such as generating model structure diagrams, parameter tables, and analysis reports. Simulations were conducted using ChatGPT. Claude Artifacts was used to visualize model structure diagrams, parameter tables, and analysis reports. A web-based R Shiny application was implemented to provide an accessible interface for automating pharmacometric model structure diagrams, parameter tables, and analysis reports tasks. Claude was selected for investigation following performance comparisons with ChatGPT 4o, Gemini 1.5 Pro, and Llama on model structure diagram and parameter table generation tasks. Claude successfully generated the model structure diagrams for 40 (90.9%) of the 44 NONMEM output files with the initial prompts, and the remaining were resolved with an additional prompt. Claude…
-- **PopPK/pharmacometrics terms:** pharmacometrics, pharmacometric
-- **AI/ML terms:** llm
-- **Method terms:** software
+- **Abstract:** Therapeutic peptides have emerged as promising drug candidates owing to their favorable biological activities and high target specificity. As more peptide sequence data become available, machine learning-based methods have become important computational tools for the rapid screening and identification of therapeutic peptides. In this study, we propose iTP-AGN-XGB, a method for identifying therapeutic peptides that integrates feature-space Gaussian noise augmentation with XGBoost. This method extracts eight types of handcrafted sequence descriptors from peptide sequences and constructs fused feature representations. It generates augmented training samples by additive Gaussian noise (AGN) in feature space and uses XGBoost for classification. Furthermore, soft-voting ensembles of different sizes were constructed to assess the additional benefit of combining prediction probabilities. Experimental results show that the mean values of all eight evaluation metrics across tasks are higher for the AGN-augmented model than for the unaugmented model, with MCC increasing from 0.696 to 0.749 and ROC-AUC increasing from 0.877 to 0.911. AGN augmentation yielded larger average performance gains than those obtained by expanding the soft-voting ensemble, with the single XGBoost model trained with AGN-augmented features achieving the best performance among all configurations examined. Among the…
+- **PopPK/pharmacometrics terms:** qsp
+- **AI/ML terms:** machine learning
+- **Method terms:** framework
 
 </details>
 

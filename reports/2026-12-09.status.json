@@ -1,0 +1,40 @@
+{
+  "archive": {},
+  "checked_at": "2026-12-09 15:20 JST",
+  "delivery_status": "sent",
+  "notification_urls": [
+    "https://github.com/Nakamarusan/poppk-ai-literature-monitor/issues/122"
+  ],
+  "recent_coverage": {
+    "Crossref": {
+      "failed_queries": 0,
+      "limited_queries": 16,
+      "pages": 35
+    },
+    "Europe PMC": {
+      "failed_queries": 0,
+      "limited_queries": 0,
+      "pages": 1
+    },
+    "arXiv": {
+      "failed_queries": 0,
+      "limited_queries": 0,
+      "pages": 1
+    }
+  },
+  "recent_screening": {
+    "duplicates": 2478,
+    "eligible_unreported": 1,
+    "excluded_publication_type": 142,
+    "missing_ai_evidence": 18,
+    "missing_method_evidence": 1,
+    "missing_pk_evidence": 2580,
+    "retrieved": 5220,
+    "unique": 2742
+  },
+  "selected_count": 1,
+  "selection_status": "selected",
+  "selection_type": "new",
+  "source_status": "ok",
+  "warnings": {}
+}
