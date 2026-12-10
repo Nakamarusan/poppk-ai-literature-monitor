@@ -1,6 +1,81 @@
 {
   "articles": [
     {
+      "abstract": "Integrated understanding of pharmacokinetics (PK) and pharmacodynamics (PD) is a key aspect of successful drug discovery. Yet in generative computational drug design, the focus often lies on optimizing potency. Here we integrate PK property predictions in DrugEx, a generative drug design framework and we explore the generated compounds' PD through simulations with a quantitative systems pharmacology (QSP) model. Quantitative structure-property relationship models were developed to predict molecule PK (clearance, volume of distribution and unbound fraction) and affinity for the Adenosine A 2A R receptor (A 2A R), a drug target in immuno-oncology. These models were used to score compounds in a reinforcement learning framework to generate molecules with a specific PK profile and high affinity for the A 2A R. We predicted the expected tumor growth inhibition profiles using the QSP model for selected candidate molecules with varying PK and affinity profiles. We show that optimizing affinity to the A 2A R, while minimizing or maximizing a PK property, shifts the type of molecular scaffolds that are generated. The difference in physicochemical properties of the compounds with different predicted PK parameters was found to correspond with the differences observed in the PK data set. We demonstrated the use of the QSP model by simulating the effect of a broad range of compound properties on the predicted tumor volume. In conclusion, our proposed integrated workflow incorporating affinity predictions with PKPD may provide a template for the next generation of advanced generative computational drug design.",
+      "authors": [
+        "van den Maagdenberg HW",
+        "de Mol van Otterloo J",
+        "van Hasselt JGC",
+        "van der Graaf PH",
+        "van Westen GJP"
+      ],
+      "doi": "10.1021/acs.jcim.5c00107",
+      "evidence": {
+        "abstract_terms": {
+          "ai": [
+            "reinforcement learning"
+          ],
+          "method": [
+            "framework",
+            "workflow"
+          ],
+          "pk": [
+            "quantitative systems pharmacology",
+            "qsp"
+          ]
+        },
+        "basis": "abstract-only",
+        "terms": {
+          "ai": [
+            "reinforcement learning"
+          ],
+          "method": [
+            "framework",
+            "workflow"
+          ],
+          "pk": [
+            "quantitative systems pharmacology",
+            "qsp"
+          ]
+        },
+        "title_terms": {
+          "ai": [],
+          "method": [],
+          "pk": [
+            "quantitative systems pharmacology"
+          ]
+        }
+      },
+      "id": "doi:10.1021/acs.jcim.5c00107",
+      "publication_date": "2025-05-09",
+      "reported_at": "2026-12-10 19:06 JST",
+      "score": {
+        "components": {
+          "ai": 10,
+          "intersection": 0,
+          "method": 10,
+          "pk": 30,
+          "total": 50
+        },
+        "priority": "Medium",
+        "total": 50
+      },
+      "selection_type": "historical",
+      "sources": [
+        "Europe PMC"
+      ],
+      "summary": {
+        "contribution": "Here we integrate PK property predictions in DrugEx, a generative drug design framework and we explore the generated compounds' PD through simulations with a quantitative systems pharmacology (QSP) model.",
+        "new_capability": "We demonstrated the use of the QSP model by simulating the effect of a broad range of compound properties on the predicted tumor volume.",
+        "prior_limitation": "Not stated in the available abstract.",
+        "significance": "In conclusion, our proposed integrated workflow incorporating affinity predictions with PKPD may provide a template for the next generation of advanced generative computational drug design.",
+        "source": "Abstract-only extractive summary"
+      },
+      "title": "Integrating Pharmacokinetics and Quantitative Systems Pharmacology Approaches in Generative Drug Design.",
+      "url": "https://europepmc.org/article/MED/40343729",
+      "venue": "Journal of chemical information and modeling"
+    },
+    {
       "abstract": "Therapeutic peptides have emerged as promising drug candidates owing to their favorable biological activities and high target specificity. As more peptide sequence data become available, machine learning-based methods have become important computational tools for the rapid screening and identification of therapeutic peptides. In this study, we propose iTP-AGN-XGB, a method for identifying therapeutic peptides that integrates feature-space Gaussian noise augmentation with XGBoost. This method extracts eight types of handcrafted sequence descriptors from peptide sequences and constructs fused feature representations. It generates augmented training samples by additive Gaussian noise (AGN) in feature space and uses XGBoost for classification. Furthermore, soft-voting ensembles of different sizes were constructed to assess the additional benefit of combining prediction probabilities. Experimental results show that the mean values of all eight evaluation metrics across tasks are higher for the AGN-augmented model than for the unaugmented model, with MCC increasing from 0.696 to 0.749 and ROC-AUC increasing from 0.877 to 0.911. AGN augmentation yielded larger average performance gains than those obtained by expanding the soft-voting ensemble, with the single XGBoost model trained with AGN-augmented features achieving the best performance among all configurations examined. Among the methods compared, iTP-AGN-XGB achieved the highest mean ROC-AUC and ranked first on the AAP, AVP, PBP, and QSP tasks. Overall, this study provides a simple yet effective computational framework for therapeutic peptide identification and demonstrates the potential of feature-space augmentation for high-dimensional biological sequence classification tasks. The source code is available at https://github.com/AiBioChemLab-codes/iTP-AGN-XGB .",
       "authors": [
         "Peng S",
@@ -8550,13 +8625,24 @@
       "venue": "Europe PMC"
     }
   ],
-  "last_scan_at": "2026-12-09 15:20 JST",
+  "last_scan_at": "2026-12-10 19:06 JST",
   "run_status": {
-    "archive": {},
-    "checked_at": "2026-12-09 15:20 JST",
+    "archive": {
+      "cached_candidates_before": 18,
+      "completed_windows": 2,
+      "eligible_candidates": 18,
+      "exhausted": false,
+      "note": "Screening counts are per retrieved page; a record can recur across queries or split windows.",
+      "pending_windows": 1100,
+      "repeated_pages": 0,
+      "requests": 0,
+      "screening": {},
+      "split_windows": 0
+    },
+    "checked_at": "2026-12-10 19:06 JST",
     "delivery_status": "sent",
     "notification_urls": [
-      "https://github.com/Nakamarusan/poppk-ai-literature-monitor/issues/122"
+      "https://github.com/Nakamarusan/poppk-ai-literature-monitor/issues/123"
     ],
     "recent_coverage": {
       "Crossref": {
@@ -8576,18 +8662,18 @@
       }
     },
     "recent_screening": {
-      "duplicates": 2478,
-      "eligible_unreported": 1,
-      "excluded_publication_type": 142,
-      "missing_ai_evidence": 18,
+      "already_reported": 1,
+      "duplicates": 2503,
+      "excluded_publication_type": 159,
+      "missing_ai_evidence": 14,
       "missing_method_evidence": 1,
-      "missing_pk_evidence": 2580,
-      "retrieved": 5220,
-      "unique": 2742
+      "missing_pk_evidence": 2552,
+      "retrieved": 5230,
+      "unique": 2727
     },
     "selected_count": 1,
     "selection_status": "selected",
-    "selection_type": "new",
+    "selection_type": "historical",
     "source_status": "ok",
     "warnings": {}
   },

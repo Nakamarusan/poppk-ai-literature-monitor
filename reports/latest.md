@@ -2,16 +2,16 @@
 
 # PopPK × AI Methodology Literature Report
 
-Run time: 2026-12-09 15:20 JST
+Run time: 2026-12-10 19:06 JST
 Source retrieval: **Complete**
-New articles: **1**
-Archive selections: **0** (unreported papers published since 2020)
+New articles: **0**
+Archive selections: **1** (unreported papers published since 2020)
 
 Evidence basis: titles and abstracts are used for screening; all interpretations use the abstract only. Full text is not fetched.
 
 Source counts and warnings describe this run. Daily selections are retained when a later retry refreshes the report status.
 
-Recent-search records: Crossref 5217, Europe PMC 3, arXiv 0
+Recent-search records: Crossref 5228, Europe PMC 2, arXiv 0
 
 ## Selection and search coverage
 
@@ -24,41 +24,44 @@ Retrieval success does not mean that a paper was selected or that all literature
 - arXiv: 1 pages; 0 capped queries; 0 failed queries.
 
 Recent screening (one exclusion reason per unique record):
-- retrieved: 5220
-- unique: 2742
-- duplicates: 2478
-- eligible unreported: 1
-- excluded publication type: 142
+- retrieved: 5230
+- unique: 2727
+- duplicates: 2503
+- already reported: 1
+- excluded publication type: 159
 - missing method evidence: 1
-- missing pk evidence: 2580
-- missing ai evidence: 18
+- missing pk evidence: 2552
+- missing ai evidence: 14
+
+Archive candidates available: 18; unvisited/unfinished windows: 1100; completed windows: 2.
+Unfinished date windows are resumed on the next eligible run. API cursors are not stored across days.
 
 
-## 1. [Feature-space Gaussian noise augmentation improves therapeutic peptide identification with XGBoost.](https://europepmc.org/article/MED/43147435)
+## 1. [Integrating Pharmacokinetics and Quantitative Systems Pharmacology Approaches in Generative Drug Design.](https://europepmc.org/article/MED/40343729)
 
-- **Selection:** New article
-- **Authors:** Peng S, Yang Y, Li J, Wang M, Lv Z
-- **Venue/source:** Journal of computer-aided molecular design
-- **Publication date:** 2026-12-07
-- **DOI:** 10.1007/s10822-026-00992-2
+- **Selection:** Archive article (2020+ fallback)
+- **Authors:** van den Maagdenberg HW, de Mol van Otterloo J, van Hasselt JGC, van der Graaf PH, van Westen GJP
+- **Venue/source:** Journal of chemical information and modeling
+- **Publication date:** 2025-05-09
+- **DOI:** 10.1021/acs.jcim.5c00107
 
 ### Abstract-only interpretation
 
 - **Prior limitation:** Not stated in the available abstract.
-- **Methodological contribution:** In this study, we propose iTP-AGN-XGB, a method for identifying therapeutic peptides that integrates feature-space Gaussian noise augmentation with XGBoost.
-- **What becomes possible:** Overall, this study provides a simple yet effective computational framework for therapeutic peptide identification and demonstrates the potential of feature-space augmentation for high-dimensional biological sequence classification tasks.
-- **Why it matters:** This method extracts eight types of handcrafted sequence descriptors from peptide sequences and constructs fused feature representations.
+- **Methodological contribution:** Here we integrate PK property predictions in DrugEx, a generative drug design framework and we explore the generated compounds' PD through simulations with a quantitative systems pharmacology (QSP) model.
+- **What becomes possible:** We demonstrated the use of the QSP model by simulating the effect of a broad range of compound properties on the predicted tumor volume.
+- **Why it matters:** In conclusion, our proposed integrated workflow incorporating affinity predictions with PKPD may provide a template for the next generation of advanced generative computational drug design.
 
-- **Relevance score:** 30/100 — PK 10, AI 10, method 10, title intersection 0
+- **Relevance score:** 50/100 — PK 30, AI 10, method 10, title intersection 0
 - **Summary method:** Abstract-only extractive summary
 
 <details>
 <summary>Abstract and screening evidence</summary>
 
-- **Abstract:** Therapeutic peptides have emerged as promising drug candidates owing to their favorable biological activities and high target specificity. As more peptide sequence data become available, machine learning-based methods have become important computational tools for the rapid screening and identification of therapeutic peptides. In this study, we propose iTP-AGN-XGB, a method for identifying therapeutic peptides that integrates feature-space Gaussian noise augmentation with XGBoost. This method extracts eight types of handcrafted sequence descriptors from peptide sequences and constructs fused feature representations. It generates augmented training samples by additive Gaussian noise (AGN) in feature space and uses XGBoost for classification. Furthermore, soft-voting ensembles of different sizes were constructed to assess the additional benefit of combining prediction probabilities. Experimental results show that the mean values of all eight evaluation metrics across tasks are higher for the AGN-augmented model than for the unaugmented model, with MCC increasing from 0.696 to 0.749 and ROC-AUC increasing from 0.877 to 0.911. AGN augmentation yielded larger average performance gains than those obtained by expanding the soft-voting ensemble, with the single XGBoost model trained with AGN-augmented features achieving the best performance among all configurations examined. Among the…
-- **PopPK/pharmacometrics terms:** qsp
-- **AI/ML terms:** machine learning
-- **Method terms:** framework
+- **Abstract:** Integrated understanding of pharmacokinetics (PK) and pharmacodynamics (PD) is a key aspect of successful drug discovery. Yet in generative computational drug design, the focus often lies on optimizing potency. Here we integrate PK property predictions in DrugEx, a generative drug design framework and we explore the generated compounds' PD through simulations with a quantitative systems pharmacology (QSP) model. Quantitative structure-property relationship models were developed to predict molecule PK (clearance, volume of distribution and unbound fraction) and affinity for the Adenosine A 2A R receptor (A 2A R), a drug target in immuno-oncology. These models were used to score compounds in a reinforcement learning framework to generate molecules with a specific PK profile and high affinity for the A 2A R. We predicted the expected tumor growth inhibition profiles using the QSP model for selected candidate molecules with varying PK and affinity profiles. We show that optimizing affinity to the A 2A R, while minimizing or maximizing a PK property, shifts the type of molecular scaffolds that are generated. The difference in physicochemical properties of the compounds with different predicted PK parameters was found to correspond with the differences observed in the PK data set. We demonstrated the use of the QSP model by simulating the effect of a broad range of compound properti…
+- **PopPK/pharmacometrics terms:** quantitative systems pharmacology, qsp
+- **AI/ML terms:** reinforcement learning
+- **Method terms:** framework, workflow
 
 </details>
 
