@@ -1,26 +1,15 @@
 {
-  "archive": {
-    "cached_candidates_before": 18,
-    "completed_windows": 2,
-    "eligible_candidates": 18,
-    "exhausted": false,
-    "note": "Screening counts are per retrieved page; a record can recur across queries or split windows.",
-    "pending_windows": 1100,
-    "repeated_pages": 0,
-    "requests": 0,
-    "screening": {},
-    "split_windows": 0
-  },
-  "checked_at": "2026-12-10 19:06 JST",
+  "archive": {},
+  "checked_at": "2026-12-11 20:20 JST",
   "delivery_status": "sent",
   "notification_urls": [
-    "https://github.com/Nakamarusan/poppk-ai-literature-monitor/issues/123"
+    "https://github.com/Nakamarusan/poppk-ai-literature-monitor/issues/124"
   ],
   "recent_coverage": {
     "Crossref": {
       "failed_queries": 0,
-      "limited_queries": 16,
-      "pages": 35
+      "limited_queries": 17,
+      "pages": 36
     },
     "Europe PMC": {
       "failed_queries": 0,
@@ -35,17 +24,18 @@
   },
   "recent_screening": {
     "already_reported": 1,
-    "duplicates": 2503,
-    "excluded_publication_type": 159,
-    "missing_ai_evidence": 14,
+    "duplicates": 2492,
+    "eligible_unreported": 3,
+    "excluded_publication_type": 167,
+    "missing_ai_evidence": 19,
     "missing_method_evidence": 1,
-    "missing_pk_evidence": 2552,
-    "retrieved": 5230,
-    "unique": 2727
+    "missing_pk_evidence": 2574,
+    "retrieved": 5257,
+    "unique": 2765
   },
-  "selected_count": 1,
+  "selected_count": 3,
   "selection_status": "selected",
-  "selection_type": "historical",
+  "selection_type": "new",
   "source_status": "ok",
   "warnings": {}
 }

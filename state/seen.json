@@ -1,29 +1,18 @@
 {
-  "last_delivery_date_jst": "2026-12-10",
-  "last_notification_url": "https://github.com/Nakamarusan/poppk-ai-literature-monitor/issues/123",
+  "last_delivery_date_jst": "2026-12-11",
+  "last_notification_url": "https://github.com/Nakamarusan/poppk-ai-literature-monitor/issues/124",
   "last_run": {
-    "archive": {
-      "cached_candidates_before": 18,
-      "completed_windows": 2,
-      "eligible_candidates": 18,
-      "exhausted": false,
-      "note": "Screening counts are per retrieved page; a record can recur across queries or split windows.",
-      "pending_windows": 1100,
-      "repeated_pages": 0,
-      "requests": 0,
-      "screening": {},
-      "split_windows": 0
-    },
-    "checked_at": "2026-12-10 19:06 JST",
+    "archive": {},
+    "checked_at": "2026-12-11 20:20 JST",
     "delivery_status": "sent",
     "notification_urls": [
-      "https://github.com/Nakamarusan/poppk-ai-literature-monitor/issues/123"
+      "https://github.com/Nakamarusan/poppk-ai-literature-monitor/issues/124"
     ],
     "recent_coverage": {
       "Crossref": {
         "failed_queries": 0,
-        "limited_queries": 16,
-        "pages": 35
+        "limited_queries": 17,
+        "pages": 36
       },
       "Europe PMC": {
         "failed_queries": 0,
@@ -38,22 +27,23 @@
     },
     "recent_screening": {
       "already_reported": 1,
-      "duplicates": 2503,
-      "excluded_publication_type": 159,
-      "missing_ai_evidence": 14,
+      "duplicates": 2492,
+      "eligible_unreported": 3,
+      "excluded_publication_type": 167,
+      "missing_ai_evidence": 19,
       "missing_method_evidence": 1,
-      "missing_pk_evidence": 2552,
-      "retrieved": 5230,
-      "unique": 2727
+      "missing_pk_evidence": 2574,
+      "retrieved": 5257,
+      "unique": 2765
     },
-    "selected_count": 1,
+    "selected_count": 3,
     "selection_status": "selected",
-    "selection_type": "historical",
+    "selection_type": "new",
     "source_status": "ok",
     "warnings": {}
   },
-  "last_selection_date_jst": "2026-12-10",
-  "last_success_utc": "2026-12-10T10:06:42.416364+00:00",
+  "last_selection_date_jst": "2026-12-11",
+  "last_success_utc": "2026-12-11T11:20:57.800380+00:00",
   "pending_notifications": [],
   "schema_version": 1,
   "seen": {
@@ -201,6 +191,12 @@
       "selection_type": "new",
       "title": "Reframing QSP: AI-Driven Multi-Modal Data as a New Measurement Layer."
     },
+    "doi:10.1002/psp4.70381": {
+      "doi": "10.1002/psp4.70381",
+      "selected_at": "2026-12-11T11:20:57.800380+00:00",
+      "selection_type": "new",
+      "title": "From Data Exploration to Model Refinement: Exploiting Large Language Model Reasoning Capability for Automatic Population PK Model-Building."
+    },
     "doi:10.1007/s00228-025-03874-y": {
       "doi": "10.1007/s00228-025-03874-y",
       "selected_at": "2026-11-08T01:00:07.956207+00:00",
@@ -343,6 +339,12 @@
       "selected_at": "2026-10-30T01:29:48.472875+00:00",
       "selection_type": "historical",
       "title": "A machine learning approach to population pharmacokinetic modelling automation."
+    },
+    "doi:10.1080/19420862.2026.2769699": {
+      "doi": "10.1080/19420862.2026.2769699",
+      "selected_at": "2026-12-11T11:20:57.800380+00:00",
+      "selection_type": "new",
+      "title": "Predictive modeling of clinical immunogenicity in the early stages of drug development."
     },
     "doi:10.1097/ftd.0000000000001346": {
       "doi": "10.1097/ftd.0000000000001346",
@@ -565,6 +567,12 @@
       "selected_at": "2026-11-05T01:56:54.949242+00:00",
       "selection_type": "new",
       "title": "VKORC1 and CYP2C9 Genetic Variant-Associated Warfarin Treatment Outcomes and Artificial Intelligence-Based Dosing Optimization Among Chinese Patients."
+    },
+    "doi:10.3389/fdgth.2026.1914338": {
+      "doi": "10.3389/fdgth.2026.1914338",
+      "selected_at": "2026-12-11T11:20:57.800380+00:00",
+      "selection_type": "new",
+      "title": "Artificial intelligence, quantitative systems pharmacology, and digital twins in clinical-trial transformation: current evidence, emerging applications, and regulatory challenges"
     },
     "doi:10.3389/fphar.2025.1549500": {
       "doi": "10.3389/fphar.2025.1549500",
@@ -792,6 +800,12 @@
       "selected_at": "2026-11-05T01:56:54.949242+00:00",
       "selection_type": "new",
       "title": "VKORC1 and CYP2C9 Genetic Variant-Associated Warfarin Treatment Outcomes and Artificial Intelligence-Based Dosing Optimization Among Chinese Patients."
+    },
+    "source:crossref:10.3389/fdgth.2026.1914338": {
+      "doi": "10.3389/fdgth.2026.1914338",
+      "selected_at": "2026-12-11T11:20:57.800380+00:00",
+      "selection_type": "new",
+      "title": "Artificial intelligence, quantitative systems pharmacology, and digital twins in clinical-trial transformation: current evidence, emerging applications, and regulatory challenges"
     },
     "source:crossref:10.3390/ph19111729": {
       "doi": "10.3390/ph19111729",
@@ -1301,6 +1315,18 @@
       "selection_type": "new",
       "title": "Feature-space Gaussian noise augmentation improves therapeutic peptide identification with XGBoost."
     },
+    "source:europe pmc:med:43161239": {
+      "doi": "10.1002/psp4.70381",
+      "selected_at": "2026-12-11T11:20:57.800380+00:00",
+      "selection_type": "new",
+      "title": "From Data Exploration to Model Refinement: Exploiting Large Language Model Reasoning Capability for Automatic Population PK Model-Building."
+    },
+    "source:europe pmc:med:43162156": {
+      "doi": "10.1080/19420862.2026.2769699",
+      "selected_at": "2026-12-11T11:20:57.800380+00:00",
+      "selection_type": "new",
+      "title": "Predictive modeling of clinical immunogenicity in the early stages of drug development."
+    },
     "source:europe pmc:ppr:ppr1011419": {
       "doi": "10.1007/s10928-025-09982-7",
       "selected_at": "2026-12-08T07:22:37.166586+00:00",
@@ -1462,6 +1488,12 @@
       "notified_at": "2026-09-25T00:12:21.948293+00:00",
       "selection_type": "historical",
       "title": "From animal testing to model-informed drug development: building on ICH M15 and EMA initiatives to make new approach methodologies (NAMs) deliver."
+    },
+    "title:0d4a10a6e35c7162180962f1": {
+      "doi": "10.3389/fdgth.2026.1914338",
+      "selected_at": "2026-12-11T11:20:57.800380+00:00",
+      "selection_type": "new",
+      "title": "Artificial intelligence, quantitative systems pharmacology, and digital twins in clinical-trial transformation: current evidence, emerging applications, and regulatory challenges"
     },
     "title:0fab3b12452b41057d8e7487": {
       "doi": "10.3389/fphar.2026.1817282",
@@ -1757,6 +1789,12 @@
       "selection_type": "historical",
       "title": "A machine learning approach to population pharmacokinetic modelling automation."
     },
+    "title:83977cf6bf09658dd543682a": {
+      "doi": "10.1080/19420862.2026.2769699",
+      "selected_at": "2026-12-11T11:20:57.800380+00:00",
+      "selection_type": "new",
+      "title": "Predictive modeling of clinical immunogenicity in the early stages of drug development."
+    },
     "title:850e5863b9d0238d349d1290": {
       "doi": "10.1002/prp2.70241",
       "selected_at": "2026-09-30T16:02:12.388200+00:00",
@@ -1990,6 +2028,12 @@
       "selection_type": "historical",
       "title": "Transforming Patient Voices into Early Predictors of Survival Using Nonlinear Mixed-Effect Models and AI/ML for Patient-Centered Decision-Making"
     },
+    "title:da0797d583c49ef06d849ace": {
+      "doi": "10.1002/psp4.70381",
+      "selected_at": "2026-12-11T11:20:57.800380+00:00",
+      "selection_type": "new",
+      "title": "From Data Exploration to Model Refinement: Exploiting Large Language Model Reasoning Capability for Automatic Population PK Model-Building."
+    },
     "title:dbe5a06a56910b81dc0cde29": {
       "doi": "10.1021/acs.molpharmaceut.4c01431",
       "selected_at": "2026-11-23T02:07:56.498764+00:00",
@@ -2075,22 +2119,22 @@
     }
   },
   "source_attempt_dates": {
-    "arxiv": "2026-12-10"
+    "arxiv": "2026-12-11"
   },
   "source_health": {
     "arxiv": {
-      "last_attempt_utc": "2026-12-10T10:06:42.416364+00:00",
+      "last_attempt_utc": "2026-12-11T11:20:57.800380+00:00",
       "records": 0,
       "status": "ok"
     },
     "crossref": {
-      "last_attempt_utc": "2026-12-10T10:06:42.416364+00:00",
-      "records": 5228,
+      "last_attempt_utc": "2026-12-11T11:20:57.800380+00:00",
+      "records": 5253,
       "status": "ok"
     },
     "europe_pmc": {
-      "last_attempt_utc": "2026-12-10T10:06:42.416364+00:00",
-      "records": 2,
+      "last_attempt_utc": "2026-12-11T11:20:57.800380+00:00",
+      "records": 4,
       "status": "ok"
     }
   }
