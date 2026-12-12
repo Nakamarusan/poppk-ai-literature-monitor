@@ -1,19 +1,30 @@
 {
   "schema_version": 2,
   "evidence_basis": "abstract-only",
-  "last_scan_at": "2026-12-11 20:20 JST",
+  "last_scan_at": "2026-12-12 20:40 JST",
   "run_status": {
-    "archive": {},
-    "checked_at": "2026-12-11 20:20 JST",
+    "archive": {
+      "cached_candidates_before": 17,
+      "completed_windows": 2,
+      "eligible_candidates": 17,
+      "exhausted": false,
+      "note": "Screening counts are per retrieved page; a record can recur across queries or split windows.",
+      "pending_windows": 1119,
+      "repeated_pages": 0,
+      "requests": 0,
+      "screening": {},
+      "split_windows": 0
+    },
+    "checked_at": "2026-12-12 20:40 JST",
     "delivery_status": "sent",
     "notification_urls": [
-      "https://github.com/Nakamarusan/poppk-ai-literature-monitor/issues/124"
+      "https://github.com/Nakamarusan/poppk-ai-literature-monitor/issues/125"
     ],
     "recent_coverage": {
       "Crossref": {
         "failed_queries": 0,
-        "limited_queries": 17,
-        "pages": 36
+        "limited_queries": 16,
+        "pages": 35
       },
       "Europe PMC": {
         "failed_queries": 0,
@@ -27,30 +38,108 @@
       }
     },
     "recent_screening": {
-      "already_reported": 1,
-      "duplicates": 2492,
-      "eligible_unreported": 3,
-      "excluded_publication_type": 167,
-      "missing_ai_evidence": 19,
+      "already_reported": 4,
+      "duplicates": 2457,
+      "excluded_publication_type": 162,
+      "missing_ai_evidence": 32,
       "missing_method_evidence": 1,
-      "missing_pk_evidence": 2574,
-      "retrieved": 5257,
-      "unique": 2765
+      "missing_pk_evidence": 2544,
+      "retrieved": 5200,
+      "unique": 2743
     },
-    "selected_count": 3,
+    "selected_count": 1,
     "selection_status": "selected",
-    "selection_type": "new",
+    "selection_type": "historical",
     "source_status": "ok",
     "warnings": {}
   },
-  "article_count": 113,
+  "article_count": 114,
   "new_count": 37,
-  "historical_count": 76,
+  "historical_count": 77,
   "years": [
     "2026",
     "2025"
   ],
   "articles": [
+    {
+      "abstract": "Introduction Chinese fir (Cunninghamia lanceolata) is a crucial afforestation and timber species in southern China. Accurate estimation of its stand biomass is vital for forest resource assessment, ecological industry development, and ecosystem management. However, traditional biomass prediction methods often face limitations in terms of accuracy and efficiency, highlighting the need for more robust modeling approaches. Methods This study utilized data from 154 forest stands in Guangdong Province to develop biomass regression models that incorporate random effects and dummy variables. The models were based on airborne LiDAR-derived metrics. Among 41 highly correlated LiDAR variables, only two-5% cumulative height percentile and leaf area index-were retained in the final model. Results The results revealed that the logistic mixed-effects model was the most effective for estimating leaf biomass, while the empirical mixed-effects model was better suited for other biomass components. Nonlinear models outperformed linear models, with the nonlinear mixed-effects model (incorporating stand age as a random effect) achieving the highest predictive accuracy. Furthermore, machine learning techniques further improved model performance (R² = 0.855 to 0.939). Validation with independent test samples confirmed the robustness and reliability of the nonlinear mixed-effects model. Discussion This study highlights the effectiveness of airborne LiDAR data in providing efficient and precise estimates of stand biomass. It also emphasizes the significant role of stand developmental stages in biomass modeling. The findings contribute to the development of a rigorous and scalable framework for large-scale artificial forest biomass estimation, which has important implications for forest resource monitoring, ecological industry development, and ecosystem management strategies.",
+      "authors": [
+        "Zhu X",
+        "Huang T",
+        "Liu Z",
+        "Bai L",
+        "Yang Y",
+        "Ye J",
+        "Wang Q",
+        "Sharma RP",
+        "Fu L"
+      ],
+      "doi": "10.3389/fpls.2025.1532138",
+      "evidence": {
+        "abstract_terms": {
+          "ai": [
+            "machine learning"
+          ],
+          "method": [
+            "framework",
+            "estimation",
+            "validation"
+          ],
+          "pk": [
+            "nonlinear mixed effects"
+          ]
+        },
+        "basis": "abstract-only",
+        "terms": {
+          "ai": [
+            "machine learning"
+          ],
+          "method": [
+            "framework",
+            "estimation",
+            "validation"
+          ],
+          "pk": [
+            "nonlinear mixed effects"
+          ]
+        },
+        "title_terms": {
+          "ai": [],
+          "method": [],
+          "pk": [
+            "nonlinear mixed effects"
+          ]
+        }
+      },
+      "id": "doi:10.3389/fpls.2025.1532138",
+      "publication_date": "2025-05-08",
+      "reported_at": "2026-12-12 20:40 JST",
+      "score": {
+        "components": {
+          "ai": 10,
+          "intersection": 0,
+          "method": 10,
+          "pk": 30,
+          "total": 50
+        },
+        "priority": "Medium",
+        "total": 50
+      },
+      "selection_type": "historical",
+      "sources": [
+        "Europe PMC"
+      ],
+      "summary": {
+        "contribution": "Methods This study utilized data from 154 forest stands in Guangdong Province to develop biomass regression models that incorporate random effects and dummy variables.",
+        "new_capability": "Nonlinear models outperformed linear models, with the nonlinear mixed-effects model (incorporating stand age as a random effect) achieving the highest predictive accuracy.",
+        "prior_limitation": "However, traditional biomass prediction methods often face limitations in terms of accuracy and efficiency, highlighting the need for more robust modeling approaches.",
+        "significance": "Not stated in the available abstract.",
+        "source": "Abstract-only extractive summary"
+      },
+      "title": "Developing a generalized nonlinear mixed-effects biomass model at stand-level under different age conditions for Chinese fir based on LiDAR and ground survey data in southern China.",
+      "url": "https://europepmc.org/article/MED/40406727",
+      "venue": "Frontiers in plant science"
+    },
     {
       "abstract": "The convergence of artificial intelligence (AI), quantitative systems pharmacology (QSP), and digital twin technologies offers an emerging framework for supporting model-informed drug development and clinical-trial optimization. QSP provides a mechanistic approach for integrating pharmacokinetic, pharmacodynamic, and disease-system information, while AI can facilitate data analysis, parameter estimation, and predictive modeling. Digital twins extend these capabilities by enabling patient-specific or cohort-level computational representations that may be updated using longitudinal clinical and physiological data. Together, these approaches have potential applications in virtual population generation, dose optimization, patient stratification, trial simulation, and model-informed decision-making in clinical development. However, the degree of integration, validation, and clinical implementation varies considerably across applications. Large-scale clinical implementation of fully integrated AI–QSP–digital twin frameworks remains limited, and most integrated studies reported to date are computational, retrospective, or proof-of-concept investigations. Evidence supporting individual components is more established in selected modeling and clinical-development contexts than evidence supporting fully integrated AI–QSP–digital twin frameworks. In this narrative review, we examine the conceptual foundations, methodological approaches, emerging applications, and potential contributions of these technologies to digitally enabled clinical trials. We also discuss their limitations, including data heterogeneity, model uncertainty, interoperability, interpretability, cybersecurity, and regulatory governance. Particular attention is given to the distinction between computational feasibility, clinical validation, and regulatory acceptance. Although integrated frameworks may contribute to more informed and adaptive drug development, their clinical utility and broader implementation require prospective validation, transparent verification and validation procedures, and appropriate regulatory oversight.",
       "authors": [
