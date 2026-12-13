@@ -1,24 +1,24 @@
 {
   "schema_version": 2,
   "evidence_basis": "abstract-only",
-  "last_scan_at": "2026-12-12 20:40 JST",
+  "last_scan_at": "2026-12-13 18:24 JST",
   "run_status": {
     "archive": {
-      "cached_candidates_before": 17,
+      "cached_candidates_before": 16,
       "completed_windows": 2,
-      "eligible_candidates": 17,
+      "eligible_candidates": 16,
       "exhausted": false,
       "note": "Screening counts are per retrieved page; a record can recur across queries or split windows.",
-      "pending_windows": 1119,
+      "pending_windows": 1138,
       "repeated_pages": 0,
       "requests": 0,
       "screening": {},
       "split_windows": 0
     },
-    "checked_at": "2026-12-12 20:40 JST",
+    "checked_at": "2026-12-13 18:24 JST",
     "delivery_status": "sent",
     "notification_urls": [
-      "https://github.com/Nakamarusan/poppk-ai-literature-monitor/issues/125"
+      "https://github.com/Nakamarusan/poppk-ai-literature-monitor/issues/126"
     ],
     "recent_coverage": {
       "Crossref": {
@@ -39,13 +39,13 @@
     },
     "recent_screening": {
       "already_reported": 4,
-      "duplicates": 2457,
-      "excluded_publication_type": 162,
-      "missing_ai_evidence": 32,
+      "duplicates": 2466,
+      "excluded_publication_type": 165,
+      "missing_ai_evidence": 31,
       "missing_method_evidence": 1,
-      "missing_pk_evidence": 2544,
-      "retrieved": 5200,
-      "unique": 2743
+      "missing_pk_evidence": 2525,
+      "retrieved": 5192,
+      "unique": 2726
     },
     "selected_count": 1,
     "selection_status": "selected",
@@ -53,14 +53,91 @@
     "source_status": "ok",
     "warnings": {}
   },
-  "article_count": 114,
+  "article_count": 115,
   "new_count": 37,
-  "historical_count": 77,
+  "historical_count": 78,
   "years": [
     "2026",
     "2025"
   ],
   "articles": [
+    {
+      "abstract": "ABSTRACT Population pharmacokinetic (PK) model-based Bayesian estimation is widely used for dose individualization, particularly when sample availability is limited. However, its predictive accuracy can be compromised by factors such as misspecified prior information, intra-patient variability, and uncertainties in PK variations. In this study, we developed a hybrid approach that combines machine learning (ML) with population PK-based Bayesian methods to improve the prediction of infliximab concentrations in children with Crohn’s disease. We calculated prediction errors between Bayesian-estimated and observed infliximab concentrations from 292 measurements across 93 patients. Incorporating clinical patient features, we explored various ML algorithms, including linear regression, random forest, support vector regression, neural networks, and XGBoost to correct the Bayesian-based prediction errors. The predictive performance of these ML models was assessed using root mean square error (RMSE) and mean prediction error (MPE) with 5-fold cross-validation. For Bayesian estimation alone, the RMSE and MPE were 4.8 µg/mL and -0.67 µg/mL, respectively. Among the ML algorithms, the XGBoost model demonstrated the best performance, achieving an RMSE of 3.78 ± 0.85 µg/mL and an MPE of -0.03 ± 0.69 µg/mL in 5-fold cross-validation. The ML-corrected Bayesian estimation significantly reduced the absolute prediction error compared to Bayesian estimation alone. This hybrid population PK-ML approach provides a promising framework for improving the predictive performance of Bayesian estimation, with the potential for continuous learning from new clinical data to enhance dose individualization. Key points A new hybrid model combining population pharmacokinetic model-based Bayesian estimation and machine learning significantly improved the accuracy of infliximab concentration predictions in young adult and pediatric patients with Crohn’s disease. The developed hybrid model can facilitate infliximab individualized dosing by accounting for changes in clinical conditions and patient-specific factors that the conventional Bayesian estimation approach may not address, and can be integrated into precision dosing dashboards, such as RoadMAB, for real-world clinical application. This study indicates that model predictive accuracy can be enhanced by combining the Bayesian method with machine learning, even with a relatively small amount of clinical data. This is particularly encouraging for specific populations, such as pediatric patients, where obtaining rich clinical data is challenging.",
+      "authors": [
+        "Irie K",
+        "Minar P",
+        "Reifenberg J",
+        "Boyle BM",
+        "Noe JD",
+        "Hyams JS",
+        "Mizuno T"
+      ],
+      "doi": "10.1101/2025.05.01.651780",
+      "evidence": {
+        "abstract_terms": {
+          "ai": [
+            "machine learning"
+          ],
+          "method": [
+            "framework",
+            "estimation",
+            "validation"
+          ],
+          "pk": [
+            "population pharmacokinetic"
+          ]
+        },
+        "basis": "abstract-only",
+        "terms": {
+          "ai": [
+            "machine learning"
+          ],
+          "method": [
+            "framework",
+            "estimation",
+            "validation"
+          ],
+          "pk": [
+            "population pharmacokinetic"
+          ]
+        },
+        "title_terms": {
+          "ai": [
+            "machine learning"
+          ],
+          "method": [],
+          "pk": []
+        }
+      },
+      "id": "doi:10.1101/2025.05.01.651780",
+      "publication_date": "2025-05-07",
+      "reported_at": "2026-12-13 18:24 JST",
+      "score": {
+        "components": {
+          "ai": 30,
+          "intersection": 0,
+          "method": 10,
+          "pk": 10,
+          "total": 50
+        },
+        "priority": "Medium",
+        "total": 50
+      },
+      "selection_type": "historical",
+      "sources": [
+        "Europe PMC"
+      ],
+      "summary": {
+        "contribution": "In this study, we developed a hybrid approach that combines machine learning (ML) with population PK-based Bayesian methods to improve the prediction of infliximab concentrations in children with Crohn’s disease.",
+        "new_capability": "Among the ML algorithms, the XGBoost model demonstrated the best performance, achieving an RMSE of 3.78 ± 0.85 µg/mL and an MPE of -0.03 ± 0.69 µg/mL in 5-fold cross-validation.",
+        "prior_limitation": "ABSTRACT Population pharmacokinetic (PK) model-based Bayesian estimation is widely used for dose individualization, particularly when sample availability is limited.",
+        "significance": "The developed hybrid model can facilitate infliximab individualized dosing by accounting for changes in clinical conditions and patient-specific factors that the conventional Bayesian estimation approach may not address, and can be integrated into precision dosing dashboards, such as RoadMAB, for real-world clinical a…",
+        "source": "Abstract-only extractive summary"
+      },
+      "title": "Hybrid Population PK-Machine Learning Modeling to Predict Infliximab Pharmacokinetics in Pediatric and Young Adult Patients with Crohn’s Disease",
+      "url": "https://europepmc.org/article/PPR/PPR1014574",
+      "venue": "Europe PMC"
+    },
     {
       "abstract": "Introduction Chinese fir (Cunninghamia lanceolata) is a crucial afforestation and timber species in southern China. Accurate estimation of its stand biomass is vital for forest resource assessment, ecological industry development, and ecosystem management. However, traditional biomass prediction methods often face limitations in terms of accuracy and efficiency, highlighting the need for more robust modeling approaches. Methods This study utilized data from 154 forest stands in Guangdong Province to develop biomass regression models that incorporate random effects and dummy variables. The models were based on airborne LiDAR-derived metrics. Among 41 highly correlated LiDAR variables, only two-5% cumulative height percentile and leaf area index-were retained in the final model. Results The results revealed that the logistic mixed-effects model was the most effective for estimating leaf biomass, while the empirical mixed-effects model was better suited for other biomass components. Nonlinear models outperformed linear models, with the nonlinear mixed-effects model (incorporating stand age as a random effect) achieving the highest predictive accuracy. Furthermore, machine learning techniques further improved model performance (R² = 0.855 to 0.939). Validation with independent test samples confirmed the robustness and reliability of the nonlinear mixed-effects model. Discussion This study highlights the effectiveness of airborne LiDAR data in providing efficient and precise estimates of stand biomass. It also emphasizes the significant role of stand developmental stages in biomass modeling. The findings contribute to the development of a rigorous and scalable framework for large-scale artificial forest biomass estimation, which has important implications for forest resource monitoring, ecological industry development, and ecosystem management strategies.",
       "authors": [
