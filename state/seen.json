@@ -1,23 +1,23 @@
 {
-  "last_delivery_date_jst": "2026-12-13",
-  "last_notification_url": "https://github.com/Nakamarusan/poppk-ai-literature-monitor/issues/126",
+  "last_delivery_date_jst": "2026-12-14",
+  "last_notification_url": "https://github.com/Nakamarusan/poppk-ai-literature-monitor/issues/127",
   "last_run": {
     "archive": {
-      "cached_candidates_before": 16,
+      "cached_candidates_before": 15,
       "completed_windows": 2,
-      "eligible_candidates": 16,
+      "eligible_candidates": 15,
       "exhausted": false,
       "note": "Screening counts are per retrieved page; a record can recur across queries or split windows.",
-      "pending_windows": 1138,
+      "pending_windows": 1157,
       "repeated_pages": 0,
       "requests": 0,
       "screening": {},
       "split_windows": 0
     },
-    "checked_at": "2026-12-13 18:24 JST",
+    "checked_at": "2026-12-14 18:48 JST",
     "delivery_status": "sent",
     "notification_urls": [
-      "https://github.com/Nakamarusan/poppk-ai-literature-monitor/issues/126"
+      "https://github.com/Nakamarusan/poppk-ai-literature-monitor/issues/127"
     ],
     "recent_coverage": {
       "Crossref": {
@@ -38,13 +38,13 @@
     },
     "recent_screening": {
       "already_reported": 4,
-      "duplicates": 2466,
-      "excluded_publication_type": 165,
+      "duplicates": 2454,
+      "excluded_publication_type": 160,
       "missing_ai_evidence": 31,
       "missing_method_evidence": 1,
-      "missing_pk_evidence": 2525,
-      "retrieved": 5192,
-      "unique": 2726
+      "missing_pk_evidence": 2558,
+      "retrieved": 5208,
+      "unique": 2754
     },
     "selected_count": 1,
     "selection_status": "selected",
@@ -52,8 +52,8 @@
     "source_status": "ok",
     "warnings": {}
   },
-  "last_selection_date_jst": "2026-12-13",
-  "last_success_utc": "2026-12-13T09:24:06.483319+00:00",
+  "last_selection_date_jst": "2026-12-14",
+  "last_success_utc": "2026-12-14T09:48:17.485184+00:00",
   "pending_notifications": [],
   "schema_version": 1,
   "seen": {
@@ -218,6 +218,12 @@
       "selected_at": "2026-12-09T06:20:09.117437+00:00",
       "selection_type": "new",
       "title": "Feature-space Gaussian noise augmentation improves therapeutic peptide identification with XGBoost."
+    },
+    "doi:10.1007/s10928-025-09976-5": {
+      "doi": "10.1007/s10928-025-09976-5",
+      "selected_at": "2026-12-14T09:48:17.485184+00:00",
+      "selection_type": "historical",
+      "title": "Leveraging large language models to compare perspectives on integrating QSP and AI/ML."
     },
     "doi:10.1007/s10928-025-09982-7": {
       "doi": "10.1007/s10928-025-09982-7",
@@ -875,6 +881,12 @@
       "selected_at": "2026-11-27T03:54:12.875519+00:00",
       "selection_type": "historical",
       "title": "Learning Chemotherapy Drug Action via Universal Physics-Informed Neural Networks."
+    },
+    "source:europe pmc:med:40325298": {
+      "doi": "10.1007/s10928-025-09976-5",
+      "selected_at": "2026-12-14T09:48:17.485184+00:00",
+      "selection_type": "historical",
+      "title": "Leveraging large language models to compare perspectives on integrating QSP and AI/ML."
     },
     "source:europe pmc:med:40325832": {
       "doi": "10.1002/psp4.70012",
@@ -1619,6 +1631,12 @@
       "selection_type": "historical",
       "title": "Predicting prolonged dalbavancin exposure using machine learning: a validated strategy for individualized redosing."
     },
+    "title:2de7a3ab4c6a73fdea7e619a": {
+      "doi": "10.1007/s10928-025-09976-5",
+      "selected_at": "2026-12-14T09:48:17.485184+00:00",
+      "selection_type": "historical",
+      "title": "Leveraging large language models to compare perspectives on integrating QSP and AI/ML."
+    },
     "title:303f9ae91ede682fab2a0339": {
       "doi": "10.1002/psp4.70147",
       "selected_at": "2026-10-13T02:48:06.795623+00:00",
@@ -2165,22 +2183,22 @@
     }
   },
   "source_attempt_dates": {
-    "arxiv": "2026-12-13"
+    "arxiv": "2026-12-14"
   },
   "source_health": {
     "arxiv": {
-      "last_attempt_utc": "2026-12-13T09:24:06.483319+00:00",
+      "last_attempt_utc": "2026-12-14T09:48:17.485184+00:00",
       "records": 0,
       "status": "ok"
     },
     "crossref": {
-      "last_attempt_utc": "2026-12-13T09:24:06.483319+00:00",
-      "records": 5187,
+      "last_attempt_utc": "2026-12-14T09:48:17.485184+00:00",
+      "records": 5204,
       "status": "ok"
     },
     "europe_pmc": {
-      "last_attempt_utc": "2026-12-13T09:24:06.483319+00:00",
-      "records": 5,
+      "last_attempt_utc": "2026-12-14T09:48:17.485184+00:00",
+      "records": 4,
       "status": "ok"
     }
   }
