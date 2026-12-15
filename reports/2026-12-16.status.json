@@ -1,48 +1,33 @@
 {
-  "archive": {
-    "cached_candidates_before": 14,
-    "completed_windows": 2,
-    "eligible_candidates": 14,
-    "exhausted": false,
-    "note": "Screening counts are per retrieved page; a record can recur across queries or split windows.",
-    "pending_windows": 1176,
-    "repeated_pages": 0,
-    "requests": 0,
-    "screening": {},
-    "split_windows": 0
-  },
-  "checked_at": "2026-12-16 00:53 JST",
-  "delivery_status": "sent",
-  "notification_urls": [
-    "https://github.com/Nakamarusan/poppk-ai-literature-monitor/issues/128"
-  ],
+  "archive": {},
+  "checked_at": "2026-12-16 01:02 JST",
+  "delivery_status": "no_new_notice",
+  "notification_urls": [],
   "recent_coverage": {
     "Crossref": {
       "failed_queries": 0,
-      "limited_queries": 16,
+      "limited_queries": 17,
       "pages": 35
     },
-    "arXiv": {
+    "Europe PMC": {
       "failed_queries": 0,
       "limited_queries": 0,
       "pages": 1
     }
   },
   "recent_screening": {
-    "already_reported": 1,
-    "duplicates": 2480,
+    "already_reported": 3,
+    "duplicates": 2476,
     "excluded_publication_type": 168,
     "missing_ai_evidence": 29,
     "missing_method_evidence": 1,
-    "missing_pk_evidence": 2524,
-    "retrieved": 5203,
-    "unique": 2723
+    "missing_pk_evidence": 2530,
+    "retrieved": 5207,
+    "unique": 2731
   },
-  "selected_count": 1,
-  "selection_status": "selected",
-  "selection_type": "historical",
-  "source_status": "partial",
-  "warnings": {
-    "Europe PMC": "HTTP 503: 503 Service Temporarily Unavailable 503 Service Temporarily Unavailable nginx"
-  }
+  "selected_count": 0,
+  "selection_status": "already_selected_today",
+  "selection_type": "none",
+  "source_status": "ok",
+  "warnings": {}
 }

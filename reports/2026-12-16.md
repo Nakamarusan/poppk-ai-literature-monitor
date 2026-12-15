@@ -2,8 +2,8 @@
 
 # PopPK × AI Methodology Literature Report
 
-Run time: 2026-12-16 00:53 JST
-Source retrieval: **Partial**
+Run time: 2026-12-16 01:02 JST
+Source retrieval: **Complete**
 New articles: **0**
 Archive selections: **1** (unreported papers published since 2020)
 
@@ -11,34 +11,27 @@ Evidence basis: titles and abstracts are used for screening; all interpretations
 
 Source counts and warnings describe this run. Daily selections are retained when a later retry refreshes the report status.
 
-Recent-search records: Crossref 5203, arXiv 0
+Recent-search records: Crossref 5201, Europe PMC 6
 
-## Source warnings
-
-- **Europe PMC:** HTTP 503: 503 Service Temporarily Unavailable 503 Service Temporarily Unavailable nginx
 
 ## Selection and search coverage
 
-Selection outcome: **selected**
-Papers selected in this run: **1**
+Selection outcome: **already_selected_today**
+Papers selected in this run: **0**
 Retrieval success does not mean that a paper was selected or that all literature was searched.
 
-- Crossref: 35 pages; 16 capped queries; 0 failed queries.
-- arXiv: 1 pages; 0 capped queries; 0 failed queries.
+- Europe PMC: 1 pages; 0 capped queries; 0 failed queries.
+- Crossref: 35 pages; 17 capped queries; 0 failed queries.
 
 Recent screening (one exclusion reason per unique record):
-- retrieved: 5203
-- unique: 2723
-- duplicates: 2480
-- missing method evidence: 1
-- missing pk evidence: 2524
+- retrieved: 5207
+- unique: 2731
+- duplicates: 2476
 - excluded publication type: 168
+- missing method evidence: 1
+- already reported: 3
+- missing pk evidence: 2530
 - missing ai evidence: 29
-- already reported: 1
-
-Archive candidates available: 14; unvisited/unfinished windows: 1176; completed windows: 2.
-Unfinished date windows are resumed on the next eligible run. API cursors are not stored across days.
-
 
 ## 1. [Circumventing glioblastoma resistance to temozolomide through optimal drug combinations designed by systems pharmacology and machine learning.](https://europepmc.org/article/MED/40229949)
 
