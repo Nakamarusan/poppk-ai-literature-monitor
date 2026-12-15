@@ -1,6 +1,83 @@
 {
   "articles": [
     {
+      "abstract": "Background and purpose Glioblastoma (GBM), the most frequent and aggressive brain tumour in adults, is associated with a dismal prognostic despite intensive treatment involving surgery, radiotherapy and temozolomide (TMZ)-based chemotherapy. The initial or acquired resistance of GBM to TMZ appeals for precision medicine approaches to the design of novel efficient combination pharmacotherapies. Such investigation needs to account for the overexpression of the O6-methylguanine-DNA methyl-transferase (MGMT) repair enzyme which is responsible for TMZ resistance in patients. Experimental approach A comprehensive approach combining quantitative systems pharmacology (QSP) models and machine learning (ML) was undertaken to design TMZ-based drug combinations circumventing the initial resistance to the alkylating agent. Key results A QSP model representing TMZ cellular pharmacokinetics-pharmacodynamics and dysregulated pathways in GBM was developed and validated using multi-type time- and dose-resolved datasets, available in control or MGMT-overexpressing cells. In silico drug screening and subsequent experimental validation identified a strategy to re-sensitise TMZ-resistant cells consisting in combining TMZ with inhibitors of the base excision repair and of homologous recombination. Using ML, functional signatures of response to such optimal multi-agent therapy were derived to assist decision-making in patients. Conclusion and implications We successfully demonstrated the relevance of combined QSP and ML to design efficient drug combinations re-sensitising glioblastoma cells initially resistant to TMZ. The developed framework may further serve to identify personalised therapies and administration schedules by extending it to account for additional patient-specific altered pathways and whole-body features.",
+      "authors": [
+        "Corridore S",
+        "Verreault M",
+        "Martin H",
+        "Delobel T",
+        "Carrère C",
+        "Idbaih A",
+        "Ballesta A"
+      ],
+      "doi": "10.1111/bph.70027",
+      "evidence": {
+        "abstract_terms": {
+          "ai": [
+            "machine learning"
+          ],
+          "method": [
+            "framework",
+            "validation"
+          ],
+          "pk": [
+            "quantitative systems pharmacology",
+            "qsp"
+          ]
+        },
+        "basis": "abstract-only",
+        "terms": {
+          "ai": [
+            "machine learning"
+          ],
+          "method": [
+            "framework",
+            "validation"
+          ],
+          "pk": [
+            "quantitative systems pharmacology",
+            "qsp"
+          ]
+        },
+        "title_terms": {
+          "ai": [
+            "machine learning"
+          ],
+          "method": [],
+          "pk": []
+        }
+      },
+      "id": "doi:10.1111/bph.70027",
+      "publication_date": "2025-04-14",
+      "reported_at": "2026-12-16 00:53 JST",
+      "score": {
+        "components": {
+          "ai": 30,
+          "intersection": 0,
+          "method": 10,
+          "pk": 10,
+          "total": 50
+        },
+        "priority": "Medium",
+        "total": 50
+      },
+      "selection_type": "historical",
+      "sources": [
+        "Europe PMC"
+      ],
+      "summary": {
+        "contribution": "Experimental approach A comprehensive approach combining quantitative systems pharmacology (QSP) models and machine learning (ML) was undertaken to design TMZ-based drug combinations circumventing the initial resistance to the alkylating agent.",
+        "new_capability": "Conclusion and implications We successfully demonstrated the relevance of combined QSP and ML to design efficient drug combinations re-sensitising glioblastoma cells initially resistant to TMZ.",
+        "prior_limitation": "Not stated in the available abstract.",
+        "significance": "Not stated in the available abstract.",
+        "source": "Abstract-only extractive summary"
+      },
+      "title": "Circumventing glioblastoma resistance to temozolomide through optimal drug combinations designed by systems pharmacology and machine learning.",
+      "url": "https://europepmc.org/article/MED/40229949",
+      "venue": "British journal of pharmacology"
+    },
+    {
       "abstract": "Two recent papers offer contrasting perspectives on integrating Quantitative Systems Pharmacology (QSP) and Artificial Intelligence/Machine Learning (AI/ML): one views QSP as the primary driver using AI/ML to enhance computational tasks, while the other argues that AI/ML should provide an alternative mechanistic framework. Rather than perpetuate this tension, we used Large Language Models (LLMs) to examine both papers in two tests-one comparing their core arguments and another probing which methodology LLM should take precedence. Repeating each test multiple times with an identical and neutral prompt, the LLM revealed that each perspective suits specific stages of the drug development pipeline. QSP offers mechanistic rigor and regulatory clarity, and AI/ML excels in high-dimensional data analysis and exploratory modeling. A hybrid approach might best serve researchers and decision-makers, especially when harmonizing data-driven insights with mechanistic integrity. This exercise also highlights the potential of LLMs as promising tools for synthesizing complex information, offering an arguably less biased viewpoint that can trigger deeper discussion from the broader community seeking to align QSP and AI/ML in model-informed drug development (MIDD). By combining our human expertise with AI-driven analyses, we hope to further discuss with the scientific community how QSP and AI/ML-and the synergy between them-can drive innovation in therapeutic discovery and optimization.",
       "authors": [
         "Androulakis IP",
@@ -9106,35 +9183,30 @@
       "venue": "Europe PMC"
     }
   ],
-  "last_scan_at": "2026-12-14 18:48 JST",
+  "last_scan_at": "2026-12-16 00:53 JST",
   "run_status": {
     "archive": {
-      "cached_candidates_before": 15,
+      "cached_candidates_before": 14,
       "completed_windows": 2,
-      "eligible_candidates": 15,
+      "eligible_candidates": 14,
       "exhausted": false,
       "note": "Screening counts are per retrieved page; a record can recur across queries or split windows.",
-      "pending_windows": 1157,
+      "pending_windows": 1176,
       "repeated_pages": 0,
       "requests": 0,
       "screening": {},
       "split_windows": 0
     },
-    "checked_at": "2026-12-14 18:48 JST",
+    "checked_at": "2026-12-16 00:53 JST",
     "delivery_status": "sent",
     "notification_urls": [
-      "https://github.com/Nakamarusan/poppk-ai-literature-monitor/issues/127"
+      "https://github.com/Nakamarusan/poppk-ai-literature-monitor/issues/128"
     ],
     "recent_coverage": {
       "Crossref": {
         "failed_queries": 0,
         "limited_queries": 16,
         "pages": 35
-      },
-      "Europe PMC": {
-        "failed_queries": 0,
-        "limited_queries": 0,
-        "pages": 1
       },
       "arXiv": {
         "failed_queries": 0,
@@ -9143,20 +9215,22 @@
       }
     },
     "recent_screening": {
-      "already_reported": 4,
-      "duplicates": 2454,
-      "excluded_publication_type": 160,
-      "missing_ai_evidence": 31,
+      "already_reported": 1,
+      "duplicates": 2480,
+      "excluded_publication_type": 168,
+      "missing_ai_evidence": 29,
       "missing_method_evidence": 1,
-      "missing_pk_evidence": 2558,
-      "retrieved": 5208,
-      "unique": 2754
+      "missing_pk_evidence": 2524,
+      "retrieved": 5203,
+      "unique": 2723
     },
     "selected_count": 1,
     "selection_status": "selected",
     "selection_type": "historical",
-    "source_status": "ok",
-    "warnings": {}
+    "source_status": "partial",
+    "warnings": {
+      "Europe PMC": "HTTP 503: 503 Service Temporarily Unavailable 503 Service Temporarily Unavailable nginx"
+    }
   },
   "schema_version": 2
 }

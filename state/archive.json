@@ -1,14 +1,14 @@
 {
   "completed_windows": 2,
   "cycle_started": "2026-10-01",
-  "last_check": "2026-12-14",
+  "last_check": "2026-12-16",
   "last_run": {
-    "cached_candidates_before": 15,
+    "cached_candidates_before": 14,
     "completed_windows": 2,
-    "eligible_candidates": 15,
+    "eligible_candidates": 14,
     "exhausted": false,
     "note": "Screening counts are per retrieved page; a record can recur across queries or split windows.",
-    "pending_windows": 1157,
+    "pending_windows": 1176,
     "repeated_pages": 0,
     "requests": 0,
     "screening": {},
@@ -8113,6 +8113,139 @@
       "since": "2026-12-14",
       "source": "crossref",
       "until": "2026-12-14"
+    },
+    {
+      "content_type": "",
+      "query": "",
+      "since": "2026-12-15",
+      "source": "europe_pmc",
+      "until": "2026-12-16"
+    },
+    {
+      "content_type": "journal-article",
+      "query": "population pharmacokinetic machine learning",
+      "since": "2026-12-15",
+      "source": "crossref",
+      "until": "2026-12-16"
+    },
+    {
+      "content_type": "posted-content",
+      "query": "population pharmacokinetic machine learning",
+      "since": "2026-12-15",
+      "source": "crossref",
+      "until": "2026-12-16"
+    },
+    {
+      "content_type": "journal-article",
+      "query": "population pharmacokinetics artificial intelligence",
+      "since": "2026-12-15",
+      "source": "crossref",
+      "until": "2026-12-16"
+    },
+    {
+      "content_type": "posted-content",
+      "query": "population pharmacokinetics artificial intelligence",
+      "since": "2026-12-15",
+      "source": "crossref",
+      "until": "2026-12-16"
+    },
+    {
+      "content_type": "journal-article",
+      "query": "pharmacometrics machine learning",
+      "since": "2026-12-15",
+      "source": "crossref",
+      "until": "2026-12-16"
+    },
+    {
+      "content_type": "posted-content",
+      "query": "pharmacometrics machine learning",
+      "since": "2026-12-15",
+      "source": "crossref",
+      "until": "2026-12-16"
+    },
+    {
+      "content_type": "journal-article",
+      "query": "nonlinear mixed effects neural network pharmacokinetics",
+      "since": "2026-12-15",
+      "source": "crossref",
+      "until": "2026-12-16"
+    },
+    {
+      "content_type": "posted-content",
+      "query": "nonlinear mixed effects neural network pharmacokinetics",
+      "since": "2026-12-15",
+      "source": "crossref",
+      "until": "2026-12-16"
+    },
+    {
+      "content_type": "journal-article",
+      "query": "model informed precision dosing artificial intelligence",
+      "since": "2026-12-15",
+      "source": "crossref",
+      "until": "2026-12-16"
+    },
+    {
+      "content_type": "posted-content",
+      "query": "model informed precision dosing artificial intelligence",
+      "since": "2026-12-15",
+      "source": "crossref",
+      "until": "2026-12-16"
+    },
+    {
+      "content_type": "journal-article",
+      "query": "federated learning pharmacokinetics",
+      "since": "2026-12-15",
+      "source": "crossref",
+      "until": "2026-12-16"
+    },
+    {
+      "content_type": "posted-content",
+      "query": "federated learning pharmacokinetics",
+      "since": "2026-12-15",
+      "source": "crossref",
+      "until": "2026-12-16"
+    },
+    {
+      "content_type": "journal-article",
+      "query": "quantitative systems pharmacology machine learning",
+      "since": "2026-12-15",
+      "source": "crossref",
+      "until": "2026-12-16"
+    },
+    {
+      "content_type": "posted-content",
+      "query": "quantitative systems pharmacology machine learning",
+      "since": "2026-12-15",
+      "source": "crossref",
+      "until": "2026-12-16"
+    },
+    {
+      "content_type": "journal-article",
+      "query": "neural ordinary differential equation pharmacokinetics",
+      "since": "2026-12-15",
+      "source": "crossref",
+      "until": "2026-12-16"
+    },
+    {
+      "content_type": "posted-content",
+      "query": "neural ordinary differential equation pharmacokinetics",
+      "since": "2026-12-15",
+      "source": "crossref",
+      "until": "2026-12-16"
+    },
+    {
+      "content_type": "journal-article",
+      "query": "mechanistic machine learning pharmacometrics",
+      "since": "2026-12-15",
+      "source": "crossref",
+      "until": "2026-12-16"
+    },
+    {
+      "content_type": "posted-content",
+      "query": "mechanistic machine learning pharmacometrics",
+      "since": "2026-12-15",
+      "source": "crossref",
+      "until": "2026-12-16"
     }
   ],
   "pool": [
@@ -8341,27 +8474,6 @@
       "venue": "Advanced pharmaceutical bulletin"
     },
     {
-      "abstract": "Two recent papers offer contrasting perspectives on integrating Quantitative Systems Pharmacology (QSP) and Artificial Intelligence/Machine Learning (AI/ML): one views QSP as the primary driver using AI/ML to enhance computational tasks, while the other argues that AI/ML should provide an alternative mechanistic framework. Rather than perpetuate this tension, we used Large Language Models (LLMs) to examine both papers in two tests-one comparing their core arguments and another probing which methodology LLM should take precedence. Repeating each test multiple times with an identical and neutral prompt, the LLM revealed that each perspective suits specific stages of the drug development pipeline. QSP offers mechanistic rigor and regulatory clarity, and AI/ML excels in high-dimensional data analysis and exploratory modeling. A hybrid approach might best serve researchers and decision-makers, especially when harmonizing data-driven insights with mechanistic integrity. This exercise also highlights the potential of LLMs as promising tools for synthesizing complex information, offering an arguably less biased viewpoint that can trigger deeper discussion from the broader community seeking to align QSP and AI/ML in model-informed drug development (MIDD). By combining our human expertise with AI-driven analyses, we hope to further discuss with the scientific community how QSP and AI/ML-and the synergy between them-can drive innovation in therapeutic discovery and optimization.",
-      "authors": [
-        "Androulakis IP",
-        "Cheng L",
-        "Cho CR",
-        "Zhang T"
-      ],
-      "date": "2025-05-05",
-      "doi": "10.1007/s10928-025-09976-5",
-      "publication_type": "Comparative Study, Journal Article",
-      "source_ids": [
-        "MED:40325298"
-      ],
-      "sources": [
-        "Europe PMC"
-      ],
-      "title": "Leveraging large language models to compare perspectives on integrating QSP and AI/ML.",
-      "url": "https://europepmc.org/article/MED/40325298",
-      "venue": "Journal of pharmacokinetics and pharmacodynamics"
-    },
-    {
       "abstract": "Bipolar disorder (BD) is a chronic psychiatric illness characterized by recurrent manic and depressive episodes, leading to significant impairment. Lithium remains a key treatment for BD, particularly in relapse prevention. However, its narrow therapeutic range and inter-individual pharmacokinetic variability necessitate careful dosing. This study aims to establish a suitable platform to investigate the pharmacokinetics of lithium in hospitalized patients with BD in Mashhad, Iran, to optimize therapeutic use and minimize toxicity. This cross-sectional study was conducted at Ibn Sina Hospital, Mashhad, between 2016 and 2022. Hospitalized patients diagnosed with BD and receiving lithium therapy were included. Clinical, demographic, and laboratory data were collected, including lithium serum levels, renal function parameters, and co-administered medications. Advanced data pre-processing techniques were applied to ensure accuracy and facilitate future pharmacokinetic modeling. A total of 701 patients (53.1% male, mean age: 38.0 SD: ± 12.2 years) with 795 hospitalization episodes were analyzed. The mean lithium serum concentration was 0.65 ± 0.30 mEq/L. Thyroid disorders (5.9%) and diabetes (5.6%) were the most common comorbidities. The mean duration of hospitalization during lithium treatment was 21.7 ± 10.8 days. Sodium valproate was the most frequently co-prescribed medication (n = 553), followed by lorazepam (n = 468) and risperidone (n = 458). Lithium dosing showed considerable variability, emphasizing the need for individualized therapeutic strategies. This study provides valuable insights into lithium pharmacokinetics in Iranian BD patients. The findings highlight the necessity of personalized dosing approaches to enhance efficacy and reduce adverse effects. Future research should incorporate pharmacokinetic modeling and machine learning to refine lithium therapy.",
       "authors": [
         "Khakshoor MM",
@@ -8465,5 +8577,5 @@
   ],
   "query_signature": "99c968c60adf51ea1aee6d9dd550c16617e33f3fec561936df509fd0d1063bcc",
   "schema_version": 1,
-  "through": "2026-12-14"
+  "through": "2026-12-16"
 }
