@@ -9183,17 +9183,17 @@
       "venue": "Europe PMC"
     }
   ],
-  "last_scan_at": "2026-12-16 01:02 JST",
+  "last_scan_at": "2026-12-16 18:40 JST",
   "run_status": {
     "archive": {},
-    "checked_at": "2026-12-16 01:02 JST",
+    "checked_at": "2026-12-16 18:40 JST",
     "delivery_status": "no_new_notice",
     "notification_urls": [],
     "recent_coverage": {
       "Crossref": {
         "failed_queries": 0,
-        "limited_queries": 17,
-        "pages": 35
+        "limited_queries": 16,
+        "pages": 36
       },
       "Europe PMC": {
         "failed_queries": 0,
@@ -9203,13 +9203,13 @@
     },
     "recent_screening": {
       "already_reported": 3,
-      "duplicates": 2476,
-      "excluded_publication_type": 168,
-      "missing_ai_evidence": 29,
+      "duplicates": 2471,
+      "excluded_publication_type": 164,
+      "missing_ai_evidence": 32,
       "missing_method_evidence": 1,
-      "missing_pk_evidence": 2530,
-      "retrieved": 5207,
-      "unique": 2731
+      "missing_pk_evidence": 2585,
+      "retrieved": 5256,
+      "unique": 2785
     },
     "selected_count": 0,
     "selection_status": "already_selected_today",

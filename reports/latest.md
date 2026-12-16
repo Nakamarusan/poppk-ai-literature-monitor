@@ -2,7 +2,7 @@
 
 # PopPK × AI Methodology Literature Report
 
-Run time: 2026-12-16 01:02 JST
+Run time: 2026-12-16 18:40 JST
 Source retrieval: **Complete**
 New articles: **0**
 Archive selections: **1** (unreported papers published since 2020)
@@ -11,7 +11,7 @@ Evidence basis: titles and abstracts are used for screening; all interpretations
 
 Source counts and warnings describe this run. Daily selections are retained when a later retry refreshes the report status.
 
-Recent-search records: Crossref 5201, Europe PMC 6
+Recent-search records: Crossref 5250, Europe PMC 6
 
 
 ## Selection and search coverage
@@ -21,17 +21,17 @@ Papers selected in this run: **0**
 Retrieval success does not mean that a paper was selected or that all literature was searched.
 
 - Europe PMC: 1 pages; 0 capped queries; 0 failed queries.
-- Crossref: 35 pages; 17 capped queries; 0 failed queries.
+- Crossref: 36 pages; 16 capped queries; 0 failed queries.
 
 Recent screening (one exclusion reason per unique record):
-- retrieved: 5207
-- unique: 2731
-- duplicates: 2476
-- excluded publication type: 168
+- retrieved: 5256
+- unique: 2785
+- duplicates: 2471
+- excluded publication type: 164
 - missing method evidence: 1
 - already reported: 3
-- missing pk evidence: 2530
-- missing ai evidence: 29
+- missing pk evidence: 2585
+- missing ai evidence: 32
 
 ## 1. [Circumventing glioblastoma resistance to temozolomide through optimal drug combinations designed by systems pharmacology and machine learning.](https://europepmc.org/article/MED/40229949)
 
