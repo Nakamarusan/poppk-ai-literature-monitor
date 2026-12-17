@@ -2,62 +2,65 @@
 
 # PopPK × AI Methodology Literature Report
 
-Run time: 2026-12-16 18:40 JST
-Source retrieval: **Complete**
-New articles: **0**
-Archive selections: **1** (unreported papers published since 2020)
+Run time: 2026-12-17 11:00 JST
+Source retrieval: **Partial**
+New articles: **1**
+Archive selections: **0** (unreported papers published since 2020)
 
 Evidence basis: titles and abstracts are used for screening; all interpretations use the abstract only. Full text is not fetched.
 
 Source counts and warnings describe this run. Daily selections are retained when a later retry refreshes the report status.
 
-Recent-search records: Crossref 5250, Europe PMC 6
+Recent-search records: Crossref 5254
 
+## Source warnings
+
+- **Europe PMC:** HTTP 503: 503 Service Temporarily Unavailable 503 Service Temporarily Unavailable nginx
 
 ## Selection and search coverage
 
-Selection outcome: **already_selected_today**
-Papers selected in this run: **0**
+Selection outcome: **selected**
+Papers selected in this run: **1**
 Retrieval success does not mean that a paper was selected or that all literature was searched.
 
-- Europe PMC: 1 pages; 0 capped queries; 0 failed queries.
 - Crossref: 36 pages; 16 capped queries; 0 failed queries.
 
 Recent screening (one exclusion reason per unique record):
-- retrieved: 5256
-- unique: 2785
-- duplicates: 2471
-- excluded publication type: 164
-- missing method evidence: 1
-- already reported: 3
-- missing pk evidence: 2585
-- missing ai evidence: 32
+- retrieved: 5254
+- unique: 2776
+- duplicates: 2478
+- missing pk evidence: 2594
+- excluded publication type: 152
+- missing ai evidence: 28
+- already reported: 1
+- eligible unreported: 1
 
-## 1. [Circumventing glioblastoma resistance to temozolomide through optimal drug combinations designed by systems pharmacology and machine learning.](https://europepmc.org/article/MED/40229949)
 
-- **Selection:** Archive article (2020+ fallback)
-- **Authors:** Corridore S, Verreault M, Martin H, Delobel T, Carrère C, Idbaih A, Ballesta A
-- **Venue/source:** British journal of pharmacology
-- **Publication date:** 2025-04-14
-- **DOI:** 10.1111/bph.70027
+## 1. [The Next Generation Pharmacometricians: From Modelers to Architects of Quantitative Evidence](https://doi.org/10.20944/preprints202612.1685.v1)
+
+- **Selection:** New article
+- **Authors:** Ali Farnoud, James Lu, Mark Hadigol
+- **Venue/source:** []
+- **Publication date:** 2026-12-16
+- **DOI:** 10.20944/preprints202612.1685.v1
 
 ### Abstract-only interpretation
 
-- **Prior limitation:** Not stated in the available abstract.
-- **Methodological contribution:** Experimental approach A comprehensive approach combining quantitative systems pharmacology (QSP) models and machine learning (ML) was undertaken to design TMZ-based drug combinations circumventing the initial resistance to the alkylating agent.
-- **What becomes possible:** Conclusion and implications We successfully demonstrated the relevance of combined QSP and ML to design efficient drug combinations re-sensitising glioblastoma cells initially resistant to TMZ.
+- **Prior limitation:** Large language models and agentic systems are different: for the first time, the technology does not merely extend the modeler's toolkit but can execute, and increasingly reason about, much of the modeling work itself.
+- **Methodological contribution:** Not stated in the available abstract.
+- **What becomes possible:** We argue that the answer is neither replacement nor business as usual, but a redefinition of the role: from executor of models toward an architect of quantitative evidence, a role that no single discipline owns and that pharmacometricians can occupy only by extending beyond their current scope.Tosca et al. recently re…
 - **Why it matters:** Not stated in the available abstract.
 
-- **Relevance score:** 50/100 — PK 10, AI 30, method 10, title intersection 0
+- **Relevance score:** 30/100 — PK 10, AI 10, method 10, title intersection 0
 - **Summary method:** Abstract-only extractive summary
 
 <details>
 <summary>Abstract and screening evidence</summary>
 
-- **Abstract:** Background and purpose Glioblastoma (GBM), the most frequent and aggressive brain tumour in adults, is associated with a dismal prognostic despite intensive treatment involving surgery, radiotherapy and temozolomide (TMZ)-based chemotherapy. The initial or acquired resistance of GBM to TMZ appeals for precision medicine approaches to the design of novel efficient combination pharmacotherapies. Such investigation needs to account for the overexpression of the O6-methylguanine-DNA methyl-transferase (MGMT) repair enzyme which is responsible for TMZ resistance in patients. Experimental approach A comprehensive approach combining quantitative systems pharmacology (QSP) models and machine learning (ML) was undertaken to design TMZ-based drug combinations circumventing the initial resistance to the alkylating agent. Key results A QSP model representing TMZ cellular pharmacokinetics-pharmacodynamics and dysregulated pathways in GBM was developed and validated using multi-type time- and dose-resolved datasets, available in control or MGMT-overexpressing cells. In silico drug screening and subsequent experimental validation identified a strategy to re-sensitise TMZ-resistant cells consisting in combining TMZ with inhibitors of the base excision repair and of homologous recombination. Using ML, functional signatures of response to such optimal multi-agent therapy were derived to assist…
-- **PopPK/pharmacometrics terms:** quantitative systems pharmacology, qsp
-- **AI/ML terms:** machine learning
-- **Method terms:** framework, validation
+- **Abstract:** Every previous methodological extension of pharmacometrics, from population PK/PD to PBPK, QSP and increasingly data-rich analyses, expanded what pharmacometricians could do without changing what a pharmacometrician was. Large language models and agentic systems are different: for the first time, the technology does not merely extend the modeler's toolkit but can execute, and increasingly reason about, much of the modeling work itself. This raises a question the field has addressed only indirectly: not what AI can do for pharmacometrics, but what the pharmacometrician will do once AI can model. We argue that the answer is neither replacement nor business as usual, but a redefinition of the role: from executor of models toward an architect of quantitative evidence, a role that no single discipline owns and that pharmacometricians can occupy only by extending beyond their current scope.Tosca et al. recently reviewed what LLMs can do across the pharmacometrics workflow [1]; here we ask how AI may transform the profession itself. Throughout, "pharmacometrician" means quantitative scientists who build and apply models of exposure, response and disease, spanning population PK/PD, PBPK and QSP, to inform drug-development decisions.
+- **PopPK/pharmacometrics terms:** pharmacometrics, qsp, population pk pd
+- **AI/ML terms:** agentic
+- **Method terms:** workflow
 
 </details>
 

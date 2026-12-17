@@ -1,6 +1,77 @@
 {
   "articles": [
     {
+      "abstract": "Every previous methodological extension of pharmacometrics, from population PK/PD to PBPK, QSP and increasingly data-rich analyses, expanded what pharmacometricians could do without changing what a pharmacometrician was. Large language models and agentic systems are different: for the first time, the technology does not merely extend the modeler's toolkit but can execute, and increasingly reason about, much of the modeling work itself. This raises a question the field has addressed only indirectly: not what AI can do for pharmacometrics, but what the pharmacometrician will do once AI can model. We argue that the answer is neither replacement nor business as usual, but a redefinition of the role: from executor of models toward an architect of quantitative evidence, a role that no single discipline owns and that pharmacometricians can occupy only by extending beyond their current scope.Tosca et al. recently reviewed what LLMs can do across the pharmacometrics workflow [1]; here we ask how AI may transform the profession itself. Throughout, \"pharmacometrician\" means quantitative scientists who build and apply models of exposure, response and disease, spanning population PK/PD, PBPK and QSP, to inform drug-development decisions.",
+      "authors": [
+        "Ali Farnoud",
+        "James Lu",
+        "Mark Hadigol"
+      ],
+      "doi": "10.20944/preprints202612.1685.v1",
+      "evidence": {
+        "abstract_terms": {
+          "ai": [
+            "agentic"
+          ],
+          "method": [
+            "workflow"
+          ],
+          "pk": [
+            "pharmacometrics",
+            "qsp",
+            "population pk pd"
+          ]
+        },
+        "basis": "abstract-only",
+        "terms": {
+          "ai": [
+            "agentic"
+          ],
+          "method": [
+            "workflow"
+          ],
+          "pk": [
+            "pharmacometrics",
+            "qsp",
+            "population pk pd"
+          ]
+        },
+        "title_terms": {
+          "ai": [],
+          "method": [],
+          "pk": []
+        }
+      },
+      "id": "doi:10.20944/preprints202612.1685.v1",
+      "publication_date": "2026-12-16",
+      "reported_at": "2026-12-17 11:00 JST",
+      "score": {
+        "components": {
+          "ai": 10,
+          "intersection": 0,
+          "method": 10,
+          "pk": 10,
+          "total": 30
+        },
+        "priority": "Low",
+        "total": 30
+      },
+      "selection_type": "new",
+      "sources": [
+        "Crossref"
+      ],
+      "summary": {
+        "contribution": "Not stated in the available abstract.",
+        "new_capability": "We argue that the answer is neither replacement nor business as usual, but a redefinition of the role: from executor of models toward an architect of quantitative evidence, a role that no single discipline owns and that pharmacometricians can occupy only by extending beyond their current scope.Tosca et al. recently re…",
+        "prior_limitation": "Large language models and agentic systems are different: for the first time, the technology does not merely extend the modeler's toolkit but can execute, and increasingly reason about, much of the modeling work itself.",
+        "significance": "Not stated in the available abstract.",
+        "source": "Abstract-only extractive summary"
+      },
+      "title": "The Next Generation Pharmacometricians: From Modelers to Architects of Quantitative Evidence",
+      "url": "https://doi.org/10.20944/preprints202612.1685.v1",
+      "venue": "[]"
+    },
+    {
       "abstract": "Background and purpose Glioblastoma (GBM), the most frequent and aggressive brain tumour in adults, is associated with a dismal prognostic despite intensive treatment involving surgery, radiotherapy and temozolomide (TMZ)-based chemotherapy. The initial or acquired resistance of GBM to TMZ appeals for precision medicine approaches to the design of novel efficient combination pharmacotherapies. Such investigation needs to account for the overexpression of the O6-methylguanine-DNA methyl-transferase (MGMT) repair enzyme which is responsible for TMZ resistance in patients. Experimental approach A comprehensive approach combining quantitative systems pharmacology (QSP) models and machine learning (ML) was undertaken to design TMZ-based drug combinations circumventing the initial resistance to the alkylating agent. Key results A QSP model representing TMZ cellular pharmacokinetics-pharmacodynamics and dysregulated pathways in GBM was developed and validated using multi-type time- and dose-resolved datasets, available in control or MGMT-overexpressing cells. In silico drug screening and subsequent experimental validation identified a strategy to re-sensitise TMZ-resistant cells consisting in combining TMZ with inhibitors of the base excision repair and of homologous recombination. Using ML, functional signatures of response to such optimal multi-agent therapy were derived to assist decision-making in patients. Conclusion and implications We successfully demonstrated the relevance of combined QSP and ML to design efficient drug combinations re-sensitising glioblastoma cells initially resistant to TMZ. The developed framework may further serve to identify personalised therapies and administration schedules by extending it to account for additional patient-specific altered pathways and whole-body features.",
       "authors": [
         "Corridore S",
@@ -9183,39 +9254,38 @@
       "venue": "Europe PMC"
     }
   ],
-  "last_scan_at": "2026-12-16 18:40 JST",
+  "last_scan_at": "2026-12-17 11:00 JST",
   "run_status": {
     "archive": {},
-    "checked_at": "2026-12-16 18:40 JST",
-    "delivery_status": "no_new_notice",
-    "notification_urls": [],
+    "checked_at": "2026-12-17 11:00 JST",
+    "delivery_status": "sent",
+    "notification_urls": [
+      "https://github.com/Nakamarusan/poppk-ai-literature-monitor/issues/129"
+    ],
     "recent_coverage": {
       "Crossref": {
         "failed_queries": 0,
         "limited_queries": 16,
         "pages": 36
-      },
-      "Europe PMC": {
-        "failed_queries": 0,
-        "limited_queries": 0,
-        "pages": 1
       }
     },
     "recent_screening": {
-      "already_reported": 3,
-      "duplicates": 2471,
-      "excluded_publication_type": 164,
-      "missing_ai_evidence": 32,
-      "missing_method_evidence": 1,
-      "missing_pk_evidence": 2585,
-      "retrieved": 5256,
-      "unique": 2785
+      "already_reported": 1,
+      "duplicates": 2478,
+      "eligible_unreported": 1,
+      "excluded_publication_type": 152,
+      "missing_ai_evidence": 28,
+      "missing_pk_evidence": 2594,
+      "retrieved": 5254,
+      "unique": 2776
     },
-    "selected_count": 0,
-    "selection_status": "already_selected_today",
-    "selection_type": "none",
-    "source_status": "ok",
-    "warnings": {}
+    "selected_count": 1,
+    "selection_status": "selected",
+    "selection_type": "new",
+    "source_status": "partial",
+    "warnings": {
+      "Europe PMC": "HTTP 503: 503 Service Temporarily Unavailable 503 Service Temporarily Unavailable nginx"
+    }
   },
   "schema_version": 2
 }

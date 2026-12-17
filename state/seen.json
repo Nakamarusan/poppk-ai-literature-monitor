@@ -1,41 +1,46 @@
 {
-  "last_delivery_date_jst": "2026-12-16",
-  "last_notification_url": "https://github.com/Nakamarusan/poppk-ai-literature-monitor/issues/128",
+  "last_delivery_date_jst": "2026-12-17",
+  "last_notification_url": "https://github.com/Nakamarusan/poppk-ai-literature-monitor/issues/129",
+  "last_optional_source_errors": {
+    "arXiv": {
+      "at_utc": "2026-12-17T02:00:00.612644+00:00",
+      "message": "HTTP 429: Rate exceeded."
+    }
+  },
+  "last_partial_utc": "2026-12-17T02:00:00.612644+00:00",
   "last_run": {
     "archive": {},
-    "checked_at": "2026-12-16 18:40 JST",
-    "delivery_status": "no_new_notice",
-    "notification_urls": [],
+    "checked_at": "2026-12-17 11:00 JST",
+    "delivery_status": "sent",
+    "notification_urls": [
+      "https://github.com/Nakamarusan/poppk-ai-literature-monitor/issues/129"
+    ],
     "recent_coverage": {
       "Crossref": {
         "failed_queries": 0,
         "limited_queries": 16,
         "pages": 36
-      },
-      "Europe PMC": {
-        "failed_queries": 0,
-        "limited_queries": 0,
-        "pages": 1
       }
     },
     "recent_screening": {
-      "already_reported": 3,
-      "duplicates": 2471,
-      "excluded_publication_type": 164,
-      "missing_ai_evidence": 32,
-      "missing_method_evidence": 1,
-      "missing_pk_evidence": 2585,
-      "retrieved": 5256,
-      "unique": 2785
+      "already_reported": 1,
+      "duplicates": 2478,
+      "eligible_unreported": 1,
+      "excluded_publication_type": 152,
+      "missing_ai_evidence": 28,
+      "missing_pk_evidence": 2594,
+      "retrieved": 5254,
+      "unique": 2776
     },
-    "selected_count": 0,
-    "selection_status": "already_selected_today",
-    "selection_type": "none",
-    "source_status": "ok",
-    "warnings": {}
+    "selected_count": 1,
+    "selection_status": "selected",
+    "selection_type": "new",
+    "source_status": "partial",
+    "warnings": {
+      "Europe PMC": "HTTP 503: 503 Service Temporarily Unavailable 503 Service Temporarily Unavailable nginx"
+    }
   },
-  "last_selection_date_jst": "2026-12-16",
-  "last_success_utc": "2026-12-16T09:40:58.357856+00:00",
+  "last_selection_date_jst": "2026-12-17",
   "pending_notifications": [],
   "schema_version": 1,
   "seen": {
@@ -506,6 +511,12 @@
       "selection_type": "new",
       "title": "Who—or What—Should We Trust in the LLM Era?"
     },
+    "doi:10.20944/preprints202612.1685.v1": {
+      "doi": "10.20944/preprints202612.1685.v1",
+      "selected_at": "2026-12-17T02:00:00.612644+00:00",
+      "selection_type": "new",
+      "title": "The Next Generation Pharmacometricians: From Modelers to Architects of Quantitative Evidence"
+    },
     "doi:10.21037/qims-2025-1474": {
       "doi": "10.21037/qims-2025-1474",
       "selected_at": "2026-10-24T00:11:18.927364+00:00",
@@ -804,6 +815,12 @@
       "selected_at": "2026-10-28T00:54:10.722409+00:00",
       "selection_type": "new",
       "title": "Who—or What—Should We Trust in the LLM Era?"
+    },
+    "source:crossref:10.20944/preprints202612.1685.v1": {
+      "doi": "10.20944/preprints202612.1685.v1",
+      "selected_at": "2026-12-17T02:00:00.612644+00:00",
+      "selection_type": "new",
+      "title": "The Next Generation Pharmacometricians: From Modelers to Architects of Quantitative Evidence"
     },
     "source:crossref:10.22541/authorea.15012022/v1": {
       "doi": "10.22541/authorea.15012022/v1",
@@ -2008,6 +2025,12 @@
       "selection_type": "historical",
       "title": "Structured Schemas for Provenance-Rich, LLM-Assisted QSP Model Calibration."
     },
+    "title:c49713f567bf88a44024d8c1": {
+      "doi": "10.20944/preprints202612.1685.v1",
+      "selected_at": "2026-12-17T02:00:00.612644+00:00",
+      "selection_type": "new",
+      "title": "The Next Generation Pharmacometricians: From Modelers to Architects of Quantitative Evidence"
+    },
     "title:c5affaf0b4a282ed0e72f716": {
       "doi": "10.64898/2026.06.09.730783",
       "notified_at": "2026-09-27T00:06:50.258898+00:00",
@@ -2183,23 +2206,23 @@
     }
   },
   "source_attempt_dates": {
-    "arxiv": "2026-12-16"
+    "arxiv": "2026-12-17"
   },
   "source_health": {
     "arxiv": {
-      "last_attempt_utc": "2026-12-15T15:53:46.164583+00:00",
-      "records": 0,
-      "status": "ok"
+      "last_attempt_utc": "2026-12-17T02:00:00.612644+00:00",
+      "message": "HTTP 429: Rate exceeded.",
+      "status": "error"
     },
     "crossref": {
-      "last_attempt_utc": "2026-12-16T09:40:58.357856+00:00",
-      "records": 5250,
+      "last_attempt_utc": "2026-12-17T02:00:00.612644+00:00",
+      "records": 5254,
       "status": "ok"
     },
     "europe_pmc": {
-      "last_attempt_utc": "2026-12-16T09:40:58.357856+00:00",
-      "records": 6,
-      "status": "ok"
+      "last_attempt_utc": "2026-12-17T02:00:00.612644+00:00",
+      "message": "HTTP 503: 503 Service Temporarily Unavailable 503 Service Temporarily Unavailable nginx",
+      "status": "error"
     }
   }
 }
