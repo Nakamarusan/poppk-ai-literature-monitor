@@ -2,7 +2,7 @@
 
 # PopPK × AI Methodology Literature Report
 
-Run time: 2026-12-17 11:00 JST
+Run time: 2026-12-17 11:25 JST
 Source retrieval: **Partial**
 New articles: **1**
 Archive selections: **0** (unreported papers published since 2020)
@@ -15,12 +15,13 @@ Recent-search records: Crossref 5254
 
 ## Source warnings
 
-- **Europe PMC:** HTTP 503: 503 Service Temporarily Unavailable 503 Service Temporarily Unavailable nginx
+- **Europe PMC:** HTTP 503: {"errCode":503,"errMsg":"Search service is temporarily unavailable. Please retry later."}
+
 
 ## Selection and search coverage
 
-Selection outcome: **selected**
-Papers selected in this run: **1**
+Selection outcome: **already_selected_today**
+Papers selected in this run: **0**
 Retrieval success does not mean that a paper was selected or that all literature was searched.
 
 - Crossref: 36 pages; 16 capped queries; 0 failed queries.
@@ -32,9 +33,7 @@ Recent screening (one exclusion reason per unique record):
 - missing pk evidence: 2594
 - excluded publication type: 152
 - missing ai evidence: 28
-- already reported: 1
-- eligible unreported: 1
-
+- already reported: 2
 
 ## 1. [The Next Generation Pharmacometricians: From Modelers to Architects of Quantitative Evidence](https://doi.org/10.20944/preprints202612.1685.v1)
 

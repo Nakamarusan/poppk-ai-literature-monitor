@@ -1,14 +1,12 @@
 {
   "schema_version": 2,
   "evidence_basis": "abstract-only",
-  "last_scan_at": "2026-12-17 11:00 JST",
+  "last_scan_at": "2026-12-17 11:25 JST",
   "run_status": {
     "archive": {},
-    "checked_at": "2026-12-17 11:00 JST",
-    "delivery_status": "sent",
-    "notification_urls": [
-      "https://github.com/Nakamarusan/poppk-ai-literature-monitor/issues/129"
-    ],
+    "checked_at": "2026-12-17 11:25 JST",
+    "delivery_status": "no_new_notice",
+    "notification_urls": [],
     "recent_coverage": {
       "Crossref": {
         "failed_queries": 0,
@@ -17,21 +15,20 @@
       }
     },
     "recent_screening": {
-      "already_reported": 1,
+      "already_reported": 2,
       "duplicates": 2478,
-      "eligible_unreported": 1,
       "excluded_publication_type": 152,
       "missing_ai_evidence": 28,
       "missing_pk_evidence": 2594,
       "retrieved": 5254,
       "unique": 2776
     },
-    "selected_count": 1,
-    "selection_status": "selected",
-    "selection_type": "new",
+    "selected_count": 0,
+    "selection_status": "already_selected_today",
+    "selection_type": "none",
     "source_status": "partial",
     "warnings": {
-      "Europe PMC": "HTTP 503: 503 Service Temporarily Unavailable 503 Service Temporarily Unavailable nginx"
+      "Europe PMC": "HTTP 503: {\"errCode\":503,\"errMsg\":\"Search service is temporarily unavailable. Please retry later.\"}"
     }
   },
   "article_count": 118,

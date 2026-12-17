@@ -1,20 +1,12 @@
 {
   "last_delivery_date_jst": "2026-12-17",
   "last_notification_url": "https://github.com/Nakamarusan/poppk-ai-literature-monitor/issues/129",
-  "last_optional_source_errors": {
-    "arXiv": {
-      "at_utc": "2026-12-17T02:00:00.612644+00:00",
-      "message": "HTTP 429: Rate exceeded."
-    }
-  },
-  "last_partial_utc": "2026-12-17T02:00:00.612644+00:00",
+  "last_partial_utc": "2026-12-17T02:25:31.529896+00:00",
   "last_run": {
     "archive": {},
-    "checked_at": "2026-12-17 11:00 JST",
-    "delivery_status": "sent",
-    "notification_urls": [
-      "https://github.com/Nakamarusan/poppk-ai-literature-monitor/issues/129"
-    ],
+    "checked_at": "2026-12-17 11:25 JST",
+    "delivery_status": "no_new_notice",
+    "notification_urls": [],
     "recent_coverage": {
       "Crossref": {
         "failed_queries": 0,
@@ -23,21 +15,20 @@
       }
     },
     "recent_screening": {
-      "already_reported": 1,
+      "already_reported": 2,
       "duplicates": 2478,
-      "eligible_unreported": 1,
       "excluded_publication_type": 152,
       "missing_ai_evidence": 28,
       "missing_pk_evidence": 2594,
       "retrieved": 5254,
       "unique": 2776
     },
-    "selected_count": 1,
-    "selection_status": "selected",
-    "selection_type": "new",
+    "selected_count": 0,
+    "selection_status": "already_selected_today",
+    "selection_type": "none",
     "source_status": "partial",
     "warnings": {
-      "Europe PMC": "HTTP 503: 503 Service Temporarily Unavailable 503 Service Temporarily Unavailable nginx"
+      "Europe PMC": "HTTP 503: {\"errCode\":503,\"errMsg\":\"Search service is temporarily unavailable. Please retry later.\"}"
     }
   },
   "last_selection_date_jst": "2026-12-17",
@@ -2215,13 +2206,13 @@
       "status": "error"
     },
     "crossref": {
-      "last_attempt_utc": "2026-12-17T02:00:00.612644+00:00",
+      "last_attempt_utc": "2026-12-17T02:25:31.529896+00:00",
       "records": 5254,
       "status": "ok"
     },
     "europe_pmc": {
-      "last_attempt_utc": "2026-12-17T02:00:00.612644+00:00",
-      "message": "HTTP 503: 503 Service Temporarily Unavailable 503 Service Temporarily Unavailable nginx",
+      "last_attempt_utc": "2026-12-17T02:25:31.529896+00:00",
+      "message": "HTTP 503: {\"errCode\":503,\"errMsg\":\"Search service is temporarily unavailable. Please retry later.\"}",
       "status": "error"
     }
   }
