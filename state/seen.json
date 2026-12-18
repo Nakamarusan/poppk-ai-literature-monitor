@@ -1,40 +1,58 @@
 {
-  "last_delivery_date_jst": "2026-12-17",
-  "last_notification_url": "https://github.com/Nakamarusan/poppk-ai-literature-monitor/issues/129",
-  "last_partial_utc": "2026-12-17T02:25:31.529896+00:00",
+  "last_delivery_date_jst": "2026-12-18",
+  "last_notification_url": "https://github.com/Nakamarusan/poppk-ai-literature-monitor/issues/130",
   "last_run": {
     "archive": {},
-    "checked_at": "2026-12-17 11:25 JST",
-    "delivery_status": "no_new_notice",
-    "notification_urls": [],
+    "checked_at": "2026-12-18 10:09 JST",
+    "delivery_status": "sent",
+    "notification_urls": [
+      "https://github.com/Nakamarusan/poppk-ai-literature-monitor/issues/130"
+    ],
     "recent_coverage": {
       "Crossref": {
         "failed_queries": 0,
         "limited_queries": 16,
         "pages": 36
+      },
+      "Europe PMC": {
+        "failed_queries": 0,
+        "limited_queries": 0,
+        "pages": 1
+      },
+      "arXiv": {
+        "failed_queries": 0,
+        "limited_queries": 0,
+        "pages": 1
       }
     },
     "recent_screening": {
-      "already_reported": 2,
-      "duplicates": 2478,
-      "excluded_publication_type": 152,
-      "missing_ai_evidence": 28,
-      "missing_pk_evidence": 2594,
-      "retrieved": 5254,
-      "unique": 2776
+      "already_reported": 1,
+      "duplicates": 2487,
+      "eligible_unreported": 1,
+      "excluded_publication_type": 149,
+      "missing_ai_evidence": 23,
+      "missing_method_evidence": 2,
+      "missing_pk_evidence": 2589,
+      "retrieved": 5252,
+      "unique": 2765
     },
-    "selected_count": 0,
-    "selection_status": "already_selected_today",
-    "selection_type": "none",
-    "source_status": "partial",
-    "warnings": {
-      "Europe PMC": "HTTP 503: {\"errCode\":503,\"errMsg\":\"Search service is temporarily unavailable. Please retry later.\"}"
-    }
+    "selected_count": 1,
+    "selection_status": "selected",
+    "selection_type": "new",
+    "source_status": "ok",
+    "warnings": {}
   },
-  "last_selection_date_jst": "2026-12-17",
+  "last_selection_date_jst": "2026-12-18",
+  "last_success_utc": "2026-12-18T01:09:47.676776+00:00",
   "pending_notifications": [],
   "schema_version": 1,
   "seen": {
+    "doi:10.1002/alz71967_010856": {
+      "doi": "10.1002/alz71967_010856",
+      "selected_at": "2026-12-18T01:09:47.676776+00:00",
+      "selection_type": "new",
+      "title": "Agentic AI Driven Precision Pharmacometrics Modeling in Human Brain Organoids for Alzheimer’s Disease"
+    },
     "doi:10.1002/bcp.70448": {
       "doi": "10.1002/bcp.70448",
       "selected_at": "2026-10-24T23:56:29.642026+00:00",
@@ -740,6 +758,12 @@
       "selected_at": "2026-11-25T04:44:21.224605+00:00",
       "selection_type": "new",
       "title": "From the ELBO to Maximum Likelihood: Convergence of Variational Autoencoders for Nonlinear Mixed-Effects Modeling"
+    },
+    "source:crossref:10.1002/alz71967_010856": {
+      "doi": "10.1002/alz71967_010856",
+      "selected_at": "2026-12-18T01:09:47.676776+00:00",
+      "selection_type": "new",
+      "title": "Agentic AI Driven Precision Pharmacometrics Modeling in Human Brain Organoids for Alzheimer’s Disease"
     },
     "source:crossref:10.1002/cpt.70499": {
       "doi": "10.1002/cpt.70499",
@@ -1693,6 +1717,12 @@
       "selection_type": "historical",
       "title": "Beyond Traditional Covariates: An Interpretable Machine Learning Workflow for Improved Hybrid Pharmacometric Modeling."
     },
+    "title:3da4d98b8c5d327fae996f8f": {
+      "doi": "10.1002/alz71967_010856",
+      "selected_at": "2026-12-18T01:09:47.676776+00:00",
+      "selection_type": "new",
+      "title": "Agentic AI Driven Precision Pharmacometrics Modeling in Human Brain Organoids for Alzheimer’s Disease"
+    },
     "title:42aaadc47b2c1d36f17dbdde": {
       "doi": "10.1111/cts.70345",
       "selected_at": "2026-11-06T01:57:00.331344+00:00",
@@ -2197,23 +2227,23 @@
     }
   },
   "source_attempt_dates": {
-    "arxiv": "2026-12-17"
+    "arxiv": "2026-12-18"
   },
   "source_health": {
     "arxiv": {
-      "last_attempt_utc": "2026-12-17T02:00:00.612644+00:00",
-      "message": "HTTP 429: Rate exceeded.",
-      "status": "error"
+      "last_attempt_utc": "2026-12-18T01:09:47.676776+00:00",
+      "records": 0,
+      "status": "ok"
     },
     "crossref": {
-      "last_attempt_utc": "2026-12-17T02:25:31.529896+00:00",
-      "records": 5254,
+      "last_attempt_utc": "2026-12-18T01:09:47.676776+00:00",
+      "records": 5246,
       "status": "ok"
     },
     "europe_pmc": {
-      "last_attempt_utc": "2026-12-17T02:25:31.529896+00:00",
-      "message": "HTTP 503: {\"errCode\":503,\"errMsg\":\"Search service is temporarily unavailable. Please retry later.\"}",
-      "status": "error"
+      "last_attempt_utc": "2026-12-18T01:09:47.676776+00:00",
+      "records": 6,
+      "status": "ok"
     }
   }
 }

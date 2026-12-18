@@ -1,44 +1,131 @@
 {
   "schema_version": 2,
   "evidence_basis": "abstract-only",
-  "last_scan_at": "2026-12-17 11:25 JST",
+  "last_scan_at": "2026-12-18 10:09 JST",
   "run_status": {
     "archive": {},
-    "checked_at": "2026-12-17 11:25 JST",
-    "delivery_status": "no_new_notice",
-    "notification_urls": [],
+    "checked_at": "2026-12-18 10:09 JST",
+    "delivery_status": "sent",
+    "notification_urls": [
+      "https://github.com/Nakamarusan/poppk-ai-literature-monitor/issues/130"
+    ],
     "recent_coverage": {
       "Crossref": {
         "failed_queries": 0,
         "limited_queries": 16,
         "pages": 36
+      },
+      "Europe PMC": {
+        "failed_queries": 0,
+        "limited_queries": 0,
+        "pages": 1
+      },
+      "arXiv": {
+        "failed_queries": 0,
+        "limited_queries": 0,
+        "pages": 1
       }
     },
     "recent_screening": {
-      "already_reported": 2,
-      "duplicates": 2478,
-      "excluded_publication_type": 152,
-      "missing_ai_evidence": 28,
-      "missing_pk_evidence": 2594,
-      "retrieved": 5254,
-      "unique": 2776
+      "already_reported": 1,
+      "duplicates": 2487,
+      "eligible_unreported": 1,
+      "excluded_publication_type": 149,
+      "missing_ai_evidence": 23,
+      "missing_method_evidence": 2,
+      "missing_pk_evidence": 2589,
+      "retrieved": 5252,
+      "unique": 2765
     },
-    "selected_count": 0,
-    "selection_status": "already_selected_today",
-    "selection_type": "none",
-    "source_status": "partial",
-    "warnings": {
-      "Europe PMC": "HTTP 503: {\"errCode\":503,\"errMsg\":\"Search service is temporarily unavailable. Please retry later.\"}"
-    }
+    "selected_count": 1,
+    "selection_status": "selected",
+    "selection_type": "new",
+    "source_status": "ok",
+    "warnings": {}
   },
-  "article_count": 118,
-  "new_count": 38,
+  "article_count": 119,
+  "new_count": 39,
   "historical_count": 80,
   "years": [
     "2026",
     "2025"
   ],
   "articles": [
+    {
+      "abstract": "Abstract Background Alzheimer’s disease drug development is limited by poor quantitative translation between preclinical experiments and human brain pharmacodynamic responses. Existing approaches rarely account for inter‐individual variability in drug exposure and response, limiting precision therapeutic evaluation. While human brain organoids capture disease‐relevant biology, they are typically used as static experimental systems rather than integrated into quantitative, adaptive pharmacological frameworks. Methods We developed a precision, agentic AI‐driven pharmacokinetic‐pharmacodynamic (PK/PD) framework that treats patient‐derived brain organoids as individualized experimental units within a clinical trial in a dish. The system integrates organoid‐specific PK/PD models with an autonomous AI agent that sequentially selects dosing regimens, sampling strategies, and treatment arms to maximize information gain across heterogeneous organoid populations. Precision is achieved through simulated donor‐aware modeling, where population‐level and individual‐level parameters are jointly inferred using nonlinear mixed‐effects and Bayesian updating. Pharmacodynamic states are represented as latent biomarker trajectories rather than assay‐specific measurements, enabling abstraction across experimental modalities and minimizing dependence on wet‐lab implementation details. Results The agentic AI framework enabled adaptive, precision‐focused exploration of exposure‐response relationships, capturing substantial inter‐organoid variability in pharmacodynamic sensitivity. Simulated donor‐specific PK/PD profiles and response clusters emerged naturally from the model, supporting stratification of responder and non‐responder subpopulations. Compared with fixed experimental designs, the autonomous agent improved efficiency in identifying informative dose ranges and distinguishing therapeutics with overlapping nominal potency but divergent precision efficacy profiles. The framework supported robust ranking of candidate therapies under clinically relevant exposure scenarios. Conclusion This work establishes a precision AI‐native PK/PD paradigm that elevates human brain organoids from qualitative disease models to quantitative, individualized pharmacology systems. By centering autonomous decision‐making, simulated donor‐specific inference, and adaptive experimental design, the framework provides a scalable approach for precision therapeutic evaluation and translational decision‐making in Alzheimer’s disease prior to animal studies or first‐in‐human trials.",
+      "authors": [
+        "Anuj Guruacharya",
+        "Khalid Iqbal",
+        "Ilaria Brentari",
+        "Binita Rajbanshi"
+      ],
+      "doi": "10.1002/alz71967_010856",
+      "evidence": {
+        "abstract_terms": {
+          "ai": [
+            "agentic"
+          ],
+          "method": [
+            "framework",
+            "inference"
+          ],
+          "pk": [
+            "nonlinear mixed effects"
+          ]
+        },
+        "basis": "abstract-only",
+        "terms": {
+          "ai": [
+            "agentic"
+          ],
+          "method": [
+            "framework",
+            "inference"
+          ],
+          "pk": [
+            "pharmacometrics",
+            "nonlinear mixed effects"
+          ]
+        },
+        "title_terms": {
+          "ai": [
+            "agentic"
+          ],
+          "method": [],
+          "pk": [
+            "pharmacometrics"
+          ]
+        }
+      },
+      "id": "doi:10.1002/alz71967_010856",
+      "publication_date": "2026-12-17",
+      "reported_at": "2026-12-18 10:09 JST",
+      "score": {
+        "components": {
+          "ai": 30,
+          "intersection": 10,
+          "method": 30,
+          "pk": 30,
+          "total": 100
+        },
+        "priority": "High",
+        "total": 100
+      },
+      "selection_type": "new",
+      "sources": [
+        "Crossref"
+      ],
+      "summary": {
+        "contribution": "Methods We developed a precision, agentic AI‐driven pharmacokinetic‐pharmacodynamic (PK/PD) framework that treats patient‐derived brain organoids as individualized experimental units within a clinical trial in a dish.",
+        "new_capability": "By centering autonomous decision‐making, simulated donor‐specific inference, and adaptive experimental design, the framework provides a scalable approach for precision therapeutic evaluation and translational decision‐making in Alzheimer’s disease prior to animal studies or first‐in‐human trials.",
+        "prior_limitation": "Abstract Background Alzheimer’s disease drug development is limited by poor quantitative translation between preclinical experiments and human brain pharmacodynamic responses.",
+        "significance": "Conclusion This work establishes a precision AI‐native PK/PD paradigm that elevates human brain organoids from qualitative disease models to quantitative, individualized pharmacology systems.",
+        "source": "Abstract-only extractive summary"
+      },
+      "title": "Agentic AI Driven Precision Pharmacometrics Modeling in Human Brain Organoids for Alzheimer’s Disease",
+      "url": "https://doi.org/10.1002/alz71967_010856",
+      "venue": "Alzheimer's & Dementia"
+    },
     {
       "abstract": "Every previous methodological extension of pharmacometrics, from population PK/PD to PBPK, QSP and increasingly data-rich analyses, expanded what pharmacometricians could do without changing what a pharmacometrician was. Large language models and agentic systems are different: for the first time, the technology does not merely extend the modeler's toolkit but can execute, and increasingly reason about, much of the modeling work itself. This raises a question the field has addressed only indirectly: not what AI can do for pharmacometrics, but what the pharmacometrician will do once AI can model. We argue that the answer is neither replacement nor business as usual, but a redefinition of the role: from executor of models toward an architect of quantitative evidence, a role that no single discipline owns and that pharmacometricians can occupy only by extending beyond their current scope.Tosca et al. recently reviewed what LLMs can do across the pharmacometrics workflow [1]; here we ask how AI may transform the profession itself. Throughout, \"pharmacometrician\" means quantitative scientists who build and apply models of exposure, response and disease, spanning population PK/PD, PBPK and QSP, to inform drug-development decisions.",
       "authors": [
@@ -97,7 +184,8 @@
       },
       "selection_type": "new",
       "sources": [
-        "Crossref"
+        "Crossref",
+        "Europe PMC"
       ],
       "summary": {
         "contribution": "Not stated in the available abstract.",
