@@ -1,0 +1,46 @@
+name: Check literature search time
+
+on:
+  schedule:
+    # An individual cron event can arrive hours late. Use the runner's JST
+    # clock, regardless of which event woke it up.
+    - cron: "43 * * * *"
+      timezone: "Asia/Tokyo"
+    - cron: "20 7 * * *"
+      timezone: "Asia/Tokyo"
+  push:
+    branches: [main]
+    paths: [".github/workflows/monitor-clock.yml"]
+
+permissions:
+  contents: read
+  actions: write
+
+concurrency:
+  group: literature-clock
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 65
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+          persist-credentials: false
+          sparse-checkout: |
+            src
+            state
+
+      - name: Check the time and today's delivery status
+        id: clock
+        run: python3 -m src.monitor_clock
+
+      # A push only exercises the clock. It must never send notifications.
+      - name: Start the daily monitor
+        if: github.event_name == 'schedule' && steps.clock.outputs.search_date != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+          SEARCH_DATE: ${{ steps.clock.outputs.search_date }}
+        run: gh workflow run daily-literature-monitor.yml --repo "$GITHUB_REPOSITORY" --ref main -f scheduled_date="$SEARCH_DATE"

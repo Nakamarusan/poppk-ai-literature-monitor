@@ -16,6 +16,7 @@ from .core import (JST, UTC, Match, MonitorError, Paper, article_id, clean,
 from .archive import diagnose, search_archive
 from .delivery import deliver_pending, queue_notification, should_skip_retry
 from .insights import rule_based_summary, summarize_research
+from .monitor_clock import start_scan
 from .reporting import article_record, render_report, update_catalog, write_report
 from .sources import fetch_arxiv, fetch_crossref, fetch_europe_pmc
 
@@ -252,7 +253,14 @@ def main(argv: Sequence[str] | None = None) -> int:
     validate_config(config)
     state = load_json(args.state, {"schema_version": 2, "seen": {}})
     catalog = load_json(args.catalog, {"schema_version": 2, "last_scan_at": "", "articles": []})
-    now = dt.datetime.now(UTC)
+    scheduled_date = os.getenv("SCHEDULED_DATE", "")
+    if scheduled_date:
+        now = start_scan(state, scheduled_date)
+        if now is None:
+            print(f"No automated scan due for {scheduled_date} JST.")
+            return 0
+    else:
+        now = dt.datetime.now(UTC)
     today = now.astimezone(JST).date()
     stamp = now.astimezone(JST).strftime("%Y-%m-%d %H:%M JST")
     # Recover a selected-but-not-published record after interruption before I/O.

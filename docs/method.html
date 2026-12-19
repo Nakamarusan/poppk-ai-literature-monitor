@@ -55,7 +55,7 @@
     <div class="shell method-stack">
       <section class="method-section">
         <div class="section-heading"><span>01</span><div><p class="eyebrow">Daily pipeline</p><h2>From metadata to a readable brief.</h2></div></div>
-        <p class="section-lead">GitHub Actions is scheduled at 07:00 JST. The 07:20 retry continues when no paper has been delivered, a notification is pending, or source retrieval was incomplete. Actual start times may be delayed.</p>
+        <p class="section-lead">The daily search targets 07:00 JST. An hourly check can start preparations before 07:00 or catch up after a delay. If retrieval was incomplete, no paper was delivered, or a notice remains pending, one retry can start at least 20 minutes after the first scan.</p>
         <ol class="pipeline-grid">
           <li><span>Retrieve</span><p>Request metadata and abstracts from Europe PMC, Crossref, and optionally arXiv.</p></li>
           <li><span>Normalize</span><p>Convert source-specific records into one shared <code>Paper</code> structure.</p></li>
@@ -129,7 +129,7 @@
           <li>Source metadata may differ in dates, abstracts, and publication types.</li>
           <li>API budgets and indexing changes prevent guaranteed completeness.</li>
           <li>Pending archive coverage is not evidence that no eligible paper exists. A paper is not invented to fill an empty day.</li>
-          <li>GitHub scheduling can be delayed, so 07:00 is the intended start rather than a guaranteed delivery time.</li>
+          <li>GitHub scheduling delays can affect the start time. Notifications follow the search.</li>
         </ul>
       </section>
       <section class="method-section">
