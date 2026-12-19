@@ -17,21 +17,20 @@ permissions:
   actions: write
 
 concurrency:
-  group: literature-clock
-  cancel-in-progress: false
+  group: literature-clock-${{ github.event_name }}
+  cancel-in-progress: ${{ github.event_name == 'push' }}
 
 jobs:
   check:
     runs-on: ubuntu-latest
     timeout-minutes: 65
     steps:
-      - uses: actions/checkout@v7
+      - name: Load the clock and current state from main
+        uses: actions/checkout@v7
+        timeout-minutes: 2
         with:
           ref: main
           persist-credentials: false
-          sparse-checkout: |
-            src
-            state
 
       - name: Check the time and today's delivery status
         id: clock
