@@ -17,13 +17,14 @@ permissions:
   actions: write
 
 concurrency:
-  group: literature-clock-${{ github.event_name }}
+  # Supersede old validation runs without interrupting any scheduled wait.
+  group: ${{ github.event_name == 'schedule' && 'literature-clock-schedule' || 'literature-clock' }}
   cancel-in-progress: ${{ github.event_name == 'push' }}
 
 jobs:
   check:
     runs-on: ubuntu-latest
-    timeout-minutes: 65
+    timeout-minutes: ${{ github.event_name == 'schedule' && 65 || 5 }}
     steps:
       - name: Load the clock and current state from main
         uses: actions/checkout@v7
