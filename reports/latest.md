@@ -2,7 +2,7 @@
 
 # PopPK × AI Methodology Literature Report
 
-Run time: 2026-12-19 09:58 JST
+Run time: 2026-12-20 07:00 JST
 Source retrieval: **Complete**
 New articles: **0**
 Archive selections: **1** (unreported papers published since 2020)
@@ -11,7 +11,7 @@ Evidence basis: titles and abstracts are used for screening; all interpretations
 
 Source counts and warnings describe this run. Daily selections are retained when a later retry refreshes the report status.
 
-Recent-search records: Crossref 5258, Europe PMC 7, arXiv 0
+Recent-search records: Crossref 5262, Europe PMC 7, arXiv 0
 
 ## Selection and search coverage
 
@@ -24,33 +24,33 @@ Retrieval success does not mean that a paper was selected or that all literature
 - arXiv: 1 pages; 0 capped queries; 0 failed queries.
 
 Recent screening (one exclusion reason per unique record):
-- retrieved: 5265
-- unique: 2757
-- duplicates: 2508
+- retrieved: 5269
+- unique: 2760
+- duplicates: 2509
+- excluded publication type: 142
 - already reported: 2
-- excluded publication type: 145
 - missing method evidence: 2
-- missing pk evidence: 2596
-- missing ai evidence: 12
+- missing pk evidence: 2601
+- missing ai evidence: 13
 
-Archive candidates available: 13; unvisited/unfinished windows: 1195; completed windows: 2.
+Archive candidates available: 12; unvisited/unfinished windows: 1214; completed windows: 2.
 Unfinished date windows are resumed on the next eligible run. API cursors are not stored across days.
 
 
-## 1. [Machine learning approach for dosage individualization of azithromycin in children with community-acquired pneumonia.](https://europepmc.org/article/MED/40181615)
+## 1. [Combining mechanistic modeling with machine learning as a strategy to predict inflammatory bowel disease clinical scores.](https://europepmc.org/article/MED/40070575)
 
 - **Selection:** Archive article (2020+ fallback)
-- **Authors:** Tang BH, Fu SM, Tian LY, Zhang XF, Yao BF, Zhang W, Wu YE, Zhou Y, et al.
-- **Venue/source:** British journal of clinical pharmacology
-- **Publication date:** 2025-04-03
-- **DOI:** 10.1002/bcp.70050
+- **Authors:** Shim JV, Rehberg M, Wagenhuber B, van der Graaf PH, Chung DW
+- **Venue/source:** Frontiers in pharmacology
+- **Publication date:** 2025-02-25
+- **DOI:** 10.3389/fphar.2025.1479666
 
 ### Abstract-only interpretation
 
-- **Prior limitation:** Not stated in the available abstract.
-- **Methodological contribution:** The aim of this study was to evaluate the ability of machine learning (ML) to predict the AUC 0-24 of azithromycin in children with community-acquired pneumonia.
-- **What becomes possible:** Conclusions ML models were established to predict the AUC 0-24 of azithromycin successfully and could be used for individual dose adjustment in children before treatment and after obtaining C 0 .
-- **Why it matters:** Results The AUC 0-24 can be predicted by priori-ML model using the CatBoost algorithm with dosing regimen and two covariates as predictors (weight, alanine aminotransferase) before initial administration.
+- **Prior limitation:** However, extending QSP model simulations to clinical score predictions has been challenging due to the limited availability of gut biopsy measurements and the subjective nature of some of the evaluation criteria for these scores that cannot be described using mechanistic relationships.
+- **Methodological contribution:** Then, we propose a method to leverage simulated markers of inflammation from a QSP model to predict IBD clinical scores using a machine learning algorithm.
+- **What becomes possible:** We will demonstrate how this combined approach can be used to (1) explore mechanistic insights underlying clinical observations; and (2) simulate novel therapeutic strategies that could potentially improve clinical outcomes.
+- **Why it matters:** Crohn's disease activity index (CDAI), Mayo endoscopic score (MES) and Mayo score are frequently used in clinical trials.
 
 - **Relevance score:** 50/100 — PK 10, AI 30, method 10, title intersection 0
 - **Summary method:** Abstract-only extractive summary
@@ -58,10 +58,10 @@ Unfinished date windows are resumed on the next eligible run. API cursors are no
 <details>
 <summary>Abstract and screening evidence</summary>
 
-- **Abstract:** Aims The uncertainty about the efficacy and safety of currently used azithromycin dosing regimens in children warrants individualized therapy. The area under the plasma concentration-time curve over 24 h (AUC 0-24 ) of azithromycin correlates best with its effectiveness. The aim of this study was to evaluate the ability of machine learning (ML) to predict the AUC 0-24 of azithromycin in children with community-acquired pneumonia. Methods Various ML algorithms were used to build ML models based on simulated pharmacokinetic profiles from a published population pharmacokinetic model. A priori-ML model predicted AUC 0-24 using patients' characteristics and after the trough concentration (C 0 ) became available, a posteriori-ML model was built for improved prediction. Statistical methods and pharmacodynamic (PD) evaluation methods were used to evaluate the ML model's predictive accuracy in a real-world study. ML-optimized doses were evaluated by calculating the probability of PD target attainment in virtual trials compared with guideline-recommended doses. Results The AUC 0-24 can be predicted by priori-ML model using the CatBoost algorithm with dosing regimen and two covariates as predictors (weight, alanine aminotransferase) before initial administration. A posteriori-ML model using CatBoost algorithm was built with adding C 0 as a predictor. In real-world validation, the mean ab…
-- **PopPK/pharmacometrics terms:** population pharmacokinetic
+- **Abstract:** Disease activity scores are efficacy endpoints in clinical trials of inflammatory bowel disease (IBD) therapies. Crohn's disease activity index (CDAI), Mayo endoscopic score (MES) and Mayo score are frequently used in clinical trials. They rely on either the physician's observation of the inflammatory state of the patient's gastrointestinal tissue alone or combined with the patient's subjective evaluation of general wellbeing. Given the importance of these scores in evaluating the efficacy of drug treatment and disease severity, there has been interest in developing a computational approach to reliably predict these scores. A promising approach is using mechanistic models such as quantitative systems pharmacology (QSP) which simulate the mechanisms of the disease and its modulation by the drug pharmacology. However, extending QSP model simulations to clinical score predictions has been challenging due to the limited availability of gut biopsy measurements and the subjective nature of some of the evaluation criteria for these scores that cannot be described using mechanistic relationships. In this perspective, we examine details of IBD disease activity scores and current progress in building predictive models for these scores (such as biomarkers for disease activity). Then, we propose a method to leverage simulated markers of inflammation from a QSP model to predict IBD clinica…
+- **PopPK/pharmacometrics terms:** quantitative systems pharmacology, qsp
 - **AI/ML terms:** machine learning
-- **Method terms:** algorithm, validation
+- **Method terms:** algorithm
 
 </details>
 

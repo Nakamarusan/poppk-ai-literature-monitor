@@ -1,23 +1,23 @@
 {
-  "last_delivery_date_jst": "2026-12-19",
-  "last_notification_url": "https://github.com/Nakamarusan/poppk-ai-literature-monitor/issues/131",
+  "last_delivery_date_jst": "2026-12-20",
+  "last_notification_url": "https://github.com/Nakamarusan/poppk-ai-literature-monitor/issues/132",
   "last_run": {
     "archive": {
-      "cached_candidates_before": 13,
+      "cached_candidates_before": 12,
       "completed_windows": 2,
-      "eligible_candidates": 13,
+      "eligible_candidates": 12,
       "exhausted": false,
       "note": "Screening counts are per retrieved page; a record can recur across queries or split windows.",
-      "pending_windows": 1195,
+      "pending_windows": 1214,
       "repeated_pages": 0,
       "requests": 0,
       "screening": {},
       "split_windows": 0
     },
-    "checked_at": "2026-12-19 09:58 JST",
+    "checked_at": "2026-12-20 07:00 JST",
     "delivery_status": "sent",
     "notification_urls": [
-      "https://github.com/Nakamarusan/poppk-ai-literature-monitor/issues/131"
+      "https://github.com/Nakamarusan/poppk-ai-literature-monitor/issues/132"
     ],
     "recent_coverage": {
       "Crossref": {
@@ -38,13 +38,13 @@
     },
     "recent_screening": {
       "already_reported": 2,
-      "duplicates": 2508,
-      "excluded_publication_type": 145,
-      "missing_ai_evidence": 12,
+      "duplicates": 2509,
+      "excluded_publication_type": 142,
+      "missing_ai_evidence": 13,
       "missing_method_evidence": 2,
-      "missing_pk_evidence": 2596,
-      "retrieved": 5265,
-      "unique": 2757
+      "missing_pk_evidence": 2601,
+      "retrieved": 5269,
+      "unique": 2760
     },
     "selected_count": 1,
     "selection_status": "selected",
@@ -52,9 +52,14 @@
     "source_status": "ok",
     "warnings": {}
   },
-  "last_selection_date_jst": "2026-12-19",
-  "last_success_utc": "2026-12-19T00:58:57.287723+00:00",
+  "last_selection_date_jst": "2026-12-20",
+  "last_success_utc": "2026-12-19T22:00:00.000152+00:00",
   "pending_notifications": [],
+  "scheduled_scan": {
+    "attempt": 1,
+    "date": "2026-12-20",
+    "started_at": "2026-12-20T07:00:00.000152+09:00"
+  },
   "schema_version": 1,
   "seen": {
     "doi:10.1002/alz71967_010856": {
@@ -620,6 +625,12 @@
       "selection_type": "new",
       "title": "Artificial intelligence, quantitative systems pharmacology, and digital twins in clinical-trial transformation: current evidence, emerging applications, and regulatory challenges"
     },
+    "doi:10.3389/fphar.2025.1479666": {
+      "doi": "10.3389/fphar.2025.1479666",
+      "selected_at": "2026-12-19T22:00:00.000152+00:00",
+      "selection_type": "historical",
+      "title": "Combining mechanistic modeling with machine learning as a strategy to predict inflammatory bowel disease clinical scores."
+    },
     "doi:10.3389/fphar.2025.1549500": {
       "doi": "10.3389/fphar.2025.1549500",
       "selected_at": "2026-11-09T01:21:36.722154+00:00",
@@ -911,6 +922,12 @@
       "selected_at": "2026-11-28T03:41:05.586463+00:00",
       "selection_type": "historical",
       "title": "Estimation of Ganciclovir Exposure in Adults Transplant Patients by Machine Learning."
+    },
+    "source:europe pmc:med:40070575": {
+      "doi": "10.3389/fphar.2025.1479666",
+      "selected_at": "2026-12-19T22:00:00.000152+00:00",
+      "selection_type": "historical",
+      "title": "Combining mechanistic modeling with machine learning as a strategy to predict inflammatory bowel disease clinical scores."
     },
     "source:europe pmc:med:40181615": {
       "doi": "10.1002/bcp.70050",
@@ -1859,6 +1876,12 @@
       "selection_type": "historical",
       "title": "Tree Height Prediction Using a Double Hidden-Layer Neural Network and a Mixed-Effects Model."
     },
+    "title:6de2af1777c23c8bbfb69c3b": {
+      "doi": "10.3389/fphar.2025.1479666",
+      "selected_at": "2026-12-19T22:00:00.000152+00:00",
+      "selection_type": "historical",
+      "title": "Combining mechanistic modeling with machine learning as a strategy to predict inflammatory bowel disease clinical scores."
+    },
     "title:7520df7b559ee519410e664e": {
       "doi": "10.1007/s11095-025-03858-8",
       "selected_at": "2026-11-27T03:54:12.875519+00:00",
@@ -2255,21 +2278,21 @@
     }
   },
   "source_attempt_dates": {
-    "arxiv": "2026-12-19"
+    "arxiv": "2026-12-20"
   },
   "source_health": {
     "arxiv": {
-      "last_attempt_utc": "2026-12-19T00:58:57.287723+00:00",
+      "last_attempt_utc": "2026-12-19T22:00:00.000152+00:00",
       "records": 0,
       "status": "ok"
     },
     "crossref": {
-      "last_attempt_utc": "2026-12-19T00:58:57.287723+00:00",
-      "records": 5258,
+      "last_attempt_utc": "2026-12-19T22:00:00.000152+00:00",
+      "records": 5262,
       "status": "ok"
     },
     "europe_pmc": {
-      "last_attempt_utc": "2026-12-19T00:58:57.287723+00:00",
+      "last_attempt_utc": "2026-12-19T22:00:00.000152+00:00",
       "records": 7,
       "status": "ok"
     }

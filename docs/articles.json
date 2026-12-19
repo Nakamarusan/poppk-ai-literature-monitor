@@ -1,24 +1,24 @@
 {
   "schema_version": 2,
   "evidence_basis": "abstract-only",
-  "last_scan_at": "2026-12-19 09:58 JST",
+  "last_scan_at": "2026-12-20 07:00 JST",
   "run_status": {
     "archive": {
-      "cached_candidates_before": 13,
+      "cached_candidates_before": 12,
       "completed_windows": 2,
-      "eligible_candidates": 13,
+      "eligible_candidates": 12,
       "exhausted": false,
       "note": "Screening counts are per retrieved page; a record can recur across queries or split windows.",
-      "pending_windows": 1195,
+      "pending_windows": 1214,
       "repeated_pages": 0,
       "requests": 0,
       "screening": {},
       "split_windows": 0
     },
-    "checked_at": "2026-12-19 09:58 JST",
+    "checked_at": "2026-12-20 07:00 JST",
     "delivery_status": "sent",
     "notification_urls": [
-      "https://github.com/Nakamarusan/poppk-ai-literature-monitor/issues/131"
+      "https://github.com/Nakamarusan/poppk-ai-literature-monitor/issues/132"
     ],
     "recent_coverage": {
       "Crossref": {
@@ -39,13 +39,13 @@
     },
     "recent_screening": {
       "already_reported": 2,
-      "duplicates": 2508,
-      "excluded_publication_type": 145,
-      "missing_ai_evidence": 12,
+      "duplicates": 2509,
+      "excluded_publication_type": 142,
+      "missing_ai_evidence": 13,
       "missing_method_evidence": 2,
-      "missing_pk_evidence": 2596,
-      "retrieved": 5265,
-      "unique": 2757
+      "missing_pk_evidence": 2601,
+      "retrieved": 5269,
+      "unique": 2760
     },
     "selected_count": 1,
     "selection_status": "selected",
@@ -53,14 +53,87 @@
     "source_status": "ok",
     "warnings": {}
   },
-  "article_count": 120,
+  "article_count": 121,
   "new_count": 39,
-  "historical_count": 81,
+  "historical_count": 82,
   "years": [
     "2026",
     "2025"
   ],
   "articles": [
+    {
+      "abstract": "Disease activity scores are efficacy endpoints in clinical trials of inflammatory bowel disease (IBD) therapies. Crohn's disease activity index (CDAI), Mayo endoscopic score (MES) and Mayo score are frequently used in clinical trials. They rely on either the physician's observation of the inflammatory state of the patient's gastrointestinal tissue alone or combined with the patient's subjective evaluation of general wellbeing. Given the importance of these scores in evaluating the efficacy of drug treatment and disease severity, there has been interest in developing a computational approach to reliably predict these scores. A promising approach is using mechanistic models such as quantitative systems pharmacology (QSP) which simulate the mechanisms of the disease and its modulation by the drug pharmacology. However, extending QSP model simulations to clinical score predictions has been challenging due to the limited availability of gut biopsy measurements and the subjective nature of some of the evaluation criteria for these scores that cannot be described using mechanistic relationships. In this perspective, we examine details of IBD disease activity scores and current progress in building predictive models for these scores (such as biomarkers for disease activity). Then, we propose a method to leverage simulated markers of inflammation from a QSP model to predict IBD clinical scores using a machine learning algorithm. We will demonstrate how this combined approach can be used to (1) explore mechanistic insights underlying clinical observations; and (2) simulate novel therapeutic strategies that could potentially improve clinical outcomes.",
+      "authors": [
+        "Shim JV",
+        "Rehberg M",
+        "Wagenhuber B",
+        "van der Graaf PH",
+        "Chung DW"
+      ],
+      "doi": "10.3389/fphar.2025.1479666",
+      "evidence": {
+        "abstract_terms": {
+          "ai": [
+            "machine learning"
+          ],
+          "method": [
+            "algorithm"
+          ],
+          "pk": [
+            "quantitative systems pharmacology",
+            "qsp"
+          ]
+        },
+        "basis": "abstract-only",
+        "terms": {
+          "ai": [
+            "machine learning"
+          ],
+          "method": [
+            "algorithm"
+          ],
+          "pk": [
+            "quantitative systems pharmacology",
+            "qsp"
+          ]
+        },
+        "title_terms": {
+          "ai": [
+            "machine learning"
+          ],
+          "method": [],
+          "pk": []
+        }
+      },
+      "id": "doi:10.3389/fphar.2025.1479666",
+      "publication_date": "2025-02-25",
+      "reported_at": "2026-12-20 07:00 JST",
+      "score": {
+        "components": {
+          "ai": 30,
+          "intersection": 0,
+          "method": 10,
+          "pk": 10,
+          "total": 50
+        },
+        "priority": "Medium",
+        "total": 50
+      },
+      "selection_type": "historical",
+      "sources": [
+        "Europe PMC"
+      ],
+      "summary": {
+        "contribution": "Then, we propose a method to leverage simulated markers of inflammation from a QSP model to predict IBD clinical scores using a machine learning algorithm.",
+        "new_capability": "We will demonstrate how this combined approach can be used to (1) explore mechanistic insights underlying clinical observations; and (2) simulate novel therapeutic strategies that could potentially improve clinical outcomes.",
+        "prior_limitation": "However, extending QSP model simulations to clinical score predictions has been challenging due to the limited availability of gut biopsy measurements and the subjective nature of some of the evaluation criteria for these scores that cannot be described using mechanistic relationships.",
+        "significance": "Crohn's disease activity index (CDAI), Mayo endoscopic score (MES) and Mayo score are frequently used in clinical trials.",
+        "source": "Abstract-only extractive summary"
+      },
+      "title": "Combining mechanistic modeling with machine learning as a strategy to predict inflammatory bowel disease clinical scores.",
+      "url": "https://europepmc.org/article/MED/40070575",
+      "venue": "Frontiers in pharmacology"
+    },
     {
       "abstract": "Aims The uncertainty about the efficacy and safety of currently used azithromycin dosing regimens in children warrants individualized therapy. The area under the plasma concentration-time curve over 24 h (AUC 0-24 ) of azithromycin correlates best with its effectiveness. The aim of this study was to evaluate the ability of machine learning (ML) to predict the AUC 0-24 of azithromycin in children with community-acquired pneumonia. Methods Various ML algorithms were used to build ML models based on simulated pharmacokinetic profiles from a published population pharmacokinetic model. A priori-ML model predicted AUC 0-24 using patients' characteristics and after the trough concentration (C 0 ) became available, a posteriori-ML model was built for improved prediction. Statistical methods and pharmacodynamic (PD) evaluation methods were used to evaluate the ML model's predictive accuracy in a real-world study. ML-optimized doses were evaluated by calculating the probability of PD target attainment in virtual trials compared with guideline-recommended doses. Results The AUC 0-24 can be predicted by priori-ML model using the CatBoost algorithm with dosing regimen and two covariates as predictors (weight, alanine aminotransferase) before initial administration. A posteriori-ML model using CatBoost algorithm was built with adding C 0 as a predictor. In real-world validation, the mean absolute prediction error of the priori-ML and posteriori-ML models was less than 30%. The accuracy (determining whether the PD target is met) of the priori-ML model was 76.3%, whereas that of the posteriori-ML model increased to 90.4%. Conclusions ML models were established to predict the AUC 0-24 of azithromycin successfully and could be used for individual dose adjustment in children before treatment and after obtaining C 0 .",
       "authors": [
@@ -174,13 +247,18 @@
             "inference"
           ],
           "pk": [
+            "pharmacometrics",
             "nonlinear mixed effects"
           ]
         },
         "title_terms": {
-          "ai": [],
+          "ai": [
+            "agentic"
+          ],
           "method": [],
-          "pk": []
+          "pk": [
+            "pharmacometrics"
+          ]
         }
       },
       "id": "doi:10.1002/alz71967_010856",
@@ -188,14 +266,14 @@
       "reported_at": "2026-12-18 10:09 JST",
       "score": {
         "components": {
-          "ai": 10,
-          "intersection": 0,
-          "method": 10,
-          "pk": 10,
-          "total": 30
+          "ai": 30,
+          "intersection": 10,
+          "method": 30,
+          "pk": 30,
+          "total": 100
         },
-        "priority": "Low",
-        "total": 30
+        "priority": "High",
+        "total": 100
       },
       "selection_type": "new",
       "sources": [
@@ -209,7 +287,7 @@
         "significance": "Conclusion This work establishes a precision AI‐native PK/PD paradigm that elevates human brain organoids from qualitative disease models to quantitative, individualized pharmacology systems.",
         "source": "Abstract-only extractive summary"
       },
-      "title": "Abstract Supplement: Clinical Manifestations.",
+      "title": "Agentic AI Driven Precision Pharmacometrics Modeling in Human Brain Organoids for Alzheimer’s Disease",
       "url": "https://doi.org/10.1002/alz71967_010856",
       "venue": "Alzheimer's & Dementia"
     },

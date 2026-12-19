@@ -1,14 +1,14 @@
 {
   "completed_windows": 2,
   "cycle_started": "2026-10-01",
-  "last_check": "2026-12-19",
+  "last_check": "2026-12-20",
   "last_run": {
-    "cached_candidates_before": 13,
+    "cached_candidates_before": 12,
     "completed_windows": 2,
-    "eligible_candidates": 13,
+    "eligible_candidates": 12,
     "exhausted": false,
     "note": "Screening counts are per retrieved page; a record can recur across queries or split windows.",
-    "pending_windows": 1195,
+    "pending_windows": 1214,
     "repeated_pages": 0,
     "requests": 0,
     "screening": {},
@@ -8379,6 +8379,139 @@
       "since": "2026-12-17",
       "source": "crossref",
       "until": "2026-12-19"
+    },
+    {
+      "content_type": "",
+      "query": "",
+      "since": "2026-12-20",
+      "source": "europe_pmc",
+      "until": "2026-12-20"
+    },
+    {
+      "content_type": "journal-article",
+      "query": "population pharmacokinetic machine learning",
+      "since": "2026-12-20",
+      "source": "crossref",
+      "until": "2026-12-20"
+    },
+    {
+      "content_type": "posted-content",
+      "query": "population pharmacokinetic machine learning",
+      "since": "2026-12-20",
+      "source": "crossref",
+      "until": "2026-12-20"
+    },
+    {
+      "content_type": "journal-article",
+      "query": "population pharmacokinetics artificial intelligence",
+      "since": "2026-12-20",
+      "source": "crossref",
+      "until": "2026-12-20"
+    },
+    {
+      "content_type": "posted-content",
+      "query": "population pharmacokinetics artificial intelligence",
+      "since": "2026-12-20",
+      "source": "crossref",
+      "until": "2026-12-20"
+    },
+    {
+      "content_type": "journal-article",
+      "query": "pharmacometrics machine learning",
+      "since": "2026-12-20",
+      "source": "crossref",
+      "until": "2026-12-20"
+    },
+    {
+      "content_type": "posted-content",
+      "query": "pharmacometrics machine learning",
+      "since": "2026-12-20",
+      "source": "crossref",
+      "until": "2026-12-20"
+    },
+    {
+      "content_type": "journal-article",
+      "query": "nonlinear mixed effects neural network pharmacokinetics",
+      "since": "2026-12-20",
+      "source": "crossref",
+      "until": "2026-12-20"
+    },
+    {
+      "content_type": "posted-content",
+      "query": "nonlinear mixed effects neural network pharmacokinetics",
+      "since": "2026-12-20",
+      "source": "crossref",
+      "until": "2026-12-20"
+    },
+    {
+      "content_type": "journal-article",
+      "query": "model informed precision dosing artificial intelligence",
+      "since": "2026-12-20",
+      "source": "crossref",
+      "until": "2026-12-20"
+    },
+    {
+      "content_type": "posted-content",
+      "query": "model informed precision dosing artificial intelligence",
+      "since": "2026-12-20",
+      "source": "crossref",
+      "until": "2026-12-20"
+    },
+    {
+      "content_type": "journal-article",
+      "query": "federated learning pharmacokinetics",
+      "since": "2026-12-20",
+      "source": "crossref",
+      "until": "2026-12-20"
+    },
+    {
+      "content_type": "posted-content",
+      "query": "federated learning pharmacokinetics",
+      "since": "2026-12-20",
+      "source": "crossref",
+      "until": "2026-12-20"
+    },
+    {
+      "content_type": "journal-article",
+      "query": "quantitative systems pharmacology machine learning",
+      "since": "2026-12-20",
+      "source": "crossref",
+      "until": "2026-12-20"
+    },
+    {
+      "content_type": "posted-content",
+      "query": "quantitative systems pharmacology machine learning",
+      "since": "2026-12-20",
+      "source": "crossref",
+      "until": "2026-12-20"
+    },
+    {
+      "content_type": "journal-article",
+      "query": "neural ordinary differential equation pharmacokinetics",
+      "since": "2026-12-20",
+      "source": "crossref",
+      "until": "2026-12-20"
+    },
+    {
+      "content_type": "posted-content",
+      "query": "neural ordinary differential equation pharmacokinetics",
+      "since": "2026-12-20",
+      "source": "crossref",
+      "until": "2026-12-20"
+    },
+    {
+      "content_type": "journal-article",
+      "query": "mechanistic machine learning pharmacometrics",
+      "since": "2026-12-20",
+      "source": "crossref",
+      "until": "2026-12-20"
+    },
+    {
+      "content_type": "posted-content",
+      "query": "mechanistic machine learning pharmacometrics",
+      "since": "2026-12-20",
+      "source": "crossref",
+      "until": "2026-12-20"
     }
   ],
   "pool": [
@@ -8632,36 +8765,6 @@
       "venue": "Scientific reports"
     },
     {
-      "abstract": "Aims The uncertainty about the efficacy and safety of currently used azithromycin dosing regimens in children warrants individualized therapy. The area under the plasma concentration-time curve over 24 h (AUC 0-24 ) of azithromycin correlates best with its effectiveness. The aim of this study was to evaluate the ability of machine learning (ML) to predict the AUC 0-24 of azithromycin in children with community-acquired pneumonia. Methods Various ML algorithms were used to build ML models based on simulated pharmacokinetic profiles from a published population pharmacokinetic model. A priori-ML model predicted AUC 0-24 using patients' characteristics and after the trough concentration (C 0 ) became available, a posteriori-ML model was built for improved prediction. Statistical methods and pharmacodynamic (PD) evaluation methods were used to evaluate the ML model's predictive accuracy in a real-world study. ML-optimized doses were evaluated by calculating the probability of PD target attainment in virtual trials compared with guideline-recommended doses. Results The AUC 0-24 can be predicted by priori-ML model using the CatBoost algorithm with dosing regimen and two covariates as predictors (weight, alanine aminotransferase) before initial administration. A posteriori-ML model using CatBoost algorithm was built with adding C 0 as a predictor. In real-world validation, the mean absolute prediction error of the priori-ML and posteriori-ML models was less than 30%. The accuracy (determining whether the PD target is met) of the priori-ML model was 76.3%, whereas that of the posteriori-ML model increased to 90.4%. Conclusions ML models were established to predict the AUC 0-24 of azithromycin successfully and could be used for individual dose adjustment in children before treatment and after obtaining C 0 .",
-      "authors": [
-        "Tang BH",
-        "Fu SM",
-        "Tian LY",
-        "Zhang XF",
-        "Yao BF",
-        "Zhang W",
-        "Wu YE",
-        "Zhou Y",
-        "Wang YK",
-        "Hao GX",
-        "van den Anker J",
-        "Zheng Y",
-        "Zhao W"
-      ],
-      "date": "2025-04-03",
-      "doi": "10.1002/bcp.70050",
-      "publication_type": "Journal Article",
-      "source_ids": [
-        "MED:40181615"
-      ],
-      "sources": [
-        "Europe PMC"
-      ],
-      "title": "Machine learning approach for dosage individualization of azithromycin in children with community-acquired pneumonia.",
-      "url": "https://europepmc.org/article/MED/40181615",
-      "venue": "British journal of clinical pharmacology"
-    },
-    {
       "abstract": "Disease activity scores are efficacy endpoints in clinical trials of inflammatory bowel disease (IBD) therapies. Crohn's disease activity index (CDAI), Mayo endoscopic score (MES) and Mayo score are frequently used in clinical trials. They rely on either the physician's observation of the inflammatory state of the patient's gastrointestinal tissue alone or combined with the patient's subjective evaluation of general wellbeing. Given the importance of these scores in evaluating the efficacy of drug treatment and disease severity, there has been interest in developing a computational approach to reliably predict these scores. A promising approach is using mechanistic models such as quantitative systems pharmacology (QSP) which simulate the mechanisms of the disease and its modulation by the drug pharmacology. However, extending QSP model simulations to clinical score predictions has been challenging due to the limited availability of gut biopsy measurements and the subjective nature of some of the evaluation criteria for these scores that cannot be described using mechanistic relationships. In this perspective, we examine details of IBD disease activity scores and current progress in building predictive models for these scores (such as biomarkers for disease activity). Then, we propose a method to leverage simulated markers of inflammation from a QSP model to predict IBD clinical scores using a machine learning algorithm. We will demonstrate how this combined approach can be used to (1) explore mechanistic insights underlying clinical observations; and (2) simulate novel therapeutic strategies that could potentially improve clinical outcomes.",
       "authors": [
         "Shim JV",
@@ -8686,5 +8789,5 @@
   ],
   "query_signature": "99c968c60adf51ea1aee6d9dd550c16617e33f3fec561936df509fd0d1063bcc",
   "schema_version": 1,
-  "through": "2026-12-19"
+  "through": "2026-12-20"
 }
