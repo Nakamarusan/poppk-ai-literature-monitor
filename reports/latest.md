@@ -2,16 +2,16 @@
 
 # PopPK × AI Methodology Literature Report
 
-Run time: 2026-12-18 10:09 JST
+Run time: 2026-12-19 09:58 JST
 Source retrieval: **Complete**
-New articles: **1**
-Archive selections: **0** (unreported papers published since 2020)
+New articles: **0**
+Archive selections: **1** (unreported papers published since 2020)
 
 Evidence basis: titles and abstracts are used for screening; all interpretations use the abstract only. Full text is not fetched.
 
 Source counts and warnings describe this run. Daily selections are retained when a later retry refreshes the report status.
 
-Recent-search records: Crossref 5246, Europe PMC 6, arXiv 0
+Recent-search records: Crossref 5258, Europe PMC 7, arXiv 0
 
 ## Selection and search coverage
 
@@ -20,46 +20,48 @@ Papers selected in this run: **1**
 Retrieval success does not mean that a paper was selected or that all literature was searched.
 
 - Europe PMC: 1 pages; 0 capped queries; 0 failed queries.
-- Crossref: 36 pages; 16 capped queries; 0 failed queries.
+- Crossref: 36 pages; 17 capped queries; 0 failed queries.
 - arXiv: 1 pages; 0 capped queries; 0 failed queries.
 
 Recent screening (one exclusion reason per unique record):
-- retrieved: 5252
-- unique: 2765
-- duplicates: 2487
-- excluded publication type: 149
-- already reported: 1
+- retrieved: 5265
+- unique: 2757
+- duplicates: 2508
+- already reported: 2
+- excluded publication type: 145
 - missing method evidence: 2
-- missing pk evidence: 2589
-- missing ai evidence: 23
-- eligible unreported: 1
+- missing pk evidence: 2596
+- missing ai evidence: 12
+
+Archive candidates available: 13; unvisited/unfinished windows: 1195; completed windows: 2.
+Unfinished date windows are resumed on the next eligible run. API cursors are not stored across days.
 
 
-## 1. [Agentic AI Driven Precision Pharmacometrics Modeling in Human Brain Organoids for Alzheimer’s Disease](https://doi.org/10.1002/alz71967_010856)
+## 1. [Machine learning approach for dosage individualization of azithromycin in children with community-acquired pneumonia.](https://europepmc.org/article/MED/40181615)
 
-- **Selection:** New article
-- **Authors:** Anuj Guruacharya, Khalid Iqbal, Ilaria Brentari, Binita Rajbanshi
-- **Venue/source:** Alzheimer's & Dementia
-- **Publication date:** 2026-12-17
-- **DOI:** 10.1002/alz71967_010856
+- **Selection:** Archive article (2020+ fallback)
+- **Authors:** Tang BH, Fu SM, Tian LY, Zhang XF, Yao BF, Zhang W, Wu YE, Zhou Y, et al.
+- **Venue/source:** British journal of clinical pharmacology
+- **Publication date:** 2025-04-03
+- **DOI:** 10.1002/bcp.70050
 
 ### Abstract-only interpretation
 
-- **Prior limitation:** Abstract Background Alzheimer’s disease drug development is limited by poor quantitative translation between preclinical experiments and human brain pharmacodynamic responses.
-- **Methodological contribution:** Methods We developed a precision, agentic AI‐driven pharmacokinetic‐pharmacodynamic (PK/PD) framework that treats patient‐derived brain organoids as individualized experimental units within a clinical trial in a dish.
-- **What becomes possible:** By centering autonomous decision‐making, simulated donor‐specific inference, and adaptive experimental design, the framework provides a scalable approach for precision therapeutic evaluation and translational decision‐making in Alzheimer’s disease prior to animal studies or first‐in‐human trials.
-- **Why it matters:** Conclusion This work establishes a precision AI‐native PK/PD paradigm that elevates human brain organoids from qualitative disease models to quantitative, individualized pharmacology systems.
+- **Prior limitation:** Not stated in the available abstract.
+- **Methodological contribution:** The aim of this study was to evaluate the ability of machine learning (ML) to predict the AUC 0-24 of azithromycin in children with community-acquired pneumonia.
+- **What becomes possible:** Conclusions ML models were established to predict the AUC 0-24 of azithromycin successfully and could be used for individual dose adjustment in children before treatment and after obtaining C 0 .
+- **Why it matters:** Results The AUC 0-24 can be predicted by priori-ML model using the CatBoost algorithm with dosing regimen and two covariates as predictors (weight, alanine aminotransferase) before initial administration.
 
-- **Relevance score:** 100/100 — PK 30, AI 30, method 30, title intersection 10
+- **Relevance score:** 50/100 — PK 10, AI 30, method 10, title intersection 0
 - **Summary method:** Abstract-only extractive summary
 
 <details>
 <summary>Abstract and screening evidence</summary>
 
-- **Abstract:** Abstract Background Alzheimer’s disease drug development is limited by poor quantitative translation between preclinical experiments and human brain pharmacodynamic responses. Existing approaches rarely account for inter‐individual variability in drug exposure and response, limiting precision therapeutic evaluation. While human brain organoids capture disease‐relevant biology, they are typically used as static experimental systems rather than integrated into quantitative, adaptive pharmacological frameworks. Methods We developed a precision, agentic AI‐driven pharmacokinetic‐pharmacodynamic (PK/PD) framework that treats patient‐derived brain organoids as individualized experimental units within a clinical trial in a dish. The system integrates organoid‐specific PK/PD models with an autonomous AI agent that sequentially selects dosing regimens, sampling strategies, and treatment arms to maximize information gain across heterogeneous organoid populations. Precision is achieved through simulated donor‐aware modeling, where population‐level and individual‐level parameters are jointly inferred using nonlinear mixed‐effects and Bayesian updating. Pharmacodynamic states are represented as latent biomarker trajectories rather than assay‐specific measurements, enabling abstraction across experimental modalities and minimizing dependence on wet‐lab implementation details. Results The ag…
-- **PopPK/pharmacometrics terms:** pharmacometrics, nonlinear mixed effects
-- **AI/ML terms:** agentic
-- **Method terms:** framework, inference
+- **Abstract:** Aims The uncertainty about the efficacy and safety of currently used azithromycin dosing regimens in children warrants individualized therapy. The area under the plasma concentration-time curve over 24 h (AUC 0-24 ) of azithromycin correlates best with its effectiveness. The aim of this study was to evaluate the ability of machine learning (ML) to predict the AUC 0-24 of azithromycin in children with community-acquired pneumonia. Methods Various ML algorithms were used to build ML models based on simulated pharmacokinetic profiles from a published population pharmacokinetic model. A priori-ML model predicted AUC 0-24 using patients' characteristics and after the trough concentration (C 0 ) became available, a posteriori-ML model was built for improved prediction. Statistical methods and pharmacodynamic (PD) evaluation methods were used to evaluate the ML model's predictive accuracy in a real-world study. ML-optimized doses were evaluated by calculating the probability of PD target attainment in virtual trials compared with guideline-recommended doses. Results The AUC 0-24 can be predicted by priori-ML model using the CatBoost algorithm with dosing regimen and two covariates as predictors (weight, alanine aminotransferase) before initial administration. A posteriori-ML model using CatBoost algorithm was built with adding C 0 as a predictor. In real-world validation, the mean ab…
+- **PopPK/pharmacometrics terms:** population pharmacokinetic
+- **AI/ML terms:** machine learning
+- **Method terms:** algorithm, validation
 
 </details>
 

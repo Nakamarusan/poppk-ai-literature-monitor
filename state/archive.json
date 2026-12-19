@@ -1,14 +1,14 @@
 {
   "completed_windows": 2,
   "cycle_started": "2026-10-01",
-  "last_check": "2026-12-16",
+  "last_check": "2026-12-19",
   "last_run": {
-    "cached_candidates_before": 14,
+    "cached_candidates_before": 13,
     "completed_windows": 2,
-    "eligible_candidates": 14,
+    "eligible_candidates": 13,
     "exhausted": false,
     "note": "Screening counts are per retrieved page; a record can recur across queries or split windows.",
-    "pending_windows": 1176,
+    "pending_windows": 1195,
     "repeated_pages": 0,
     "requests": 0,
     "screening": {},
@@ -8246,6 +8246,139 @@
       "since": "2026-12-15",
       "source": "crossref",
       "until": "2026-12-16"
+    },
+    {
+      "content_type": "",
+      "query": "",
+      "since": "2026-12-17",
+      "source": "europe_pmc",
+      "until": "2026-12-19"
+    },
+    {
+      "content_type": "journal-article",
+      "query": "population pharmacokinetic machine learning",
+      "since": "2026-12-17",
+      "source": "crossref",
+      "until": "2026-12-19"
+    },
+    {
+      "content_type": "posted-content",
+      "query": "population pharmacokinetic machine learning",
+      "since": "2026-12-17",
+      "source": "crossref",
+      "until": "2026-12-19"
+    },
+    {
+      "content_type": "journal-article",
+      "query": "population pharmacokinetics artificial intelligence",
+      "since": "2026-12-17",
+      "source": "crossref",
+      "until": "2026-12-19"
+    },
+    {
+      "content_type": "posted-content",
+      "query": "population pharmacokinetics artificial intelligence",
+      "since": "2026-12-17",
+      "source": "crossref",
+      "until": "2026-12-19"
+    },
+    {
+      "content_type": "journal-article",
+      "query": "pharmacometrics machine learning",
+      "since": "2026-12-17",
+      "source": "crossref",
+      "until": "2026-12-19"
+    },
+    {
+      "content_type": "posted-content",
+      "query": "pharmacometrics machine learning",
+      "since": "2026-12-17",
+      "source": "crossref",
+      "until": "2026-12-19"
+    },
+    {
+      "content_type": "journal-article",
+      "query": "nonlinear mixed effects neural network pharmacokinetics",
+      "since": "2026-12-17",
+      "source": "crossref",
+      "until": "2026-12-19"
+    },
+    {
+      "content_type": "posted-content",
+      "query": "nonlinear mixed effects neural network pharmacokinetics",
+      "since": "2026-12-17",
+      "source": "crossref",
+      "until": "2026-12-19"
+    },
+    {
+      "content_type": "journal-article",
+      "query": "model informed precision dosing artificial intelligence",
+      "since": "2026-12-17",
+      "source": "crossref",
+      "until": "2026-12-19"
+    },
+    {
+      "content_type": "posted-content",
+      "query": "model informed precision dosing artificial intelligence",
+      "since": "2026-12-17",
+      "source": "crossref",
+      "until": "2026-12-19"
+    },
+    {
+      "content_type": "journal-article",
+      "query": "federated learning pharmacokinetics",
+      "since": "2026-12-17",
+      "source": "crossref",
+      "until": "2026-12-19"
+    },
+    {
+      "content_type": "posted-content",
+      "query": "federated learning pharmacokinetics",
+      "since": "2026-12-17",
+      "source": "crossref",
+      "until": "2026-12-19"
+    },
+    {
+      "content_type": "journal-article",
+      "query": "quantitative systems pharmacology machine learning",
+      "since": "2026-12-17",
+      "source": "crossref",
+      "until": "2026-12-19"
+    },
+    {
+      "content_type": "posted-content",
+      "query": "quantitative systems pharmacology machine learning",
+      "since": "2026-12-17",
+      "source": "crossref",
+      "until": "2026-12-19"
+    },
+    {
+      "content_type": "journal-article",
+      "query": "neural ordinary differential equation pharmacokinetics",
+      "since": "2026-12-17",
+      "source": "crossref",
+      "until": "2026-12-19"
+    },
+    {
+      "content_type": "posted-content",
+      "query": "neural ordinary differential equation pharmacokinetics",
+      "since": "2026-12-17",
+      "source": "crossref",
+      "until": "2026-12-19"
+    },
+    {
+      "content_type": "journal-article",
+      "query": "mechanistic machine learning pharmacometrics",
+      "since": "2026-12-17",
+      "source": "crossref",
+      "until": "2026-12-19"
+    },
+    {
+      "content_type": "posted-content",
+      "query": "mechanistic machine learning pharmacometrics",
+      "since": "2026-12-17",
+      "source": "crossref",
+      "until": "2026-12-19"
     }
   ],
   "pool": [
@@ -8499,30 +8632,6 @@
       "venue": "Scientific reports"
     },
     {
-      "abstract": "Background and purpose Glioblastoma (GBM), the most frequent and aggressive brain tumour in adults, is associated with a dismal prognostic despite intensive treatment involving surgery, radiotherapy and temozolomide (TMZ)-based chemotherapy. The initial or acquired resistance of GBM to TMZ appeals for precision medicine approaches to the design of novel efficient combination pharmacotherapies. Such investigation needs to account for the overexpression of the O6-methylguanine-DNA methyl-transferase (MGMT) repair enzyme which is responsible for TMZ resistance in patients. Experimental approach A comprehensive approach combining quantitative systems pharmacology (QSP) models and machine learning (ML) was undertaken to design TMZ-based drug combinations circumventing the initial resistance to the alkylating agent. Key results A QSP model representing TMZ cellular pharmacokinetics-pharmacodynamics and dysregulated pathways in GBM was developed and validated using multi-type time- and dose-resolved datasets, available in control or MGMT-overexpressing cells. In silico drug screening and subsequent experimental validation identified a strategy to re-sensitise TMZ-resistant cells consisting in combining TMZ with inhibitors of the base excision repair and of homologous recombination. Using ML, functional signatures of response to such optimal multi-agent therapy were derived to assist decision-making in patients. Conclusion and implications We successfully demonstrated the relevance of combined QSP and ML to design efficient drug combinations re-sensitising glioblastoma cells initially resistant to TMZ. The developed framework may further serve to identify personalised therapies and administration schedules by extending it to account for additional patient-specific altered pathways and whole-body features.",
-      "authors": [
-        "Corridore S",
-        "Verreault M",
-        "Martin H",
-        "Delobel T",
-        "Carrère C",
-        "Idbaih A",
-        "Ballesta A"
-      ],
-      "date": "2025-04-14",
-      "doi": "10.1111/bph.70027",
-      "publication_type": "Journal Article",
-      "source_ids": [
-        "MED:40229949"
-      ],
-      "sources": [
-        "Europe PMC"
-      ],
-      "title": "Circumventing glioblastoma resistance to temozolomide through optimal drug combinations designed by systems pharmacology and machine learning.",
-      "url": "https://europepmc.org/article/MED/40229949",
-      "venue": "British journal of pharmacology"
-    },
-    {
       "abstract": "Aims The uncertainty about the efficacy and safety of currently used azithromycin dosing regimens in children warrants individualized therapy. The area under the plasma concentration-time curve over 24 h (AUC 0-24 ) of azithromycin correlates best with its effectiveness. The aim of this study was to evaluate the ability of machine learning (ML) to predict the AUC 0-24 of azithromycin in children with community-acquired pneumonia. Methods Various ML algorithms were used to build ML models based on simulated pharmacokinetic profiles from a published population pharmacokinetic model. A priori-ML model predicted AUC 0-24 using patients' characteristics and after the trough concentration (C 0 ) became available, a posteriori-ML model was built for improved prediction. Statistical methods and pharmacodynamic (PD) evaluation methods were used to evaluate the ML model's predictive accuracy in a real-world study. ML-optimized doses were evaluated by calculating the probability of PD target attainment in virtual trials compared with guideline-recommended doses. Results The AUC 0-24 can be predicted by priori-ML model using the CatBoost algorithm with dosing regimen and two covariates as predictors (weight, alanine aminotransferase) before initial administration. A posteriori-ML model using CatBoost algorithm was built with adding C 0 as a predictor. In real-world validation, the mean absolute prediction error of the priori-ML and posteriori-ML models was less than 30%. The accuracy (determining whether the PD target is met) of the priori-ML model was 76.3%, whereas that of the posteriori-ML model increased to 90.4%. Conclusions ML models were established to predict the AUC 0-24 of azithromycin successfully and could be used for individual dose adjustment in children before treatment and after obtaining C 0 .",
       "authors": [
         "Tang BH",
@@ -8577,5 +8686,5 @@
   ],
   "query_signature": "99c968c60adf51ea1aee6d9dd550c16617e33f3fec561936df509fd0d1063bcc",
   "schema_version": 1,
-  "through": "2026-12-16"
+  "through": "2026-12-19"
 }
