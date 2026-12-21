@@ -1,24 +1,13 @@
 {
   "schema_version": 2,
   "evidence_basis": "abstract-only",
-  "last_scan_at": "2026-12-21 08:50 JST",
+  "last_scan_at": "2026-12-22 08:15 JST",
   "run_status": {
-    "archive": {
-      "cached_candidates_before": 11,
-      "completed_windows": 2,
-      "eligible_candidates": 11,
-      "exhausted": false,
-      "note": "Screening counts are per retrieved page; a record can recur across queries or split windows.",
-      "pending_windows": 1233,
-      "repeated_pages": 0,
-      "requests": 0,
-      "screening": {},
-      "split_windows": 0
-    },
-    "checked_at": "2026-12-21 08:50 JST",
+    "archive": {},
+    "checked_at": "2026-12-22 08:15 JST",
     "delivery_status": "sent",
     "notification_urls": [
-      "https://github.com/Nakamarusan/poppk-ai-literature-monitor/issues/133"
+      "https://github.com/Nakamarusan/poppk-ai-literature-monitor/issues/134"
     ],
     "recent_coverage": {
       "Crossref": {
@@ -39,28 +28,99 @@
     },
     "recent_screening": {
       "already_reported": 2,
-      "duplicates": 2504,
-      "excluded_publication_type": 145,
-      "missing_ai_evidence": 14,
-      "missing_method_evidence": 2,
-      "missing_pk_evidence": 2600,
+      "duplicates": 2472,
+      "eligible_unreported": 1,
+      "excluded_publication_type": 147,
+      "missing_ai_evidence": 15,
+      "missing_method_evidence": 1,
+      "missing_pk_evidence": 2629,
       "retrieved": 5267,
-      "unique": 2763
+      "unique": 2795
     },
     "selected_count": 1,
     "selection_status": "selected",
-    "selection_type": "historical",
+    "selection_type": "new",
     "source_status": "ok",
     "warnings": {}
   },
-  "article_count": 122,
-  "new_count": 39,
+  "article_count": 123,
+  "new_count": 40,
   "historical_count": 83,
   "years": [
     "2026",
     "2025"
   ],
   "articles": [
+    {
+      "abstract": "Background Individual-level prediction of Alzheimer's disease (AD) progression can improve clinical trial efficiency by prioritizing participants most likely to experience cognitive decline. Using longitudinal data from the Alzheimer's Disease Neuroimaging Initiative (ADNI), we evaluated a disease-progression modeling approach to forecast future cognitive and biomarker trajectories and support prognostic enrichment. Methods We used ADNI longitudinal measures spanning cognition and AD biomarkers to develop AD Course Map, a Bayesian nonlinear mixed-effects disease progression model that represents endpoint trajectories with logistic-shaped functions and participant-specific random effects. Model inputs included cognitive assessments (MMSE, ADAS-Cog13, CDR-SB) and ADNI-available biomarkers, including structural MRI volumes (left and right hippocampi, lateral ventricles), CSF Aβ1-42 and p-tau181, amyloid PET, and tau PET; age was incorporated as a covariate. Training was performed in amyloid-positive ADNI participants (N = 866). Forecasting accuracy was evaluated using absolute prediction error at blinded follow-up visits. For prognostic enrichment, simulated trials classified \"fast progressors\" as individuals exceeding the median annual change in a prespecified endpoint; discrimination was quantified using ROC AUC. Comparators included a recurrent neural network model (RNN-AD), linear mixed-effects forecasting, and a no-change benchmark. Reported metrics were not stratified by cohort. Results In the reported validation analyses, AD Course Map achieved mean absolute error 5.98 for ADAS-Cog13, 2.54 for MMSE, and 1.86 for CDR-SB, compared with 6.53, 2.75, and 1.95 for RNN-AD. For fast-progressor identification across trial scenarios, reported AUCs ranged from 66.4 to 78.7. Prognostic enrichment using model-based selection was associated with approximately 38% to 50% sample-size reduction under a 25% assumed treatment effect. Conclusion A disease progression model trained on ADNI supports individualized forecasting and prognostic enrichment on common cognitive endpoints, with reported improvements over deep learning and conventional benchmarks. These findings support leveraging longitudinal ADNI-style multimodal data to design more efficient AD clinical trials.",
+      "authors": [
+        "Rahemi Z",
+        "Omidi M"
+      ],
+      "doi": "10.1002/alz71970_006039",
+      "evidence": {
+        "abstract_terms": {
+          "ai": [
+            "deep learning",
+            "neural network"
+          ],
+          "method": [
+            "benchmark",
+            "validation"
+          ],
+          "pk": [
+            "nonlinear mixed effects"
+          ]
+        },
+        "basis": "abstract-only",
+        "terms": {
+          "ai": [
+            "deep learning",
+            "neural network"
+          ],
+          "method": [
+            "benchmark",
+            "validation"
+          ],
+          "pk": [
+            "nonlinear mixed effects"
+          ]
+        },
+        "title_terms": {
+          "ai": [],
+          "method": [],
+          "pk": []
+        }
+      },
+      "id": "doi:10.1002/alz71970_006039",
+      "publication_date": "2026-12-01",
+      "reported_at": "2026-12-22 08:15 JST",
+      "score": {
+        "components": {
+          "ai": 10,
+          "intersection": 0,
+          "method": 10,
+          "pk": 10,
+          "total": 30
+        },
+        "priority": "Low",
+        "total": 30
+      },
+      "selection_type": "new",
+      "sources": [
+        "Europe PMC"
+      ],
+      "summary": {
+        "contribution": "Using longitudinal data from the Alzheimer's Disease Neuroimaging Initiative (ADNI), we evaluated a disease-progression modeling approach to forecast future cognitive and biomarker trajectories and support prognostic enrichment.",
+        "new_capability": "Conclusion A disease progression model trained on ADNI supports individualized forecasting and prognostic enrichment on common cognitive endpoints, with reported improvements over deep learning and conventional benchmarks.",
+        "prior_limitation": "Not stated in the available abstract.",
+        "significance": "These findings support leveraging longitudinal ADNI-style multimodal data to design more efficient AD clinical trials.",
+        "source": "Abstract-only extractive summary"
+      },
+      "title": "Abstract Supplement: Public Health.",
+      "url": "https://europepmc.org/article/MED/43215272",
+      "venue": "Alzheimer's & dementia : the journal of the Alzheimer's Association"
+    },
     {
       "abstract": "Purpose This study explores the potential of generative AI models to aid experts in developing scripts for pharmacokinetic (PK) models, with a focus on constructing a two-compartment population PK model using data from Hosseini et al. Methods Generative AI tools ChatGPT v3.5, Gemini v2.0 Flash and Microsoft Copilot free could help PK professionals- even those without programming experience-learn the programming languages and skills needed for PK modeling. To evaluate these free AI tools, PK models were created in R Studio, covering key tasks in pharmacometrics and clinical pharmacology, including model descriptions, input requirements, results, and code generation, with a focus on reproducibility. Results ChatGPT demonstrated superior performance compared to Copilot and Gemini, highlighting strong foundational knowledge, advanced concepts, and practical skills, including PK code structure and syntax. Validation indicated high accuracy in estimated and simulated plots, with minimal differences in clearance (Cl) and volume of distribution (V c and V p) compared to reference values. The metrics showed absolute fractional error (AFE), absolute average fractional error (AAFE), and mean percentage error (MPE) values of 0.99, 1.14, and -1.85, respectively. Conclusion These results show that generative AI can effectively extract PK data from literature, build population PK models in R, and create interactive Shiny apps for visualization, with expert support.",
       "authors": [
