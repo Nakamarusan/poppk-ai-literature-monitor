@@ -1,24 +1,24 @@
 {
   "schema_version": 2,
   "evidence_basis": "abstract-only",
-  "last_scan_at": "2026-12-20 07:00 JST",
+  "last_scan_at": "2026-12-21 08:50 JST",
   "run_status": {
     "archive": {
-      "cached_candidates_before": 12,
+      "cached_candidates_before": 11,
       "completed_windows": 2,
-      "eligible_candidates": 12,
+      "eligible_candidates": 11,
       "exhausted": false,
       "note": "Screening counts are per retrieved page; a record can recur across queries or split windows.",
-      "pending_windows": 1214,
+      "pending_windows": 1233,
       "repeated_pages": 0,
       "requests": 0,
       "screening": {},
       "split_windows": 0
     },
-    "checked_at": "2026-12-20 07:00 JST",
+    "checked_at": "2026-12-21 08:50 JST",
     "delivery_status": "sent",
     "notification_urls": [
-      "https://github.com/Nakamarusan/poppk-ai-literature-monitor/issues/132"
+      "https://github.com/Nakamarusan/poppk-ai-literature-monitor/issues/133"
     ],
     "recent_coverage": {
       "Crossref": {
@@ -39,13 +39,13 @@
     },
     "recent_screening": {
       "already_reported": 2,
-      "duplicates": 2509,
-      "excluded_publication_type": 142,
-      "missing_ai_evidence": 13,
+      "duplicates": 2504,
+      "excluded_publication_type": 145,
+      "missing_ai_evidence": 14,
       "missing_method_evidence": 2,
-      "missing_pk_evidence": 2601,
-      "retrieved": 5269,
-      "unique": 2760
+      "missing_pk_evidence": 2600,
+      "retrieved": 5267,
+      "unique": 2763
     },
     "selected_count": 1,
     "selection_status": "selected",
@@ -53,14 +53,80 @@
     "source_status": "ok",
     "warnings": {}
   },
-  "article_count": 121,
+  "article_count": 122,
   "new_count": 39,
-  "historical_count": 82,
+  "historical_count": 83,
   "years": [
     "2026",
     "2025"
   ],
   "articles": [
+    {
+      "abstract": "Purpose This study explores the potential of generative AI models to aid experts in developing scripts for pharmacokinetic (PK) models, with a focus on constructing a two-compartment population PK model using data from Hosseini et al. Methods Generative AI tools ChatGPT v3.5, Gemini v2.0 Flash and Microsoft Copilot free could help PK professionals- even those without programming experience-learn the programming languages and skills needed for PK modeling. To evaluate these free AI tools, PK models were created in R Studio, covering key tasks in pharmacometrics and clinical pharmacology, including model descriptions, input requirements, results, and code generation, with a focus on reproducibility. Results ChatGPT demonstrated superior performance compared to Copilot and Gemini, highlighting strong foundational knowledge, advanced concepts, and practical skills, including PK code structure and syntax. Validation indicated high accuracy in estimated and simulated plots, with minimal differences in clearance (Cl) and volume of distribution (V c and V p) compared to reference values. The metrics showed absolute fractional error (AFE), absolute average fractional error (AAFE), and mean percentage error (MPE) values of 0.99, 1.14, and -1.85, respectively. Conclusion These results show that generative AI can effectively extract PK data from literature, build population PK models in R, and create interactive Shiny apps for visualization, with expert support.",
+      "authors": [
+        "Sánchez-Herrero S",
+        "Calvet Liñan L"
+      ],
+      "doi": "10.34172/apb.025.43852",
+      "evidence": {
+        "abstract_terms": {
+          "ai": [],
+          "method": [
+            "validation"
+          ],
+          "pk": [
+            "pharmacometrics"
+          ]
+        },
+        "basis": "abstract-only",
+        "terms": {
+          "ai": [
+            "artificial intelligence"
+          ],
+          "method": [
+            "validation"
+          ],
+          "pk": [
+            "pharmacometrics"
+          ]
+        },
+        "title_terms": {
+          "ai": [
+            "artificial intelligence"
+          ],
+          "method": [],
+          "pk": []
+        }
+      },
+      "id": "doi:10.34172/apb.025.43852",
+      "publication_date": "2025-06-03",
+      "reported_at": "2026-12-21 08:50 JST",
+      "score": {
+        "components": {
+          "ai": 20,
+          "intersection": 0,
+          "method": 10,
+          "pk": 10,
+          "total": 40
+        },
+        "priority": "Medium",
+        "total": 40
+      },
+      "selection_type": "historical",
+      "sources": [
+        "Europe PMC"
+      ],
+      "summary": {
+        "contribution": "Purpose This study explores the potential of generative AI models to aid experts in developing scripts for pharmacokinetic (PK) models, with a focus on constructing a two-compartment population PK model using data from Hosseini et al.",
+        "new_capability": "Results ChatGPT demonstrated superior performance compared to Copilot and Gemini, highlighting strong foundational knowledge, advanced concepts, and practical skills, including PK code structure and syntax.",
+        "prior_limitation": "Not stated in the available abstract.",
+        "significance": "To evaluate these free AI tools, PK models were created in R Studio, covering key tasks in pharmacometrics and clinical pharmacology, including model descriptions, input requirements, results, and code generation, with a focus on reproducibility.",
+        "source": "Abstract-only extractive summary"
+      },
+      "title": "Assessing the Potential of Generative Artificial Intelligence Models to Assist Experts in the Development of Pharmacokinetic Models.",
+      "url": "https://europepmc.org/article/MED/40922744",
+      "venue": "Advanced pharmaceutical bulletin"
+    },
     {
       "abstract": "Disease activity scores are efficacy endpoints in clinical trials of inflammatory bowel disease (IBD) therapies. Crohn's disease activity index (CDAI), Mayo endoscopic score (MES) and Mayo score are frequently used in clinical trials. They rely on either the physician's observation of the inflammatory state of the patient's gastrointestinal tissue alone or combined with the patient's subjective evaluation of general wellbeing. Given the importance of these scores in evaluating the efficacy of drug treatment and disease severity, there has been interest in developing a computational approach to reliably predict these scores. A promising approach is using mechanistic models such as quantitative systems pharmacology (QSP) which simulate the mechanisms of the disease and its modulation by the drug pharmacology. However, extending QSP model simulations to clinical score predictions has been challenging due to the limited availability of gut biopsy measurements and the subjective nature of some of the evaluation criteria for these scores that cannot be described using mechanistic relationships. In this perspective, we examine details of IBD disease activity scores and current progress in building predictive models for these scores (such as biomarkers for disease activity). Then, we propose a method to leverage simulated markers of inflammation from a QSP model to predict IBD clinical scores using a machine learning algorithm. We will demonstrate how this combined approach can be used to (1) explore mechanistic insights underlying clinical observations; and (2) simulate novel therapeutic strategies that could potentially improve clinical outcomes.",
       "authors": [
