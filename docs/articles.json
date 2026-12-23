@@ -1,26 +1,32 @@
 {
   "schema_version": 2,
   "evidence_basis": "abstract-only",
-  "last_scan_at": "2026-12-22 08:15 JST",
+  "last_scan_at": "2026-12-23 08:57 JST",
   "run_status": {
-    "archive": {},
-    "checked_at": "2026-12-22 08:15 JST",
+    "archive": {
+      "cached_candidates_before": 10,
+      "completed_windows": 2,
+      "eligible_candidates": 10,
+      "exhausted": false,
+      "note": "Screening counts are per retrieved page; a record can recur across queries or split windows.",
+      "pending_windows": 1252,
+      "repeated_pages": 0,
+      "requests": 0,
+      "screening": {},
+      "split_windows": 0
+    },
+    "checked_at": "2026-12-23 08:57 JST",
     "delivery_status": "sent",
     "notification_urls": [
-      "https://github.com/Nakamarusan/poppk-ai-literature-monitor/issues/134"
+      "https://github.com/Nakamarusan/poppk-ai-literature-monitor/issues/135"
     ],
     "recent_coverage": {
       "Crossref": {
         "failed_queries": 0,
-        "limited_queries": 17,
+        "limited_queries": 16,
         "pages": 36
       },
       "Europe PMC": {
-        "failed_queries": 0,
-        "limited_queries": 0,
-        "pages": 1
-      },
-      "arXiv": {
         "failed_queries": 0,
         "limited_queries": 0,
         "pages": 1
@@ -28,29 +34,100 @@
     },
     "recent_screening": {
       "already_reported": 2,
-      "duplicates": 2472,
-      "eligible_unreported": 1,
-      "excluded_publication_type": 147,
-      "missing_ai_evidence": 15,
+      "duplicates": 2448,
+      "excluded_publication_type": 144,
+      "missing_ai_evidence": 13,
       "missing_method_evidence": 1,
-      "missing_pk_evidence": 2629,
-      "retrieved": 5267,
-      "unique": 2795
+      "missing_pk_evidence": 2600,
+      "retrieved": 5208,
+      "unique": 2760
     },
     "selected_count": 1,
     "selection_status": "selected",
-    "selection_type": "new",
+    "selection_type": "historical",
     "source_status": "ok",
     "warnings": {}
   },
-  "article_count": 123,
+  "article_count": 124,
   "new_count": 40,
-  "historical_count": 83,
+  "historical_count": 84,
   "years": [
     "2026",
     "2025"
   ],
   "articles": [
+    {
+      "abstract": "Bipolar disorder (BD) is a chronic psychiatric illness characterized by recurrent manic and depressive episodes, leading to significant impairment. Lithium remains a key treatment for BD, particularly in relapse prevention. However, its narrow therapeutic range and inter-individual pharmacokinetic variability necessitate careful dosing. This study aims to establish a suitable platform to investigate the pharmacokinetics of lithium in hospitalized patients with BD in Mashhad, Iran, to optimize therapeutic use and minimize toxicity. This cross-sectional study was conducted at Ibn Sina Hospital, Mashhad, between 2016 and 2022. Hospitalized patients diagnosed with BD and receiving lithium therapy were included. Clinical, demographic, and laboratory data were collected, including lithium serum levels, renal function parameters, and co-administered medications. Advanced data pre-processing techniques were applied to ensure accuracy and facilitate future pharmacokinetic modeling. A total of 701 patients (53.1% male, mean age: 38.0 SD: ± 12.2 years) with 795 hospitalization episodes were analyzed. The mean lithium serum concentration was 0.65 ± 0.30 mEq/L. Thyroid disorders (5.9%) and diabetes (5.6%) were the most common comorbidities. The mean duration of hospitalization during lithium treatment was 21.7 ± 10.8 days. Sodium valproate was the most frequently co-prescribed medication (n = 553), followed by lorazepam (n = 468) and risperidone (n = 458). Lithium dosing showed considerable variability, emphasizing the need for individualized therapeutic strategies. This study provides valuable insights into lithium pharmacokinetics in Iranian BD patients. The findings highlight the necessity of personalized dosing approaches to enhance efficacy and reduce adverse effects. Future research should incorporate pharmacokinetic modeling and machine learning to refine lithium therapy.",
+      "authors": [
+        "Khakshoor MM",
+        "Pariz N",
+        "Askari VR",
+        "Fayyazi Bordbar MR",
+        "Honari S",
+        "Shirazinia M",
+        "Baradaran Rahimi V",
+        "Naghibi Sistani MB"
+      ],
+      "doi": "10.1038/s41598-025-99698-y",
+      "evidence": {
+        "abstract_terms": {
+          "ai": [
+            "machine learning"
+          ],
+          "method": [
+            "platform"
+          ],
+          "pk": []
+        },
+        "basis": "abstract-only",
+        "terms": {
+          "ai": [
+            "machine learning"
+          ],
+          "method": [
+            "platform"
+          ],
+          "pk": [
+            "population pharmacokinetics"
+          ]
+        },
+        "title_terms": {
+          "ai": [],
+          "method": [],
+          "pk": [
+            "population pharmacokinetics"
+          ]
+        }
+      },
+      "id": "doi:10.1038/s41598-025-99698-y",
+      "publication_date": "2025-05-03",
+      "reported_at": "2026-12-23 08:57 JST",
+      "score": {
+        "components": {
+          "ai": 10,
+          "intersection": 0,
+          "method": 10,
+          "pk": 20,
+          "total": 40
+        },
+        "priority": "Medium",
+        "total": 40
+      },
+      "selection_type": "historical",
+      "sources": [
+        "Europe PMC"
+      ],
+      "summary": {
+        "contribution": "This study aims to establish a suitable platform to investigate the pharmacokinetics of lithium in hospitalized patients with BD in Mashhad, Iran, to optimize therapeutic use and minimize toxicity.",
+        "new_capability": "This study provides valuable insights into lithium pharmacokinetics in Iranian BD patients.",
+        "prior_limitation": "Lithium remains a key treatment for BD, particularly in relapse prevention.",
+        "significance": "The findings highlight the necessity of personalized dosing approaches to enhance efficacy and reduce adverse effects.",
+        "source": "Abstract-only extractive summary"
+      },
+      "title": "Designing and characterizing first Iranian study evaluating serum levels of lithium in patients for population pharmacokinetics (FIRELOLIPOP): baseline and first report.",
+      "url": "https://europepmc.org/article/MED/40319121",
+      "venue": "Scientific reports"
+    },
     {
       "abstract": "Background Individual-level prediction of Alzheimer's disease (AD) progression can improve clinical trial efficiency by prioritizing participants most likely to experience cognitive decline. Using longitudinal data from the Alzheimer's Disease Neuroimaging Initiative (ADNI), we evaluated a disease-progression modeling approach to forecast future cognitive and biomarker trajectories and support prognostic enrichment. Methods We used ADNI longitudinal measures spanning cognition and AD biomarkers to develop AD Course Map, a Bayesian nonlinear mixed-effects disease progression model that represents endpoint trajectories with logistic-shaped functions and participant-specific random effects. Model inputs included cognitive assessments (MMSE, ADAS-Cog13, CDR-SB) and ADNI-available biomarkers, including structural MRI volumes (left and right hippocampi, lateral ventricles), CSF Aβ1-42 and p-tau181, amyloid PET, and tau PET; age was incorporated as a covariate. Training was performed in amyloid-positive ADNI participants (N = 866). Forecasting accuracy was evaluated using absolute prediction error at blinded follow-up visits. For prognostic enrichment, simulated trials classified \"fast progressors\" as individuals exceeding the median annual change in a prespecified endpoint; discrimination was quantified using ROC AUC. Comparators included a recurrent neural network model (RNN-AD), linear mixed-effects forecasting, and a no-change benchmark. Reported metrics were not stratified by cohort. Results In the reported validation analyses, AD Course Map achieved mean absolute error 5.98 for ADAS-Cog13, 2.54 for MMSE, and 1.86 for CDR-SB, compared with 6.53, 2.75, and 1.95 for RNN-AD. For fast-progressor identification across trial scenarios, reported AUCs ranged from 66.4 to 78.7. Prognostic enrichment using model-based selection was associated with approximately 38% to 50% sample-size reduction under a 25% assumed treatment effect. Conclusion A disease progression model trained on ADNI supports individualized forecasting and prognostic enrichment on common cognitive endpoints, with reported improvements over deep learning and conventional benchmarks. These findings support leveraging longitudinal ADNI-style multimodal data to design more efficient AD clinical trials.",
       "authors": [

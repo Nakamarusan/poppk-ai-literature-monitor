@@ -1,25 +1,37 @@
 {
-  "last_delivery_date_jst": "2026-12-22",
-  "last_notification_url": "https://github.com/Nakamarusan/poppk-ai-literature-monitor/issues/134",
+  "last_delivery_date_jst": "2026-12-23",
+  "last_notification_url": "https://github.com/Nakamarusan/poppk-ai-literature-monitor/issues/135",
+  "last_optional_source_errors": {
+    "arXiv": {
+      "at_utc": "2026-12-22T23:57:28.421115+00:00",
+      "message": "Network error: The read operation timed out"
+    }
+  },
   "last_run": {
-    "archive": {},
-    "checked_at": "2026-12-22 08:15 JST",
+    "archive": {
+      "cached_candidates_before": 10,
+      "completed_windows": 2,
+      "eligible_candidates": 10,
+      "exhausted": false,
+      "note": "Screening counts are per retrieved page; a record can recur across queries or split windows.",
+      "pending_windows": 1252,
+      "repeated_pages": 0,
+      "requests": 0,
+      "screening": {},
+      "split_windows": 0
+    },
+    "checked_at": "2026-12-23 08:57 JST",
     "delivery_status": "sent",
     "notification_urls": [
-      "https://github.com/Nakamarusan/poppk-ai-literature-monitor/issues/134"
+      "https://github.com/Nakamarusan/poppk-ai-literature-monitor/issues/135"
     ],
     "recent_coverage": {
       "Crossref": {
         "failed_queries": 0,
-        "limited_queries": 17,
+        "limited_queries": 16,
         "pages": 36
       },
       "Europe PMC": {
-        "failed_queries": 0,
-        "limited_queries": 0,
-        "pages": 1
-      },
-      "arXiv": {
         "failed_queries": 0,
         "limited_queries": 0,
         "pages": 1
@@ -27,28 +39,27 @@
     },
     "recent_screening": {
       "already_reported": 2,
-      "duplicates": 2472,
-      "eligible_unreported": 1,
-      "excluded_publication_type": 147,
-      "missing_ai_evidence": 15,
+      "duplicates": 2448,
+      "excluded_publication_type": 144,
+      "missing_ai_evidence": 13,
       "missing_method_evidence": 1,
-      "missing_pk_evidence": 2629,
-      "retrieved": 5267,
-      "unique": 2795
+      "missing_pk_evidence": 2600,
+      "retrieved": 5208,
+      "unique": 2760
     },
     "selected_count": 1,
     "selection_status": "selected",
-    "selection_type": "new",
+    "selection_type": "historical",
     "source_status": "ok",
     "warnings": {}
   },
-  "last_selection_date_jst": "2026-12-22",
-  "last_success_utc": "2026-12-21T23:15:25.126563+00:00",
+  "last_selection_date_jst": "2026-12-23",
+  "last_success_utc": "2026-12-22T23:57:28.421115+00:00",
   "pending_notifications": [],
   "scheduled_scan": {
     "attempt": 1,
-    "date": "2026-12-22",
-    "started_at": "2026-12-22T08:15:25.126563+09:00"
+    "date": "2026-12-23",
+    "started_at": "2026-12-23T08:57:28.421115+09:00"
   },
   "schema_version": 1,
   "seen": {
@@ -356,6 +367,12 @@
       "selected_at": "2026-10-12T00:54:27.782851+00:00",
       "selection_type": "historical",
       "title": "Machine learning estimation of FVIII pharmacokinetic parameters in Chinese children with severe Hemophilia A."
+    },
+    "doi:10.1038/s41598-025-99698-y": {
+      "doi": "10.1038/s41598-025-99698-y",
+      "selected_at": "2026-12-22T23:57:28.421115+00:00",
+      "selection_type": "historical",
+      "title": "Designing and characterizing first Iranian study evaluating serum levels of lithium in patients for population pharmacokinetics (FIRELOLIPOP): baseline and first report."
     },
     "doi:10.1038/s41598-026-43012-x": {
       "doi": "10.1038/s41598-026-43012-x",
@@ -948,6 +965,12 @@
       "selected_at": "2026-11-27T03:54:12.875519+00:00",
       "selection_type": "historical",
       "title": "Learning Chemotherapy Drug Action via Universal Physics-Informed Neural Networks."
+    },
+    "source:europe pmc:med:40319121": {
+      "doi": "10.1038/s41598-025-99698-y",
+      "selected_at": "2026-12-22T23:57:28.421115+00:00",
+      "selection_type": "historical",
+      "title": "Designing and characterizing first Iranian study evaluating serum levels of lithium in patients for population pharmacokinetics (FIRELOLIPOP): baseline and first report."
     },
     "source:europe pmc:med:40325298": {
       "doi": "10.1007/s10928-025-09976-5",
@@ -1782,6 +1805,12 @@
       "selection_type": "new",
       "title": "Agentic AI Driven Precision Pharmacometrics Modeling in Human Brain Organoids for Alzheimer’s Disease"
     },
+    "title:3fdb1d7c15ac626002845e2a": {
+      "doi": "10.1038/s41598-025-99698-y",
+      "selected_at": "2026-12-22T23:57:28.421115+00:00",
+      "selection_type": "historical",
+      "title": "Designing and characterizing first Iranian study evaluating serum levels of lithium in patients for population pharmacokinetics (FIRELOLIPOP): baseline and first report."
+    },
     "title:42aaadc47b2c1d36f17dbdde": {
       "doi": "10.1111/cts.70345",
       "selected_at": "2026-11-06T01:57:00.331344+00:00",
@@ -2304,22 +2333,22 @@
     }
   },
   "source_attempt_dates": {
-    "arxiv": "2026-12-22"
+    "arxiv": "2026-12-23"
   },
   "source_health": {
     "arxiv": {
-      "last_attempt_utc": "2026-12-21T23:15:25.126563+00:00",
-      "records": 0,
-      "status": "ok"
+      "last_attempt_utc": "2026-12-22T23:57:28.421115+00:00",
+      "message": "Network error: The read operation timed out",
+      "status": "error"
     },
     "crossref": {
-      "last_attempt_utc": "2026-12-21T23:15:25.126563+00:00",
-      "records": 5261,
+      "last_attempt_utc": "2026-12-22T23:57:28.421115+00:00",
+      "records": 5204,
       "status": "ok"
     },
     "europe_pmc": {
-      "last_attempt_utc": "2026-12-21T23:15:25.126563+00:00",
-      "records": 6,
+      "last_attempt_utc": "2026-12-22T23:57:28.421115+00:00",
+      "records": 4,
       "status": "ok"
     }
   }
