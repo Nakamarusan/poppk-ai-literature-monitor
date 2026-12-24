@@ -1,6 +1,86 @@
 {
   "articles": [
     {
+      "abstract": "Purpose Voriconazole (VCZ) exhibits nonlinear pharmacokinetics, a narrow therapeutic window, and substantial interindividual variability. Inaccurate dosing may lead to underexposure or overexposure, causing treatment failure or toxicity. Existing population pharmacokinetic (PPK)-machine learning (ML) models either lack mechanistic interpretability or inadequately characterize VCZ exposure. Therefore, we propose a hybrid model embedding ML within a PPK framework to associate clinical covariates with VCZ exposure. Patients and methods A total of 489 inpatients receiving VCZ at the Third Affiliated Hospital of Soochow University between March 2020 and May 2024 were included. We identified candidate predictors of CL/F using dual-feature selection with Boruta and LASSO. Overlapping features were used to train four ML algorithms to estimate CL/F. The predicted CL/F values were incorporated into a steady-state PPK equation to back-calculate VCZ concentrations, followed by quadratic calibration to reduce bias. Causal mediation analysis assessed pathways from key covariates to VCZ concentration via CL/F, and Shapley Additive exPlanations (SHAP) values were used to quantify feature contributions. Results Under the PK-informed hybrid strategy, XGBoost achieved the best concentration prediction (R 2 = 0.739, MAE = 0.357, RMSE = 0.526, MAPE = 7.78%), outperforming a direct ML approach treating PK-related variables as inputs (CatBoost: R 2 = 0.459). The temporal external validation performance of the hybrid model remained stable (R 2 = 0.661, MAE = 0.473, RMSE = 0.651, MAPE = 14.71%). Mediation analysis demonstrated that CRP affected VCZ exposure primarily through CL/F, whereas albumin and age acted as modifiers. A web-based calculator was developed for real-time individualized prediction and assistance with clinical-dose adjustment. Conclusion The hybrid model improved VCZ concentration prediction versus direct ML modeling while preserving CL/F-centered mechanistic interpretability. It may help guide dose adjustment and reduce clinically relevant misdosing. This framework may be generalizable to other narrow-therapeutic-window drugs.",
+      "authors": [
+        "Zhou Y",
+        "Yun Y",
+        "Chen S",
+        "Liu X",
+        "Liu H",
+        "Ren J",
+        "Lu M",
+        "Ling J",
+        "Yang X",
+        "Zhou Z",
+        "Osei JA",
+        "Soheili R",
+        "Zou J",
+        "Hu N"
+      ],
+      "doi": "10.2147/dddt.s489712",
+      "evidence": {
+        "abstract_terms": {
+          "ai": [
+            "machine learning"
+          ],
+          "method": [
+            "framework",
+            "validation"
+          ],
+          "pk": [
+            "population pharmacokinetic"
+          ]
+        },
+        "basis": "abstract-only",
+        "terms": {
+          "ai": [
+            "machine learning"
+          ],
+          "method": [
+            "framework",
+            "validation"
+          ],
+          "pk": [
+            "population pharmacokinetic"
+          ]
+        },
+        "title_terms": {
+          "ai": [],
+          "method": [],
+          "pk": []
+        }
+      },
+      "id": "doi:10.2147/dddt.s489712",
+      "publication_date": "2026-05-07",
+      "reported_at": "2026-12-25 07:00 JST",
+      "score": {
+        "components": {
+          "ai": 10,
+          "intersection": 0,
+          "method": 10,
+          "pk": 10,
+          "total": 30
+        },
+        "priority": "Low",
+        "total": 30
+      },
+      "selection_type": "historical",
+      "sources": [
+        "Europe PMC"
+      ],
+      "summary": {
+        "contribution": "Therefore, we propose a hybrid model embedding ML within a PPK framework to associate clinical covariates with VCZ exposure.",
+        "new_capability": "Mediation analysis demonstrated that CRP affected VCZ exposure primarily through CL/F, whereas albumin and age acted as modifiers.",
+        "prior_limitation": "Existing population pharmacokinetic (PPK)-machine learning (ML) models either lack mechanistic interpretability or inadequately characterize VCZ exposure.",
+        "significance": "Conclusion The hybrid model improved VCZ concentration prediction versus direct ML modeling while preserving CL/F-centered mechanistic interpretability.",
+        "source": "Abstract-only extractive summary"
+      },
+      "title": "An Interpretable PK-Informed Hybrid Model for Voriconazole Exposure Prediction: Roles of CYP2C19 Genotype and Inflammation.",
+      "url": "https://europepmc.org/article/MED/42137118",
+      "venue": "Drug design, development and therapy"
+    },
+    {
       "abstract": "Quantitative Systems Pharmacology (QSP) models play an inherently interventional role in pharmaceutical research and development, functioning as executable causal systems for designing, evaluating, and replacing clinical trials. However, deploying QSP as an experimental planning engine remains constrained by the difficulty of translating unstructured literature descriptions of clinical or preclinical scenarios into reproducible, simulation-ready model interventions. Motivated by this issue, we propose an agent-based framework that operationalizes QSP models as intervention-ready experimental systems by automatically extracting and executing literature-derived scenarios. The framework combines semantic grounding of model entities with a large language model (LLM)-driven Scenario Extractor and a dual-agent Scenario Mapper . Rather than relying on opaque, single-shot reasoning, our pipeline converts free-text interventions into precise parameter configurations through discrete, verifiable work orders. Moreover, our dynamic Human-in-the-Loop (HITL) strategy empowers modelers to resolve biological ambiguities interactively. Across four diverse kinetic ordinary differential equation (ODE)/QSP models and seven Subject Matter Expert (SME)-curated literature scenarios, our model resolved all selected scenarios into correct executable parameter changes, including multi-dose interventions, unit conversions, no-op scenarios, and ambiguity-triggered HITL cases, demonstrating that structured collaboration between experts and agentic systems can resolve scenarios that standalone Systems Biology Markup Language (SBML) reasoning LLM calls or prior agentic efforts operating on processed SBML data handle unreliably.",
       "authors": [
         "Kazemeini A",
@@ -9770,30 +9850,30 @@
       "venue": "Europe PMC"
     }
   ],
-  "last_scan_at": "2026-12-24 09:48 JST",
+  "last_scan_at": "2026-12-25 07:00 JST",
   "run_status": {
     "archive": {
-      "cached_candidates_before": 9,
+      "cached_candidates_before": 8,
       "completed_windows": 2,
-      "eligible_candidates": 9,
+      "eligible_candidates": 8,
       "exhausted": false,
       "note": "Screening counts are per retrieved page; a record can recur across queries or split windows.",
-      "pending_windows": 1271,
+      "pending_windows": 1290,
       "repeated_pages": 0,
       "requests": 0,
       "screening": {},
       "split_windows": 0
     },
-    "checked_at": "2026-12-24 09:48 JST",
+    "checked_at": "2026-12-25 07:00 JST",
     "delivery_status": "sent",
     "notification_urls": [
-      "https://github.com/Nakamarusan/poppk-ai-literature-monitor/issues/136"
+      "https://github.com/Nakamarusan/poppk-ai-literature-monitor/issues/137"
     ],
     "recent_coverage": {
       "Crossref": {
         "failed_queries": 0,
         "limited_queries": 16,
-        "pages": 35
+        "pages": 33
       },
       "Europe PMC": {
         "failed_queries": 0,
@@ -9807,14 +9887,13 @@
       }
     },
     "recent_screening": {
-      "already_reported": 2,
-      "duplicates": 2454,
-      "excluded_publication_type": 142,
-      "missing_ai_evidence": 13,
-      "missing_method_evidence": 1,
-      "missing_pk_evidence": 2550,
-      "retrieved": 5162,
-      "unique": 2708
+      "already_reported": 1,
+      "duplicates": 2235,
+      "excluded_publication_type": 141,
+      "missing_ai_evidence": 12,
+      "missing_pk_evidence": 2451,
+      "retrieved": 4840,
+      "unique": 2605
     },
     "selected_count": 1,
     "selection_status": "selected",

@@ -1,14 +1,14 @@
 {
   "completed_windows": 2,
   "cycle_started": "2026-10-01",
-  "last_check": "2026-12-24",
+  "last_check": "2026-12-25",
   "last_run": {
-    "cached_candidates_before": 9,
+    "cached_candidates_before": 8,
     "completed_windows": 2,
-    "eligible_candidates": 9,
+    "eligible_candidates": 8,
     "exhausted": false,
     "note": "Screening counts are per retrieved page; a record can recur across queries or split windows.",
-    "pending_windows": 1271,
+    "pending_windows": 1290,
     "repeated_pages": 0,
     "requests": 0,
     "screening": {},
@@ -8911,33 +8911,142 @@
       "since": "2026-12-24",
       "source": "crossref",
       "until": "2026-12-24"
+    },
+    {
+      "content_type": "",
+      "query": "",
+      "since": "2026-12-25",
+      "source": "europe_pmc",
+      "until": "2026-12-25"
+    },
+    {
+      "content_type": "journal-article",
+      "query": "population pharmacokinetic machine learning",
+      "since": "2026-12-25",
+      "source": "crossref",
+      "until": "2026-12-25"
+    },
+    {
+      "content_type": "posted-content",
+      "query": "population pharmacokinetic machine learning",
+      "since": "2026-12-25",
+      "source": "crossref",
+      "until": "2026-12-25"
+    },
+    {
+      "content_type": "journal-article",
+      "query": "population pharmacokinetics artificial intelligence",
+      "since": "2026-12-25",
+      "source": "crossref",
+      "until": "2026-12-25"
+    },
+    {
+      "content_type": "posted-content",
+      "query": "population pharmacokinetics artificial intelligence",
+      "since": "2026-12-25",
+      "source": "crossref",
+      "until": "2026-12-25"
+    },
+    {
+      "content_type": "journal-article",
+      "query": "pharmacometrics machine learning",
+      "since": "2026-12-25",
+      "source": "crossref",
+      "until": "2026-12-25"
+    },
+    {
+      "content_type": "posted-content",
+      "query": "pharmacometrics machine learning",
+      "since": "2026-12-25",
+      "source": "crossref",
+      "until": "2026-12-25"
+    },
+    {
+      "content_type": "journal-article",
+      "query": "nonlinear mixed effects neural network pharmacokinetics",
+      "since": "2026-12-25",
+      "source": "crossref",
+      "until": "2026-12-25"
+    },
+    {
+      "content_type": "posted-content",
+      "query": "nonlinear mixed effects neural network pharmacokinetics",
+      "since": "2026-12-25",
+      "source": "crossref",
+      "until": "2026-12-25"
+    },
+    {
+      "content_type": "journal-article",
+      "query": "model informed precision dosing artificial intelligence",
+      "since": "2026-12-25",
+      "source": "crossref",
+      "until": "2026-12-25"
+    },
+    {
+      "content_type": "posted-content",
+      "query": "model informed precision dosing artificial intelligence",
+      "since": "2026-12-25",
+      "source": "crossref",
+      "until": "2026-12-25"
+    },
+    {
+      "content_type": "journal-article",
+      "query": "federated learning pharmacokinetics",
+      "since": "2026-12-25",
+      "source": "crossref",
+      "until": "2026-12-25"
+    },
+    {
+      "content_type": "posted-content",
+      "query": "federated learning pharmacokinetics",
+      "since": "2026-12-25",
+      "source": "crossref",
+      "until": "2026-12-25"
+    },
+    {
+      "content_type": "journal-article",
+      "query": "quantitative systems pharmacology machine learning",
+      "since": "2026-12-25",
+      "source": "crossref",
+      "until": "2026-12-25"
+    },
+    {
+      "content_type": "posted-content",
+      "query": "quantitative systems pharmacology machine learning",
+      "since": "2026-12-25",
+      "source": "crossref",
+      "until": "2026-12-25"
+    },
+    {
+      "content_type": "journal-article",
+      "query": "neural ordinary differential equation pharmacokinetics",
+      "since": "2026-12-25",
+      "source": "crossref",
+      "until": "2026-12-25"
+    },
+    {
+      "content_type": "posted-content",
+      "query": "neural ordinary differential equation pharmacokinetics",
+      "since": "2026-12-25",
+      "source": "crossref",
+      "until": "2026-12-25"
+    },
+    {
+      "content_type": "journal-article",
+      "query": "mechanistic machine learning pharmacometrics",
+      "since": "2026-12-25",
+      "source": "crossref",
+      "until": "2026-12-25"
+    },
+    {
+      "content_type": "posted-content",
+      "query": "mechanistic machine learning pharmacometrics",
+      "since": "2026-12-25",
+      "source": "crossref",
+      "until": "2026-12-25"
     }
   ],
   "pool": [
-    {
-      "abstract": "Quantitative Systems Pharmacology (QSP) models play an inherently interventional role in pharmaceutical research and development, functioning as executable causal systems for designing, evaluating, and replacing clinical trials. However, deploying QSP as an experimental planning engine remains constrained by the difficulty of translating unstructured literature descriptions of clinical or preclinical scenarios into reproducible, simulation-ready model interventions. Motivated by this issue, we propose an agent-based framework that operationalizes QSP models as intervention-ready experimental systems by automatically extracting and executing literature-derived scenarios. The framework combines semantic grounding of model entities with a large language model (LLM)-driven Scenario Extractor and a dual-agent Scenario Mapper . Rather than relying on opaque, single-shot reasoning, our pipeline converts free-text interventions into precise parameter configurations through discrete, verifiable work orders. Moreover, our dynamic Human-in-the-Loop (HITL) strategy empowers modelers to resolve biological ambiguities interactively. Across four diverse kinetic ordinary differential equation (ODE)/QSP models and seven Subject Matter Expert (SME)-curated literature scenarios, our model resolved all selected scenarios into correct executable parameter changes, including multi-dose interventions, unit conversions, no-op scenarios, and ambiguity-triggered HITL cases, demonstrating that structured collaboration between experts and agentic systems can resolve scenarios that standalone Systems Biology Markup Language (SBML) reasoning LLM calls or prior agentic efforts operating on processed SBML data handle unreliably.",
-      "authors": [
-        "Kazemeini A",
-        "Prieto J",
-        "Balaji Kuttae S",
-        "Siokis A",
-        "Singh G",
-        "Passban P",
-        "Andreani T"
-      ],
-      "date": "2026-05-11",
-      "doi": "10.64898/2026.05.06.723244",
-      "publication_type": "Preprint",
-      "source_ids": [
-        "PPR:PPR1209291"
-      ],
-      "sources": [
-        "Europe PMC"
-      ],
-      "title": "Talk2QSP: Deriving Executable Scenarios from Unstructured Literature via Human-in-the-Loop Agents",
-      "url": "https://europepmc.org/article/PPR/PPR1209291",
-      "venue": ""
-    },
     {
       "abstract": "Purpose Voriconazole (VCZ) exhibits nonlinear pharmacokinetics, a narrow therapeutic window, and substantial interindividual variability. Inaccurate dosing may lead to underexposure or overexposure, causing treatment failure or toxicity. Existing population pharmacokinetic (PPK)-machine learning (ML) models either lack mechanistic interpretability or inadequately characterize VCZ exposure. Therefore, we propose a hybrid model embedding ML within a PPK framework to associate clinical covariates with VCZ exposure. Patients and methods A total of 489 inpatients receiving VCZ at the Third Affiliated Hospital of Soochow University between March 2020 and May 2024 were included. We identified candidate predictors of CL/F using dual-feature selection with Boruta and LASSO. Overlapping features were used to train four ML algorithms to estimate CL/F. The predicted CL/F values were incorporated into a steady-state PPK equation to back-calculate VCZ concentrations, followed by quadratic calibration to reduce bias. Causal mediation analysis assessed pathways from key covariates to VCZ concentration via CL/F, and Shapley Additive exPlanations (SHAP) values were used to quantify feature contributions. Results Under the PK-informed hybrid strategy, XGBoost achieved the best concentration prediction (R 2 = 0.739, MAE = 0.357, RMSE = 0.526, MAPE = 7.78%), outperforming a direct ML approach treating PK-related variables as inputs (CatBoost: R 2 = 0.459). The temporal external validation performance of the hybrid model remained stable (R 2 = 0.661, MAE = 0.473, RMSE = 0.651, MAPE = 14.71%). Mediation analysis demonstrated that CRP affected VCZ exposure primarily through CL/F, whereas albumin and age acted as modifiers. A web-based calculator was developed for real-time individualized prediction and assistance with clinical-dose adjustment. Conclusion The hybrid model improved VCZ concentration prediction versus direct ML modeling while preserving CL/F-centered mechanistic interpretability. It may help guide dose adjustment and reduce clinically relevant misdosing. This framework may be generalizable to other narrow-therapeutic-window drugs.",
       "authors": [
@@ -9122,5 +9231,5 @@
   ],
   "query_signature": "99c968c60adf51ea1aee6d9dd550c16617e33f3fec561936df509fd0d1063bcc",
   "schema_version": 1,
-  "through": "2026-12-24"
+  "through": "2026-12-25"
 }
