@@ -1,14 +1,14 @@
 {
   "completed_windows": 2,
   "cycle_started": "2026-10-01",
-  "last_check": "2026-12-23",
+  "last_check": "2026-12-24",
   "last_run": {
-    "cached_candidates_before": 10,
+    "cached_candidates_before": 9,
     "completed_windows": 2,
-    "eligible_candidates": 10,
+    "eligible_candidates": 9,
     "exhausted": false,
     "note": "Screening counts are per retrieved page; a record can recur across queries or split windows.",
-    "pending_windows": 1252,
+    "pending_windows": 1271,
     "repeated_pages": 0,
     "requests": 0,
     "screening": {},
@@ -8778,6 +8778,139 @@
       "since": "2026-12-22",
       "source": "crossref",
       "until": "2026-12-23"
+    },
+    {
+      "content_type": "",
+      "query": "",
+      "since": "2026-12-24",
+      "source": "europe_pmc",
+      "until": "2026-12-24"
+    },
+    {
+      "content_type": "journal-article",
+      "query": "population pharmacokinetic machine learning",
+      "since": "2026-12-24",
+      "source": "crossref",
+      "until": "2026-12-24"
+    },
+    {
+      "content_type": "posted-content",
+      "query": "population pharmacokinetic machine learning",
+      "since": "2026-12-24",
+      "source": "crossref",
+      "until": "2026-12-24"
+    },
+    {
+      "content_type": "journal-article",
+      "query": "population pharmacokinetics artificial intelligence",
+      "since": "2026-12-24",
+      "source": "crossref",
+      "until": "2026-12-24"
+    },
+    {
+      "content_type": "posted-content",
+      "query": "population pharmacokinetics artificial intelligence",
+      "since": "2026-12-24",
+      "source": "crossref",
+      "until": "2026-12-24"
+    },
+    {
+      "content_type": "journal-article",
+      "query": "pharmacometrics machine learning",
+      "since": "2026-12-24",
+      "source": "crossref",
+      "until": "2026-12-24"
+    },
+    {
+      "content_type": "posted-content",
+      "query": "pharmacometrics machine learning",
+      "since": "2026-12-24",
+      "source": "crossref",
+      "until": "2026-12-24"
+    },
+    {
+      "content_type": "journal-article",
+      "query": "nonlinear mixed effects neural network pharmacokinetics",
+      "since": "2026-12-24",
+      "source": "crossref",
+      "until": "2026-12-24"
+    },
+    {
+      "content_type": "posted-content",
+      "query": "nonlinear mixed effects neural network pharmacokinetics",
+      "since": "2026-12-24",
+      "source": "crossref",
+      "until": "2026-12-24"
+    },
+    {
+      "content_type": "journal-article",
+      "query": "model informed precision dosing artificial intelligence",
+      "since": "2026-12-24",
+      "source": "crossref",
+      "until": "2026-12-24"
+    },
+    {
+      "content_type": "posted-content",
+      "query": "model informed precision dosing artificial intelligence",
+      "since": "2026-12-24",
+      "source": "crossref",
+      "until": "2026-12-24"
+    },
+    {
+      "content_type": "journal-article",
+      "query": "federated learning pharmacokinetics",
+      "since": "2026-12-24",
+      "source": "crossref",
+      "until": "2026-12-24"
+    },
+    {
+      "content_type": "posted-content",
+      "query": "federated learning pharmacokinetics",
+      "since": "2026-12-24",
+      "source": "crossref",
+      "until": "2026-12-24"
+    },
+    {
+      "content_type": "journal-article",
+      "query": "quantitative systems pharmacology machine learning",
+      "since": "2026-12-24",
+      "source": "crossref",
+      "until": "2026-12-24"
+    },
+    {
+      "content_type": "posted-content",
+      "query": "quantitative systems pharmacology machine learning",
+      "since": "2026-12-24",
+      "source": "crossref",
+      "until": "2026-12-24"
+    },
+    {
+      "content_type": "journal-article",
+      "query": "neural ordinary differential equation pharmacokinetics",
+      "since": "2026-12-24",
+      "source": "crossref",
+      "until": "2026-12-24"
+    },
+    {
+      "content_type": "posted-content",
+      "query": "neural ordinary differential equation pharmacokinetics",
+      "since": "2026-12-24",
+      "source": "crossref",
+      "until": "2026-12-24"
+    },
+    {
+      "content_type": "journal-article",
+      "query": "mechanistic machine learning pharmacometrics",
+      "since": "2026-12-24",
+      "source": "crossref",
+      "until": "2026-12-24"
+    },
+    {
+      "content_type": "posted-content",
+      "query": "mechanistic machine learning pharmacometrics",
+      "since": "2026-12-24",
+      "source": "crossref",
+      "until": "2026-12-24"
     }
   ],
   "pool": [
@@ -8985,34 +9118,9 @@
       "title": "Uncovering Population PK Covariates from VAE-Generated Latent Spaces.",
       "url": "https://europepmc.org/article/MED/41336851",
       "venue": "Annual International Conference of the IEEE Engineering in Medicine and Biology Society. IEEE Engineering in Medicine and Biology Society. Annual International Conference"
-    },
-    {
-      "abstract": "Bipolar disorder (BD) is a chronic psychiatric illness characterized by recurrent manic and depressive episodes, leading to significant impairment. Lithium remains a key treatment for BD, particularly in relapse prevention. However, its narrow therapeutic range and inter-individual pharmacokinetic variability necessitate careful dosing. This study aims to establish a suitable platform to investigate the pharmacokinetics of lithium in hospitalized patients with BD in Mashhad, Iran, to optimize therapeutic use and minimize toxicity. This cross-sectional study was conducted at Ibn Sina Hospital, Mashhad, between 2016 and 2022. Hospitalized patients diagnosed with BD and receiving lithium therapy were included. Clinical, demographic, and laboratory data were collected, including lithium serum levels, renal function parameters, and co-administered medications. Advanced data pre-processing techniques were applied to ensure accuracy and facilitate future pharmacokinetic modeling. A total of 701 patients (53.1% male, mean age: 38.0 SD: ± 12.2 years) with 795 hospitalization episodes were analyzed. The mean lithium serum concentration was 0.65 ± 0.30 mEq/L. Thyroid disorders (5.9%) and diabetes (5.6%) were the most common comorbidities. The mean duration of hospitalization during lithium treatment was 21.7 ± 10.8 days. Sodium valproate was the most frequently co-prescribed medication (n = 553), followed by lorazepam (n = 468) and risperidone (n = 458). Lithium dosing showed considerable variability, emphasizing the need for individualized therapeutic strategies. This study provides valuable insights into lithium pharmacokinetics in Iranian BD patients. The findings highlight the necessity of personalized dosing approaches to enhance efficacy and reduce adverse effects. Future research should incorporate pharmacokinetic modeling and machine learning to refine lithium therapy.",
-      "authors": [
-        "Khakshoor MM",
-        "Pariz N",
-        "Askari VR",
-        "Fayyazi Bordbar MR",
-        "Honari S",
-        "Shirazinia M",
-        "Baradaran Rahimi V",
-        "Naghibi Sistani MB"
-      ],
-      "date": "2025-05-03",
-      "doi": "10.1038/s41598-025-99698-y",
-      "publication_type": "research-article, Journal Article",
-      "source_ids": [
-        "MED:40319121"
-      ],
-      "sources": [
-        "Europe PMC"
-      ],
-      "title": "Designing and characterizing first Iranian study evaluating serum levels of lithium in patients for population pharmacokinetics (FIRELOLIPOP): baseline and first report.",
-      "url": "https://europepmc.org/article/MED/40319121",
-      "venue": "Scientific reports"
     }
   ],
   "query_signature": "99c968c60adf51ea1aee6d9dd550c16617e33f3fec561936df509fd0d1063bcc",
   "schema_version": 1,
-  "through": "2026-12-23"
+  "through": "2026-12-24"
 }

@@ -2,7 +2,7 @@
 
 # PopPK × AI Methodology Literature Report
 
-Run time: 2026-12-23 08:57 JST
+Run time: 2026-12-24 09:48 JST
 Source retrieval: **Complete**
 New articles: **0**
 Archive selections: **1** (unreported papers published since 2020)
@@ -11,7 +11,7 @@ Evidence basis: titles and abstracts are used for screening; all interpretations
 
 Source counts and warnings describe this run. Daily selections are retained when a later retry refreshes the report status.
 
-Recent-search records: Crossref 5204, Europe PMC 4
+Recent-search records: Crossref 5158, Europe PMC 4, arXiv 0
 
 ## Selection and search coverage
 
@@ -20,47 +20,48 @@ Papers selected in this run: **1**
 Retrieval success does not mean that a paper was selected or that all literature was searched.
 
 - Europe PMC: 1 pages; 0 capped queries; 0 failed queries.
-- Crossref: 36 pages; 16 capped queries; 0 failed queries.
+- Crossref: 35 pages; 16 capped queries; 0 failed queries.
+- arXiv: 1 pages; 0 capped queries; 0 failed queries.
 
 Recent screening (one exclusion reason per unique record):
-- retrieved: 5208
-- unique: 2760
-- duplicates: 2448
-- excluded publication type: 144
+- retrieved: 5162
+- unique: 2708
+- duplicates: 2454
+- excluded publication type: 142
 - already reported: 2
-- missing pk evidence: 2600
+- missing pk evidence: 2550
 - missing ai evidence: 13
 - missing method evidence: 1
 
-Archive candidates available: 10; unvisited/unfinished windows: 1252; completed windows: 2.
+Archive candidates available: 9; unvisited/unfinished windows: 1271; completed windows: 2.
 Unfinished date windows are resumed on the next eligible run. API cursors are not stored across days.
 
 
-## 1. [Designing and characterizing first Iranian study evaluating serum levels of lithium in patients for population pharmacokinetics (FIRELOLIPOP): baseline and first report.](https://europepmc.org/article/MED/40319121)
+## 1. [Talk2QSP: Deriving Executable Scenarios from Unstructured Literature via Human-in-the-Loop Agents](https://europepmc.org/article/PPR/PPR1209291)
 
 - **Selection:** Archive article (2020+ fallback)
-- **Authors:** Khakshoor MM, Pariz N, Askari VR, Fayyazi Bordbar MR, Honari S, Shirazinia M, Baradaran Rahimi V, Naghibi Sistani MB
-- **Venue/source:** Scientific reports
-- **Publication date:** 2025-05-03
-- **DOI:** 10.1038/s41598-025-99698-y
+- **Authors:** Kazemeini A, Prieto J, Balaji Kuttae S, Siokis A, Singh G, Passban P, Andreani T
+- **Venue/source:** Europe PMC
+- **Publication date:** 2026-05-11
+- **DOI:** 10.64898/2026.05.06.723244
 
 ### Abstract-only interpretation
 
-- **Prior limitation:** Lithium remains a key treatment for BD, particularly in relapse prevention.
-- **Methodological contribution:** This study aims to establish a suitable platform to investigate the pharmacokinetics of lithium in hospitalized patients with BD in Mashhad, Iran, to optimize therapeutic use and minimize toxicity.
-- **What becomes possible:** This study provides valuable insights into lithium pharmacokinetics in Iranian BD patients.
-- **Why it matters:** The findings highlight the necessity of personalized dosing approaches to enhance efficacy and reduce adverse effects.
+- **Prior limitation:** However, deploying QSP as an experimental planning engine remains constrained by the difficulty of translating unstructured literature descriptions of clinical or preclinical scenarios into reproducible, simulation-ready model interventions.
+- **Methodological contribution:** Motivated by this issue, we propose an agent-based framework that operationalizes QSP models as intervention-ready experimental systems by automatically extracting and executing literature-derived scenarios.
+- **What becomes possible:** Across four diverse kinetic ordinary differential equation (ODE)/QSP models and seven Subject Matter Expert (SME)-curated literature scenarios, our model resolved all selected scenarios into correct executable parameter changes, including multi-dose interventions, unit conversions, no-op scenarios, and ambiguity-trigg…
+- **Why it matters:** Quantitative Systems Pharmacology (QSP) models play an inherently interventional role in pharmaceutical research and development, functioning as executable causal systems for designing, evaluating, and replacing clinical trials.
 
-- **Relevance score:** 40/100 — PK 20, AI 10, method 10, title intersection 0
+- **Relevance score:** 30/100 — PK 10, AI 10, method 10, title intersection 0
 - **Summary method:** Abstract-only extractive summary
 
 <details>
 <summary>Abstract and screening evidence</summary>
 
-- **Abstract:** Bipolar disorder (BD) is a chronic psychiatric illness characterized by recurrent manic and depressive episodes, leading to significant impairment. Lithium remains a key treatment for BD, particularly in relapse prevention. However, its narrow therapeutic range and inter-individual pharmacokinetic variability necessitate careful dosing. This study aims to establish a suitable platform to investigate the pharmacokinetics of lithium in hospitalized patients with BD in Mashhad, Iran, to optimize therapeutic use and minimize toxicity. This cross-sectional study was conducted at Ibn Sina Hospital, Mashhad, between 2016 and 2022. Hospitalized patients diagnosed with BD and receiving lithium therapy were included. Clinical, demographic, and laboratory data were collected, including lithium serum levels, renal function parameters, and co-administered medications. Advanced data pre-processing techniques were applied to ensure accuracy and facilitate future pharmacokinetic modeling. A total of 701 patients (53.1% male, mean age: 38.0 SD: ± 12.2 years) with 795 hospitalization episodes were analyzed. The mean lithium serum concentration was 0.65 ± 0.30 mEq/L. Thyroid disorders (5.9%) and diabetes (5.6%) were the most common comorbidities. The mean duration of hospitalization during lithium treatment was 21.7 ± 10.8 days. Sodium valproate was the most frequently co-prescribed medication (…
-- **PopPK/pharmacometrics terms:** population pharmacokinetics
-- **AI/ML terms:** machine learning
-- **Method terms:** platform
+- **Abstract:** Quantitative Systems Pharmacology (QSP) models play an inherently interventional role in pharmaceutical research and development, functioning as executable causal systems for designing, evaluating, and replacing clinical trials. However, deploying QSP as an experimental planning engine remains constrained by the difficulty of translating unstructured literature descriptions of clinical or preclinical scenarios into reproducible, simulation-ready model interventions. Motivated by this issue, we propose an agent-based framework that operationalizes QSP models as intervention-ready experimental systems by automatically extracting and executing literature-derived scenarios. The framework combines semantic grounding of model entities with a large language model (LLM)-driven Scenario Extractor and a dual-agent Scenario Mapper . Rather than relying on opaque, single-shot reasoning, our pipeline converts free-text interventions into precise parameter configurations through discrete, verifiable work orders. Moreover, our dynamic Human-in-the-Loop (HITL) strategy empowers modelers to resolve biological ambiguities interactively. Across four diverse kinetic ordinary differential equation (ODE)/QSP models and seven Subject Matter Expert (SME)-curated literature scenarios, our model resolved all selected scenarios into correct executable parameter changes, including multi-dose intervention…
+- **PopPK/pharmacometrics terms:** quantitative systems pharmacology, qsp
+- **AI/ML terms:** large language model, llm, agentic
+- **Method terms:** framework
 
 </details>
 
