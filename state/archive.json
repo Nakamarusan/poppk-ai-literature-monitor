@@ -1,14 +1,14 @@
 {
   "completed_windows": 2,
   "cycle_started": "2026-10-01",
-  "last_check": "2026-12-25",
+  "last_check": "2026-12-26",
   "last_run": {
-    "cached_candidates_before": 8,
+    "cached_candidates_before": 7,
     "completed_windows": 2,
-    "eligible_candidates": 8,
+    "eligible_candidates": 7,
     "exhausted": false,
     "note": "Screening counts are per retrieved page; a record can recur across queries or split windows.",
-    "pending_windows": 1290,
+    "pending_windows": 1309,
     "repeated_pages": 0,
     "requests": 0,
     "screening": {},
@@ -9044,40 +9044,142 @@
       "since": "2026-12-25",
       "source": "crossref",
       "until": "2026-12-25"
+    },
+    {
+      "content_type": "",
+      "query": "",
+      "since": "2026-12-26",
+      "source": "europe_pmc",
+      "until": "2026-12-26"
+    },
+    {
+      "content_type": "journal-article",
+      "query": "population pharmacokinetic machine learning",
+      "since": "2026-12-26",
+      "source": "crossref",
+      "until": "2026-12-26"
+    },
+    {
+      "content_type": "posted-content",
+      "query": "population pharmacokinetic machine learning",
+      "since": "2026-12-26",
+      "source": "crossref",
+      "until": "2026-12-26"
+    },
+    {
+      "content_type": "journal-article",
+      "query": "population pharmacokinetics artificial intelligence",
+      "since": "2026-12-26",
+      "source": "crossref",
+      "until": "2026-12-26"
+    },
+    {
+      "content_type": "posted-content",
+      "query": "population pharmacokinetics artificial intelligence",
+      "since": "2026-12-26",
+      "source": "crossref",
+      "until": "2026-12-26"
+    },
+    {
+      "content_type": "journal-article",
+      "query": "pharmacometrics machine learning",
+      "since": "2026-12-26",
+      "source": "crossref",
+      "until": "2026-12-26"
+    },
+    {
+      "content_type": "posted-content",
+      "query": "pharmacometrics machine learning",
+      "since": "2026-12-26",
+      "source": "crossref",
+      "until": "2026-12-26"
+    },
+    {
+      "content_type": "journal-article",
+      "query": "nonlinear mixed effects neural network pharmacokinetics",
+      "since": "2026-12-26",
+      "source": "crossref",
+      "until": "2026-12-26"
+    },
+    {
+      "content_type": "posted-content",
+      "query": "nonlinear mixed effects neural network pharmacokinetics",
+      "since": "2026-12-26",
+      "source": "crossref",
+      "until": "2026-12-26"
+    },
+    {
+      "content_type": "journal-article",
+      "query": "model informed precision dosing artificial intelligence",
+      "since": "2026-12-26",
+      "source": "crossref",
+      "until": "2026-12-26"
+    },
+    {
+      "content_type": "posted-content",
+      "query": "model informed precision dosing artificial intelligence",
+      "since": "2026-12-26",
+      "source": "crossref",
+      "until": "2026-12-26"
+    },
+    {
+      "content_type": "journal-article",
+      "query": "federated learning pharmacokinetics",
+      "since": "2026-12-26",
+      "source": "crossref",
+      "until": "2026-12-26"
+    },
+    {
+      "content_type": "posted-content",
+      "query": "federated learning pharmacokinetics",
+      "since": "2026-12-26",
+      "source": "crossref",
+      "until": "2026-12-26"
+    },
+    {
+      "content_type": "journal-article",
+      "query": "quantitative systems pharmacology machine learning",
+      "since": "2026-12-26",
+      "source": "crossref",
+      "until": "2026-12-26"
+    },
+    {
+      "content_type": "posted-content",
+      "query": "quantitative systems pharmacology machine learning",
+      "since": "2026-12-26",
+      "source": "crossref",
+      "until": "2026-12-26"
+    },
+    {
+      "content_type": "journal-article",
+      "query": "neural ordinary differential equation pharmacokinetics",
+      "since": "2026-12-26",
+      "source": "crossref",
+      "until": "2026-12-26"
+    },
+    {
+      "content_type": "posted-content",
+      "query": "neural ordinary differential equation pharmacokinetics",
+      "since": "2026-12-26",
+      "source": "crossref",
+      "until": "2026-12-26"
+    },
+    {
+      "content_type": "journal-article",
+      "query": "mechanistic machine learning pharmacometrics",
+      "since": "2026-12-26",
+      "source": "crossref",
+      "until": "2026-12-26"
+    },
+    {
+      "content_type": "posted-content",
+      "query": "mechanistic machine learning pharmacometrics",
+      "since": "2026-12-26",
+      "source": "crossref",
+      "until": "2026-12-26"
     }
   ],
   "pool": [
-    {
-      "abstract": "Purpose Voriconazole (VCZ) exhibits nonlinear pharmacokinetics, a narrow therapeutic window, and substantial interindividual variability. Inaccurate dosing may lead to underexposure or overexposure, causing treatment failure or toxicity. Existing population pharmacokinetic (PPK)-machine learning (ML) models either lack mechanistic interpretability or inadequately characterize VCZ exposure. Therefore, we propose a hybrid model embedding ML within a PPK framework to associate clinical covariates with VCZ exposure. Patients and methods A total of 489 inpatients receiving VCZ at the Third Affiliated Hospital of Soochow University between March 2020 and May 2024 were included. We identified candidate predictors of CL/F using dual-feature selection with Boruta and LASSO. Overlapping features were used to train four ML algorithms to estimate CL/F. The predicted CL/F values were incorporated into a steady-state PPK equation to back-calculate VCZ concentrations, followed by quadratic calibration to reduce bias. Causal mediation analysis assessed pathways from key covariates to VCZ concentration via CL/F, and Shapley Additive exPlanations (SHAP) values were used to quantify feature contributions. Results Under the PK-informed hybrid strategy, XGBoost achieved the best concentration prediction (R 2 = 0.739, MAE = 0.357, RMSE = 0.526, MAPE = 7.78%), outperforming a direct ML approach treating PK-related variables as inputs (CatBoost: R 2 = 0.459). The temporal external validation performance of the hybrid model remained stable (R 2 = 0.661, MAE = 0.473, RMSE = 0.651, MAPE = 14.71%). Mediation analysis demonstrated that CRP affected VCZ exposure primarily through CL/F, whereas albumin and age acted as modifiers. A web-based calculator was developed for real-time individualized prediction and assistance with clinical-dose adjustment. Conclusion The hybrid model improved VCZ concentration prediction versus direct ML modeling while preserving CL/F-centered mechanistic interpretability. It may help guide dose adjustment and reduce clinically relevant misdosing. This framework may be generalizable to other narrow-therapeutic-window drugs.",
-      "authors": [
-        "Zhou Y",
-        "Yun Y",
-        "Chen S",
-        "Liu X",
-        "Liu H",
-        "Ren J",
-        "Lu M",
-        "Ling J",
-        "Yang X",
-        "Zhou Z",
-        "Osei JA",
-        "Soheili R",
-        "Zou J",
-        "Hu N"
-      ],
-      "date": "2026-05-07",
-      "doi": "10.2147/dddt.s489712",
-      "publication_type": "research-article, Journal Article",
-      "source_ids": [
-        "MED:42137118"
-      ],
-      "sources": [
-        "Europe PMC"
-      ],
-      "title": "An Interpretable PK-Informed Hybrid Model for Voriconazole Exposure Prediction: Roles of CYP2C19 Genotype and Inflammation.",
-      "url": "https://europepmc.org/article/MED/42137118",
-      "venue": "Drug design, development and therapy"
-    },
     {
       "abstract": "Ion channels are essential for signal processing and propagation in neural cells. Voltage-gated ion channels permeable to potassium (K v ) form one of the most prominent channel families. Techniques used to model the voltage-dependent gating of K v channels date back to Hodgkin and Huxley (1952). Different K v types can display radically different kinetic properties, requiring different mathematical models. However, the construction of Hodgkin-Huxley-like (HH-like) models is generally complex and time consuming due to the number of parameters, their tuning and having to choose functional forms to model gating. In addition to the between-K v type heterogeneity, there can be significant within-K v type kinetic heterogeneity between different cells with genetically identical channels. Since HH-like models do not account for such variability, extensions to it are necessary. We use scientific machine learning (SciML), the integration of machine learning methodologies with existing scientific models, and non-linear mixed effects (NLME) modelling to bypass the limitations of HH-like modelling. NLME is a modelling methodology that takes into account both within- and between-subject variability. These tools allowed us to complement the HH-like modelling and construct a unified SciML HH-like model that fits the recordings from 20 different K v types. The unified SciML HH-like model produced closer fits to the data compared to a set of seven previous HH-like models and was able to represent the highly heterogeneous data from different cells. Our model may be the first step in producing a SciML foundation model for ion channels that would be capable of modelling the gating kinetics of any ion channel type. Author summary Ion channels are complex molecules embedded in the membranes of neurons – the cells responsible for signal propagation and processing in the brain. Ion channels can open and close in response to various types of stimuli, in particular the voltage difference across the cell membrane. Computational modelling, usage of mathematical techniques to represent a system and algorithmically solve for its dynamics, has been previously used to understand the dynamics of voltage-gated ion channels. However, computational modelling of voltage-gated ion channels requires costly and complex optimization routines to optimize their structure and parameters. We utilize two tools new to the modelling of voltage-gated ion channels – scientific machine learning and non-linear mixed effects modelling – to bypass some limitations associated with the existing methods. By using scientific machine learning and non-linear mixed effects modelling we were able to create a unified model capable of modelling the gating dynamics of 20 different ion channels. This is in stark contrast to the existing modelling approaches, where each channel requires its own model. Moreover, our unified model performed better than seven existing ion channel gating models. Therefore, the tools we used and the model we created is a significant step forward in facilitating the modelling of ion channel gating. Future work could include even more ion channels types within the scope of our unified model.",
       "authors": [
@@ -9231,5 +9333,5 @@
   ],
   "query_signature": "99c968c60adf51ea1aee6d9dd550c16617e33f3fec561936df509fd0d1063bcc",
   "schema_version": 1,
-  "through": "2026-12-25"
+  "through": "2026-12-26"
 }

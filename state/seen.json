@@ -1,29 +1,29 @@
 {
-  "last_delivery_date_jst": "2026-12-25",
-  "last_notification_url": "https://github.com/Nakamarusan/poppk-ai-literature-monitor/issues/137",
+  "last_delivery_date_jst": "2026-12-26",
+  "last_notification_url": "https://github.com/Nakamarusan/poppk-ai-literature-monitor/issues/138",
   "last_run": {
     "archive": {
-      "cached_candidates_before": 8,
+      "cached_candidates_before": 7,
       "completed_windows": 2,
-      "eligible_candidates": 8,
+      "eligible_candidates": 7,
       "exhausted": false,
       "note": "Screening counts are per retrieved page; a record can recur across queries or split windows.",
-      "pending_windows": 1290,
+      "pending_windows": 1309,
       "repeated_pages": 0,
       "requests": 0,
       "screening": {},
       "split_windows": 0
     },
-    "checked_at": "2026-12-25 07:00 JST",
+    "checked_at": "2026-12-26 07:11 JST",
     "delivery_status": "sent",
     "notification_urls": [
-      "https://github.com/Nakamarusan/poppk-ai-literature-monitor/issues/137"
+      "https://github.com/Nakamarusan/poppk-ai-literature-monitor/issues/138"
     ],
     "recent_coverage": {
       "Crossref": {
         "failed_queries": 0,
         "limited_queries": 16,
-        "pages": 33
+        "pages": 35
       },
       "Europe PMC": {
         "failed_queries": 0,
@@ -37,13 +37,12 @@
       }
     },
     "recent_screening": {
-      "already_reported": 1,
-      "duplicates": 2235,
-      "excluded_publication_type": 141,
-      "missing_ai_evidence": 12,
-      "missing_pk_evidence": 2451,
-      "retrieved": 4840,
-      "unique": 2605
+      "duplicates": 2440,
+      "excluded_publication_type": 152,
+      "missing_ai_evidence": 11,
+      "missing_pk_evidence": 2489,
+      "retrieved": 5092,
+      "unique": 2652
     },
     "selected_count": 1,
     "selection_status": "selected",
@@ -51,13 +50,13 @@
     "source_status": "ok",
     "warnings": {}
   },
-  "last_selection_date_jst": "2026-12-25",
-  "last_success_utc": "2026-12-24T22:00:00.000156+00:00",
+  "last_selection_date_jst": "2026-12-26",
+  "last_success_utc": "2026-12-25T22:11:17.707875+00:00",
   "pending_notifications": [],
   "scheduled_scan": {
     "attempt": 1,
-    "date": "2026-12-25",
-    "started_at": "2026-12-25T07:00:00.000156+09:00"
+    "date": "2026-12-26",
+    "started_at": "2026-12-26T07:11:17.707875+09:00"
   },
   "schema_version": 1,
   "seen": {
@@ -539,6 +538,12 @@
       "selected_at": "2026-10-17T00:06:14.428879+00:00",
       "selection_type": "new",
       "title": "Hackathon on predictive modelling in systems pharmacology: design, implementation, and outcomes"
+    },
+    "doi:10.1371/journal.pcbi.1013078": {
+      "doi": "10.1371/journal.pcbi.1013078",
+      "selected_at": "2026-12-25T22:11:17.707875+00:00",
+      "selection_type": "historical",
+      "title": "One model to rule them all: Unification of voltage-gated potassium channel models via deep non-linear mixed effects modelling."
     },
     "doi:10.20944/preprints202609.0069.v1": {
       "doi": "10.20944/preprints202609.0069.v1",
@@ -1216,6 +1221,12 @@
       "selection_type": "historical",
       "title": "Predicting Ketamine Exposure in Pediatric Status Epilepticus: A Pharmacokinetic-Machine Learning Approach."
     },
+    "source:europe pmc:med:42044162": {
+      "doi": "10.1371/journal.pcbi.1013078",
+      "selected_at": "2026-12-25T22:11:17.707875+00:00",
+      "selection_type": "historical",
+      "title": "One model to rule them all: Unification of voltage-gated potassium channel models via deep non-linear mixed effects modelling."
+    },
     "source:europe pmc:med:42075378": {
       "doi": "10.3390/plants15081176",
       "selected_at": "2026-10-18T23:51:53.926881+00:00",
@@ -1484,6 +1495,12 @@
       "selected_at": "2026-12-21T23:15:25.126563+00:00",
       "selection_type": "new",
       "title": "Abstract Supplement: Public Health."
+    },
+    "source:europe pmc:ppr:ppr1009985": {
+      "doi": "10.1371/journal.pcbi.1013078",
+      "selected_at": "2026-12-25T22:11:17.707875+00:00",
+      "selection_type": "historical",
+      "title": "One model to rule them all: Unification of voltage-gated potassium channel models via deep non-linear mixed effects modelling."
     },
     "source:europe pmc:ppr:ppr1011419": {
       "doi": "10.1007/s10928-025-09982-7",
@@ -2168,6 +2185,12 @@
       "selection_type": "new",
       "title": "A Practical Tutorial on Physics-Informed Networks for Pharmacometrics and Quantitative Systems Pharmacology."
     },
+    "title:c2b35f920c456fda4459370d": {
+      "doi": "10.1371/journal.pcbi.1013078",
+      "selected_at": "2026-12-25T22:11:17.707875+00:00",
+      "selection_type": "historical",
+      "title": "One model to rule them all: Unification of voltage-gated potassium channel models via deep non-linear mixed effects modelling."
+    },
     "title:c302859c0079a8301022d03a": {
       "doi": "10.1002/psp4.70306",
       "notified_at": "2026-09-08T23:47:25.225052+00:00",
@@ -2367,21 +2390,21 @@
     }
   },
   "source_attempt_dates": {
-    "arxiv": "2026-12-25"
+    "arxiv": "2026-12-26"
   },
   "source_health": {
     "arxiv": {
-      "last_attempt_utc": "2026-12-24T22:00:00.000156+00:00",
+      "last_attempt_utc": "2026-12-25T22:11:17.707875+00:00",
       "records": 0,
       "status": "ok"
     },
     "crossref": {
-      "last_attempt_utc": "2026-12-24T22:00:00.000156+00:00",
-      "records": 4838,
+      "last_attempt_utc": "2026-12-25T22:11:17.707875+00:00",
+      "records": 5090,
       "status": "ok"
     },
     "europe_pmc": {
-      "last_attempt_utc": "2026-12-24T22:00:00.000156+00:00",
+      "last_attempt_utc": "2026-12-25T22:11:17.707875+00:00",
       "records": 2,
       "status": "ok"
     }
