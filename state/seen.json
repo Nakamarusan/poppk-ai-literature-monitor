@@ -1,23 +1,12 @@
 {
-  "last_delivery_date_jst": "2026-12-26",
-  "last_notification_url": "https://github.com/Nakamarusan/poppk-ai-literature-monitor/issues/138",
+  "last_delivery_date_jst": "2026-12-27",
+  "last_notification_url": "https://github.com/Nakamarusan/poppk-ai-literature-monitor/issues/139",
   "last_run": {
-    "archive": {
-      "cached_candidates_before": 7,
-      "completed_windows": 2,
-      "eligible_candidates": 7,
-      "exhausted": false,
-      "note": "Screening counts are per retrieved page; a record can recur across queries or split windows.",
-      "pending_windows": 1309,
-      "repeated_pages": 0,
-      "requests": 0,
-      "screening": {},
-      "split_windows": 0
-    },
-    "checked_at": "2026-12-26 07:11 JST",
+    "archive": {},
+    "checked_at": "2026-12-27 09:00 JST",
     "delivery_status": "sent",
     "notification_urls": [
-      "https://github.com/Nakamarusan/poppk-ai-literature-monitor/issues/138"
+      "https://github.com/Nakamarusan/poppk-ai-literature-monitor/issues/139"
     ],
     "recent_coverage": {
       "Crossref": {
@@ -37,26 +26,27 @@
       }
     },
     "recent_screening": {
-      "duplicates": 2440,
-      "excluded_publication_type": 152,
-      "missing_ai_evidence": 11,
-      "missing_pk_evidence": 2489,
-      "retrieved": 5092,
-      "unique": 2652
+      "duplicates": 2460,
+      "eligible_unreported": 1,
+      "excluded_publication_type": 166,
+      "missing_ai_evidence": 5,
+      "missing_pk_evidence": 2454,
+      "retrieved": 5086,
+      "unique": 2626
     },
     "selected_count": 1,
     "selection_status": "selected",
-    "selection_type": "historical",
+    "selection_type": "new",
     "source_status": "ok",
     "warnings": {}
   },
-  "last_selection_date_jst": "2026-12-26",
-  "last_success_utc": "2026-12-25T22:11:17.707875+00:00",
+  "last_selection_date_jst": "2026-12-27",
+  "last_success_utc": "2026-12-27T00:00:45.709221+00:00",
   "pending_notifications": [],
   "scheduled_scan": {
     "attempt": 1,
-    "date": "2026-12-26",
-    "started_at": "2026-12-26T07:11:17.707875+09:00"
+    "date": "2026-12-27",
+    "started_at": "2026-12-27T09:00:45.709221+09:00"
   },
   "schema_version": 1,
   "seen": {
@@ -227,6 +217,12 @@
       "selected_at": "2026-12-11T11:20:57.800380+00:00",
       "selection_type": "new",
       "title": "From Data Exploration to Model Refinement: Exploiting Large Language Model Reasoning Capability for Automatic Population PK Model-Building."
+    },
+    "doi:10.1002/psp4.70382": {
+      "doi": "10.1002/psp4.70382",
+      "selected_at": "2026-12-27T00:00:45.709221+00:00",
+      "selection_type": "new",
+      "title": "Parallax: Population‐Boosted Neural Amortized Inference for NLME Models"
     },
     "doi:10.1007/s00228-025-03874-y": {
       "doi": "10.1007/s00228-025-03874-y",
@@ -849,6 +845,12 @@
       "selected_at": "2026-11-04T01:50:00.370529+00:00",
       "selection_type": "new",
       "title": "Reframing QSP: AI-Driven Multi-Modal Data as a New Measurement Layer."
+    },
+    "source:crossref:10.1002/psp4.70382": {
+      "doi": "10.1002/psp4.70382",
+      "selected_at": "2026-12-27T00:00:45.709221+00:00",
+      "selection_type": "new",
+      "title": "Parallax: Population‐Boosted Neural Amortized Inference for NLME Models"
     },
     "source:crossref:10.1007/s10928-026-10080-5": {
       "doi": "10.1007/s10928-026-10080-5",
@@ -2293,6 +2295,12 @@
       "selection_type": "new",
       "title": "From Data Exploration to Model Refinement: Exploiting Large Language Model Reasoning Capability for Automatic Population PK Model-Building."
     },
+    "title:db51453be598007960d9b349": {
+      "doi": "10.1002/psp4.70382",
+      "selected_at": "2026-12-27T00:00:45.709221+00:00",
+      "selection_type": "new",
+      "title": "Parallax: Population‐Boosted Neural Amortized Inference for NLME Models"
+    },
     "title:dbe5a06a56910b81dc0cde29": {
       "doi": "10.1021/acs.molpharmaceut.4c01431",
       "selected_at": "2026-11-23T02:07:56.498764+00:00",
@@ -2390,22 +2398,22 @@
     }
   },
   "source_attempt_dates": {
-    "arxiv": "2026-12-26"
+    "arxiv": "2026-12-27"
   },
   "source_health": {
     "arxiv": {
-      "last_attempt_utc": "2026-12-25T22:11:17.707875+00:00",
+      "last_attempt_utc": "2026-12-27T00:00:45.709221+00:00",
       "records": 0,
       "status": "ok"
     },
     "crossref": {
-      "last_attempt_utc": "2026-12-25T22:11:17.707875+00:00",
-      "records": 5090,
+      "last_attempt_utc": "2026-12-27T00:00:45.709221+00:00",
+      "records": 5085,
       "status": "ok"
     },
     "europe_pmc": {
-      "last_attempt_utc": "2026-12-25T22:11:17.707875+00:00",
-      "records": 2,
+      "last_attempt_utc": "2026-12-27T00:00:45.709221+00:00",
+      "records": 1,
       "status": "ok"
     }
   }

@@ -2,16 +2,16 @@
 
 # PopPK × AI Methodology Literature Report
 
-Run time: 2026-12-26 07:11 JST
+Run time: 2026-12-27 09:00 JST
 Source retrieval: **Complete**
-New articles: **0**
-Archive selections: **1** (unreported papers published since 2020)
+New articles: **1**
+Archive selections: **0** (unreported papers published since 2020)
 
 Evidence basis: titles and abstracts are used for screening; all interpretations use the abstract only. Full text is not fetched.
 
 Source counts and warnings describe this run. Daily selections are retained when a later retry refreshes the report status.
 
-Recent-search records: Crossref 5090, Europe PMC 2, arXiv 0
+Recent-search records: Crossref 5085, Europe PMC 1, arXiv 0
 
 ## Selection and search coverage
 
@@ -24,42 +24,40 @@ Retrieval success does not mean that a paper was selected or that all literature
 - arXiv: 1 pages; 0 capped queries; 0 failed queries.
 
 Recent screening (one exclusion reason per unique record):
-- retrieved: 5092
-- unique: 2652
-- duplicates: 2440
-- excluded publication type: 152
-- missing pk evidence: 2489
-- missing ai evidence: 11
-
-Archive candidates available: 7; unvisited/unfinished windows: 1309; completed windows: 2.
-Unfinished date windows are resumed on the next eligible run. API cursors are not stored across days.
+- retrieved: 5086
+- unique: 2626
+- duplicates: 2460
+- excluded publication type: 166
+- missing pk evidence: 2454
+- missing ai evidence: 5
+- eligible unreported: 1
 
 
-## 1. [One model to rule them all: Unification of voltage-gated potassium channel models via deep non-linear mixed effects modelling.](https://europepmc.org/article/MED/42044162)
+## 1. [Parallax: Population‐Boosted Neural Amortized Inference for NLME Models](https://doi.org/10.1002/psp4.70382)
 
-- **Selection:** Archive article (2020+ fallback)
-- **Authors:** Linkevicius D, Chadwick A, Stefan MI, Sterratt DC
-- **Venue/source:** PLoS computational biology
-- **Publication date:** 2026-04-27
-- **DOI:** 10.1371/journal.pcbi.1013078
+- **Selection:** New article
+- **Authors:** Rahul K. Goyal, Sven Mensing, Holger Fröhlich, Sven Stodtmann
+- **Venue/source:** CPT: Pharmacometrics & Systems Pharmacology
+- **Publication date:** 2026-12-25
+- **DOI:** 10.1002/psp4.70382
 
 ### Abstract-only interpretation
 
-- **Prior limitation:** However, the construction of Hodgkin-Huxley-like (HH-like) models is generally complex and time consuming due to the number of parameters, their tuning and having to choose functional forms to model gating.
-- **Methodological contribution:** Not stated in the available abstract.
-- **What becomes possible:** Future work could include even more ion channels types within the scope of our unified model.
-- **Why it matters:** Not stated in the available abstract.
+- **Prior limitation:** Not stated in the available abstract.
+- **Methodological contribution:** We introduce Parallax, a population‐boosted amortized variational inference framework for NLME models that preserves accurate estimation of inter‐individual variability, residual unexplained variability, and per‐subject posterior uncertainty on rich and sparse datasets without linearization approximations or per‐subje…
+- **What becomes possible:** Individual predictions showed median absolute prediction error below 5% relative to NONMEM across all datasets, with Pearson's correlations exceeding 0.99.
+- **Why it matters:** The modular design of the Parallax architecture extends naturally to neural ODE and hybrid mechanistic‐neural architectures, positioning Parallax as an inference framework for next‐generation model‐informed drug development and patient care.
 
-- **Relevance score:** 30/100 — PK 10, AI 10, method 10, title intersection 0
+- **Relevance score:** 70/100 — PK 30, AI 10, method 30, title intersection 0
 - **Summary method:** Abstract-only extractive summary
 
 <details>
 <summary>Abstract and screening evidence</summary>
 
-- **Abstract:** Ion channels are essential for signal processing and propagation in neural cells. Voltage-gated ion channels permeable to potassium (K v ) form one of the most prominent channel families. Techniques used to model the voltage-dependent gating of K v channels date back to Hodgkin and Huxley (1952). Different K v types can display radically different kinetic properties, requiring different mathematical models. However, the construction of Hodgkin-Huxley-like (HH-like) models is generally complex and time consuming due to the number of parameters, their tuning and having to choose functional forms to model gating. In addition to the between-K v type heterogeneity, there can be significant within-K v type kinetic heterogeneity between different cells with genetically identical channels. Since HH-like models do not account for such variability, extensions to it are necessary. We use scientific machine learning (SciML), the integration of machine learning methodologies with existing scientific models, and non-linear mixed effects (NLME) modelling to bypass the limitations of HH-like modelling. NLME is a modelling methodology that takes into account both within- and between-subject variability. These tools allowed us to complement the HH-like modelling and construct a unified SciML HH-like model that fits the recordings from 20 different K v types. The unified SciML HH-like model prod…
-- **PopPK/pharmacometrics terms:** nlme
-- **AI/ML terms:** machine learning, scientific machine learning
-- **Method terms:** methodology, optimization
+- **Abstract:** ABSTRACT Nonlinear mixed‐effects (NLME) models are central to quantitative clinical pharmacology, yet classical estimators such as FOCE and SAEM are not well suited for structural models that incorporate high‐dimensional data, multiple biomarkers, and neural network components. We introduce Parallax, a population‐boosted amortized variational inference framework for NLME models that preserves accurate estimation of inter‐individual variability, residual unexplained variability, and per‐subject posterior uncertainty on rich and sparse datasets without linearization approximations or per‐subject iterative optimization. Two architectural innovations drive this architecture: population‐weighted residual inputs that decouple dosing history, covariate structure, and structural model from individual inference, and a whitened reparameterization that identifies the inter‐individual variability variance–covariance matrix through data rather than Kullback–Leibler divergence geometry. Parallax was validated on four population pharmacokinetic case studies spanning N = 12 healthy participants richly sampled dataset to N = 1470 oncology patients across various dose groups, indications, and nine clinical trials. Among 43 population parameters estimated across all case studies, 36 were within 10% of NONMEM estimates. Individual predictions showed median absolute prediction error below 5% relat…
+- **PopPK/pharmacometrics terms:** nlme, population pharmacokinetic, nonlinear mixed effects
+- **AI/ML terms:** neural network, neural ode
+- **Method terms:** inference, framework, estimation, optimization, architecture
 
 </details>
 

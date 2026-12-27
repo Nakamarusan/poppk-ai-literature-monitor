@@ -1,6 +1,92 @@
 {
   "articles": [
     {
+      "abstract": "ABSTRACT Nonlinear mixed‐effects (NLME) models are central to quantitative clinical pharmacology, yet classical estimators such as FOCE and SAEM are not well suited for structural models that incorporate high‐dimensional data, multiple biomarkers, and neural network components. We introduce Parallax, a population‐boosted amortized variational inference framework for NLME models that preserves accurate estimation of inter‐individual variability, residual unexplained variability, and per‐subject posterior uncertainty on rich and sparse datasets without linearization approximations or per‐subject iterative optimization. Two architectural innovations drive this architecture: population‐weighted residual inputs that decouple dosing history, covariate structure, and structural model from individual inference, and a whitened reparameterization that identifies the inter‐individual variability variance–covariance matrix through data rather than Kullback–Leibler divergence geometry. Parallax was validated on four population pharmacokinetic case studies spanning N = 12 healthy participants richly sampled dataset to N = 1470 oncology patients across various dose groups, indications, and nine clinical trials. Among 43 population parameters estimated across all case studies, 36 were within 10% of NONMEM estimates. Individual predictions showed median absolute prediction error below 5% relative to NONMEM across all datasets, with Pearson's correlations exceeding 0.99. Per‐subject posterior predictive check constitutes an additional diagnostic layer not readily available from classical point‐estimate methods. A study‐level holdout experiment on veliparib confirmed that the frozen amortized network generalizes to completely unseen clinical studies with near‐nominal posterior predictive coverage. The modular design of the Parallax architecture extends naturally to neural ODE and hybrid mechanistic‐neural architectures, positioning Parallax as an inference framework for next‐generation model‐informed drug development and patient care.",
+      "authors": [
+        "Rahul K. Goyal",
+        "Sven Mensing",
+        "Holger Fröhlich",
+        "Sven Stodtmann"
+      ],
+      "doi": "10.1002/psp4.70382",
+      "evidence": {
+        "abstract_terms": {
+          "ai": [
+            "neural network",
+            "neural ode"
+          ],
+          "method": [
+            "framework",
+            "estimation",
+            "inference",
+            "optimization",
+            "architecture"
+          ],
+          "pk": [
+            "population pharmacokinetic",
+            "nonlinear mixed effects",
+            "nlme"
+          ]
+        },
+        "basis": "abstract-only",
+        "terms": {
+          "ai": [
+            "neural network",
+            "neural ode"
+          ],
+          "method": [
+            "inference",
+            "framework",
+            "estimation",
+            "optimization",
+            "architecture"
+          ],
+          "pk": [
+            "nlme",
+            "population pharmacokinetic",
+            "nonlinear mixed effects"
+          ]
+        },
+        "title_terms": {
+          "ai": [],
+          "method": [
+            "inference"
+          ],
+          "pk": [
+            "nlme"
+          ]
+        }
+      },
+      "id": "doi:10.1002/psp4.70382",
+      "publication_date": "2026-12-25",
+      "reported_at": "2026-12-27 09:00 JST",
+      "score": {
+        "components": {
+          "ai": 10,
+          "intersection": 0,
+          "method": 30,
+          "pk": 30,
+          "total": 70
+        },
+        "priority": "High",
+        "total": 70
+      },
+      "selection_type": "new",
+      "sources": [
+        "Crossref"
+      ],
+      "summary": {
+        "contribution": "We introduce Parallax, a population‐boosted amortized variational inference framework for NLME models that preserves accurate estimation of inter‐individual variability, residual unexplained variability, and per‐subject posterior uncertainty on rich and sparse datasets without linearization approximations or per‐subje…",
+        "new_capability": "Individual predictions showed median absolute prediction error below 5% relative to NONMEM across all datasets, with Pearson's correlations exceeding 0.99.",
+        "prior_limitation": "Not stated in the available abstract.",
+        "significance": "The modular design of the Parallax architecture extends naturally to neural ODE and hybrid mechanistic‐neural architectures, positioning Parallax as an inference framework for next‐generation model‐informed drug development and patient care.",
+        "source": "Abstract-only extractive summary"
+      },
+      "title": "Parallax: Population‐Boosted Neural Amortized Inference for NLME Models",
+      "url": "https://doi.org/10.1002/psp4.70382",
+      "venue": "CPT: Pharmacometrics & Systems Pharmacology"
+    },
+    {
       "abstract": "Ion channels are essential for signal processing and propagation in neural cells. Voltage-gated ion channels permeable to potassium (K v ) form one of the most prominent channel families. Techniques used to model the voltage-dependent gating of K v channels date back to Hodgkin and Huxley (1952). Different K v types can display radically different kinetic properties, requiring different mathematical models. However, the construction of Hodgkin-Huxley-like (HH-like) models is generally complex and time consuming due to the number of parameters, their tuning and having to choose functional forms to model gating. In addition to the between-K v type heterogeneity, there can be significant within-K v type kinetic heterogeneity between different cells with genetically identical channels. Since HH-like models do not account for such variability, extensions to it are necessary. We use scientific machine learning (SciML), the integration of machine learning methodologies with existing scientific models, and non-linear mixed effects (NLME) modelling to bypass the limitations of HH-like modelling. NLME is a modelling methodology that takes into account both within- and between-subject variability. These tools allowed us to complement the HH-like modelling and construct a unified SciML HH-like model that fits the recordings from 20 different K v types. The unified SciML HH-like model produced closer fits to the data compared to a set of seven previous HH-like models and was able to represent the highly heterogeneous data from different cells. Our model may be the first step in producing a SciML foundation model for ion channels that would be capable of modelling the gating kinetics of any ion channel type. Author summary Ion channels are complex molecules embedded in the membranes of neurons – the cells responsible for signal propagation and processing in the brain. Ion channels can open and close in response to various types of stimuli, in particular the voltage difference across the cell membrane. Computational modelling, usage of mathematical techniques to represent a system and algorithmically solve for its dynamics, has been previously used to understand the dynamics of voltage-gated ion channels. However, computational modelling of voltage-gated ion channels requires costly and complex optimization routines to optimize their structure and parameters. We utilize two tools new to the modelling of voltage-gated ion channels – scientific machine learning and non-linear mixed effects modelling – to bypass some limitations associated with the existing methods. By using scientific machine learning and non-linear mixed effects modelling we were able to create a unified model capable of modelling the gating dynamics of 20 different ion channels. This is in stark contrast to the existing modelling approaches, where each channel requires its own model. Moreover, our unified model performed better than seven existing ion channel gating models. Therefore, the tools we used and the model we created is a significant step forward in facilitating the modelling of ion channel gating. Future work could include even more ion channels types within the scope of our unified model.",
       "authors": [
         "Linkevicius D",
@@ -9922,24 +10008,13 @@
       "venue": "Europe PMC"
     }
   ],
-  "last_scan_at": "2026-12-26 07:11 JST",
+  "last_scan_at": "2026-12-27 09:00 JST",
   "run_status": {
-    "archive": {
-      "cached_candidates_before": 7,
-      "completed_windows": 2,
-      "eligible_candidates": 7,
-      "exhausted": false,
-      "note": "Screening counts are per retrieved page; a record can recur across queries or split windows.",
-      "pending_windows": 1309,
-      "repeated_pages": 0,
-      "requests": 0,
-      "screening": {},
-      "split_windows": 0
-    },
-    "checked_at": "2026-12-26 07:11 JST",
+    "archive": {},
+    "checked_at": "2026-12-27 09:00 JST",
     "delivery_status": "sent",
     "notification_urls": [
-      "https://github.com/Nakamarusan/poppk-ai-literature-monitor/issues/138"
+      "https://github.com/Nakamarusan/poppk-ai-literature-monitor/issues/139"
     ],
     "recent_coverage": {
       "Crossref": {
@@ -9959,16 +10034,17 @@
       }
     },
     "recent_screening": {
-      "duplicates": 2440,
-      "excluded_publication_type": 152,
-      "missing_ai_evidence": 11,
-      "missing_pk_evidence": 2489,
-      "retrieved": 5092,
-      "unique": 2652
+      "duplicates": 2460,
+      "eligible_unreported": 1,
+      "excluded_publication_type": 166,
+      "missing_ai_evidence": 5,
+      "missing_pk_evidence": 2454,
+      "retrieved": 5086,
+      "unique": 2626
     },
     "selected_count": 1,
     "selection_status": "selected",
-    "selection_type": "historical",
+    "selection_type": "new",
     "source_status": "ok",
     "warnings": {}
   },
