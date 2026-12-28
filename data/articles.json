@@ -1,6 +1,75 @@
 {
   "articles": [
     {
+      "abstract": "Physics-informed machine learning (PIML) has emerged as a promising alternative to classical methods for predicting dynamical systems, offering faster and more generalizable solutions. However, existing models, including recurrent neural networks (RNNs), transformers, and neural operators, face challenges such as long-time integration, long-range dependencies, chaotic dynamics, and extrapolation, to name a few. To this end, this paper introduces state-space models implemented in Mamba for accurate and efficient dynamical system operator learning. Mamba addresses the limitations of existing architectures by dynamically capturing long-range dependencies and enhancing computational efficiency through reparameterization techniques. To extensively test Mamba and compare against another 11 baselines, we introduce several strict extrapolation testbeds that go beyond the standard interpolation benchmarks. We demonstrate Mamba's superior performance in both interpolation and challenging extrapolation tasks. Mamba consistently ranks among the top models while maintaining the lowest computational cost and exceptional extrapolation capabilities. Moreover, we demonstrate the good performance of Mamba for a real-world application in quantitative systems pharmacology for assessing the efficacy of drugs in tumor growth under limited data scenarios. Taken together, our findings highlight Mamba's potential as a powerful tool for advancing scientific machine learning in dynamical systems modeling. (The code will be available at https://github.com/zheyuanhu01/State_Space_Model_Neural_Operator upon acceptance.).",
+      "authors": [
+        "Hu Z",
+        "Daryakenari NA",
+        "Shen Q",
+        "Kawaguchi K",
+        "Karniadakis GE"
+      ],
+      "doi": "10.1016/j.neunet.2025.108496",
+      "evidence": {
+        "abstract_terms": {
+          "ai": [
+            "machine learning",
+            "scientific machine learning",
+            "physics informed"
+          ],
+          "method": [],
+          "pk": [
+            "quantitative systems pharmacology"
+          ]
+        },
+        "basis": "abstract-only",
+        "terms": {
+          "ai": [
+            "machine learning",
+            "scientific machine learning",
+            "physics informed"
+          ],
+          "method": [],
+          "pk": [
+            "quantitative systems pharmacology"
+          ]
+        },
+        "title_terms": {
+          "ai": [],
+          "method": [],
+          "pk": []
+        }
+      },
+      "id": "doi:10.1016/j.neunet.2025.108496",
+      "publication_date": "2025-12-19",
+      "reported_at": "2026-12-29 07:59 JST",
+      "score": {
+        "components": {
+          "ai": 10,
+          "intersection": 0,
+          "method": 10,
+          "pk": 10,
+          "total": 30
+        },
+        "priority": "Low",
+        "total": 30
+      },
+      "selection_type": "historical",
+      "sources": [
+        "Europe PMC"
+      ],
+      "summary": {
+        "contribution": "To extensively test Mamba and compare against another 11 baselines, we introduce several strict extrapolation testbeds that go beyond the standard interpolation benchmarks.",
+        "new_capability": "Not stated in the available abstract.",
+        "prior_limitation": "However, existing models, including recurrent neural networks (RNNs), transformers, and neural operators, face challenges such as long-time integration, long-range dependencies, chaotic dynamics, and extrapolation, to name a few.",
+        "significance": "Physics-informed machine learning (PIML) has emerged as a promising alternative to classical methods for predicting dynamical systems, offering faster and more generalizable solutions.",
+        "source": "Abstract-only extractive summary"
+      },
+      "title": "State-space models are accurate and efficient neural operators for dynamical systems.",
+      "url": "https://europepmc.org/article/MED/41447828",
+      "venue": "Neural networks : the official journal of the International Neural Network Society"
+    },
+    {
       "abstract": "Background: Antiviral therapies are widely used during pregnancy and are generally considered safe, pregnancy-specific severe safety signals continue to be observed in post-marketing pharmacovigilance data. These signals are rarely interpreted within an integrated mechanistic framework. Methods: We analysed pregnancy-related EudraVigilance reports (2015-2025) using a previously network-based pharmacovigilance framework. Established ADR clusters were treated as fixed phenotypes and integrated with in silico ADMET liabilities, literature-derived pregnancy pharmacokinetic/pharmacodynamic (PK/PD) parameters, polypharmacy and co-medication network metrics, and exploratory statistical, machine-learning, and exposure-liability analyses for mechanistic prioritisation. Results: Phenotype membership explained 22.3% of the variance in composite ADMET risk (intraclass correlation coefficient = 0.223; p p -10 ). One phenotype showed pronounced enrichment, with 13 antivirals over-represented. Polypharmacy strongly modified seriousness, with odds of serious outcomes increasing by ~5% per additional co-reported active drug (OR 1.05, 95% CI 1.04-1.05). A composite mechanistic vulnerability index showed moderate concordance with empirical burden (Spearman's ρ = 0.65), while regimen-level prioritisation of drug-drug interactions (DDIs) identified no high-priority combinations. Conclusions: Pregnancy-related antiviral ADRs cluster into reproducible phenotypes driven by mechanistic liability and system-level complexity, supporting mechanistically informed prioritisation and targeted pharmacometric follow-up.",
       "authors": [
         "Costa B",
@@ -10075,29 +10144,29 @@
       "venue": "Europe PMC"
     }
   ],
-  "last_scan_at": "2026-12-28 08:15 JST",
+  "last_scan_at": "2026-12-29 07:59 JST",
   "run_status": {
     "archive": {
-      "cached_candidates_before": 6,
+      "cached_candidates_before": 5,
       "completed_windows": 2,
-      "eligible_candidates": 6,
+      "eligible_candidates": 5,
       "exhausted": false,
       "note": "Screening counts are per retrieved page; a record can recur across queries or split windows.",
-      "pending_windows": 1328,
+      "pending_windows": 1347,
       "repeated_pages": 0,
       "requests": 0,
       "screening": {},
       "split_windows": 0
     },
-    "checked_at": "2026-12-28 08:15 JST",
+    "checked_at": "2026-12-29 07:59 JST",
     "delivery_status": "sent",
     "notification_urls": [
-      "https://github.com/Nakamarusan/poppk-ai-literature-monitor/issues/140"
+      "https://github.com/Nakamarusan/poppk-ai-literature-monitor/issues/141"
     ],
     "recent_coverage": {
       "Crossref": {
         "failed_queries": 0,
-        "limited_queries": 17,
+        "limited_queries": 14,
         "pages": 35
       },
       "Europe PMC": {
@@ -10113,12 +10182,12 @@
     },
     "recent_screening": {
       "already_reported": 1,
-      "duplicates": 2459,
-      "excluded_publication_type": 157,
-      "missing_ai_evidence": 5,
-      "missing_pk_evidence": 2449,
-      "retrieved": 5071,
-      "unique": 2612
+      "duplicates": 2506,
+      "excluded_publication_type": 132,
+      "missing_ai_evidence": 2,
+      "missing_pk_evidence": 2381,
+      "retrieved": 5022,
+      "unique": 2516
     },
     "selected_count": 1,
     "selection_status": "selected",

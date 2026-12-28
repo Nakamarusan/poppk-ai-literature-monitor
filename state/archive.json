@@ -1,14 +1,14 @@
 {
   "completed_windows": 2,
   "cycle_started": "2026-10-01",
-  "last_check": "2026-12-28",
+  "last_check": "2026-12-29",
   "last_run": {
-    "cached_candidates_before": 6,
+    "cached_candidates_before": 5,
     "completed_windows": 2,
-    "eligible_candidates": 6,
+    "eligible_candidates": 5,
     "exhausted": false,
     "note": "Screening counts are per retrieved page; a record can recur across queries or split windows.",
-    "pending_windows": 1328,
+    "pending_windows": 1347,
     "repeated_pages": 0,
     "requests": 0,
     "screening": {},
@@ -9310,28 +9310,142 @@
       "since": "2026-12-27",
       "source": "crossref",
       "until": "2026-12-28"
+    },
+    {
+      "content_type": "",
+      "query": "",
+      "since": "2026-12-29",
+      "source": "europe_pmc",
+      "until": "2026-12-29"
+    },
+    {
+      "content_type": "journal-article",
+      "query": "population pharmacokinetic machine learning",
+      "since": "2026-12-29",
+      "source": "crossref",
+      "until": "2026-12-29"
+    },
+    {
+      "content_type": "posted-content",
+      "query": "population pharmacokinetic machine learning",
+      "since": "2026-12-29",
+      "source": "crossref",
+      "until": "2026-12-29"
+    },
+    {
+      "content_type": "journal-article",
+      "query": "population pharmacokinetics artificial intelligence",
+      "since": "2026-12-29",
+      "source": "crossref",
+      "until": "2026-12-29"
+    },
+    {
+      "content_type": "posted-content",
+      "query": "population pharmacokinetics artificial intelligence",
+      "since": "2026-12-29",
+      "source": "crossref",
+      "until": "2026-12-29"
+    },
+    {
+      "content_type": "journal-article",
+      "query": "pharmacometrics machine learning",
+      "since": "2026-12-29",
+      "source": "crossref",
+      "until": "2026-12-29"
+    },
+    {
+      "content_type": "posted-content",
+      "query": "pharmacometrics machine learning",
+      "since": "2026-12-29",
+      "source": "crossref",
+      "until": "2026-12-29"
+    },
+    {
+      "content_type": "journal-article",
+      "query": "nonlinear mixed effects neural network pharmacokinetics",
+      "since": "2026-12-29",
+      "source": "crossref",
+      "until": "2026-12-29"
+    },
+    {
+      "content_type": "posted-content",
+      "query": "nonlinear mixed effects neural network pharmacokinetics",
+      "since": "2026-12-29",
+      "source": "crossref",
+      "until": "2026-12-29"
+    },
+    {
+      "content_type": "journal-article",
+      "query": "model informed precision dosing artificial intelligence",
+      "since": "2026-12-29",
+      "source": "crossref",
+      "until": "2026-12-29"
+    },
+    {
+      "content_type": "posted-content",
+      "query": "model informed precision dosing artificial intelligence",
+      "since": "2026-12-29",
+      "source": "crossref",
+      "until": "2026-12-29"
+    },
+    {
+      "content_type": "journal-article",
+      "query": "federated learning pharmacokinetics",
+      "since": "2026-12-29",
+      "source": "crossref",
+      "until": "2026-12-29"
+    },
+    {
+      "content_type": "posted-content",
+      "query": "federated learning pharmacokinetics",
+      "since": "2026-12-29",
+      "source": "crossref",
+      "until": "2026-12-29"
+    },
+    {
+      "content_type": "journal-article",
+      "query": "quantitative systems pharmacology machine learning",
+      "since": "2026-12-29",
+      "source": "crossref",
+      "until": "2026-12-29"
+    },
+    {
+      "content_type": "posted-content",
+      "query": "quantitative systems pharmacology machine learning",
+      "since": "2026-12-29",
+      "source": "crossref",
+      "until": "2026-12-29"
+    },
+    {
+      "content_type": "journal-article",
+      "query": "neural ordinary differential equation pharmacokinetics",
+      "since": "2026-12-29",
+      "source": "crossref",
+      "until": "2026-12-29"
+    },
+    {
+      "content_type": "posted-content",
+      "query": "neural ordinary differential equation pharmacokinetics",
+      "since": "2026-12-29",
+      "source": "crossref",
+      "until": "2026-12-29"
+    },
+    {
+      "content_type": "journal-article",
+      "query": "mechanistic machine learning pharmacometrics",
+      "since": "2026-12-29",
+      "source": "crossref",
+      "until": "2026-12-29"
+    },
+    {
+      "content_type": "posted-content",
+      "query": "mechanistic machine learning pharmacometrics",
+      "since": "2026-12-29",
+      "source": "crossref",
+      "until": "2026-12-29"
     }
   ],
   "pool": [
-    {
-      "abstract": "Background: Antiviral therapies are widely used during pregnancy and are generally considered safe, pregnancy-specific severe safety signals continue to be observed in post-marketing pharmacovigilance data. These signals are rarely interpreted within an integrated mechanistic framework. Methods: We analysed pregnancy-related EudraVigilance reports (2015-2025) using a previously network-based pharmacovigilance framework. Established ADR clusters were treated as fixed phenotypes and integrated with in silico ADMET liabilities, literature-derived pregnancy pharmacokinetic/pharmacodynamic (PK/PD) parameters, polypharmacy and co-medication network metrics, and exploratory statistical, machine-learning, and exposure-liability analyses for mechanistic prioritisation. Results: Phenotype membership explained 22.3% of the variance in composite ADMET risk (intraclass correlation coefficient = 0.223; p p -10 ). One phenotype showed pronounced enrichment, with 13 antivirals over-represented. Polypharmacy strongly modified seriousness, with odds of serious outcomes increasing by ~5% per additional co-reported active drug (OR 1.05, 95% CI 1.04-1.05). A composite mechanistic vulnerability index showed moderate concordance with empirical burden (Spearman's ρ = 0.65), while regimen-level prioritisation of drug-drug interactions (DDIs) identified no high-priority combinations. Conclusions: Pregnancy-related antiviral ADRs cluster into reproducible phenotypes driven by mechanistic liability and system-level complexity, supporting mechanistically informed prioritisation and targeted pharmacometric follow-up.",
-      "authors": [
-        "Costa B",
-        "Vale N"
-      ],
-      "date": "2026-03-11",
-      "doi": "10.3390/ph19030450",
-      "publication_type": "research-article, Journal Article",
-      "source_ids": [
-        "MED:41901296"
-      ],
-      "sources": [
-        "Europe PMC"
-      ],
-      "title": "From Pharmacovigilance Signals to Mechanistic Phenotypes: Integrating ADMET, PK/PD, and Network Context to Interpret Antiviral Safety in Pregnancy.",
-      "url": "https://europepmc.org/article/MED/41901296",
-      "venue": "Pharmaceuticals (Basel, Switzerland)"
-    },
     {
       "abstract": "Physics-informed machine learning (PIML) has emerged as a promising alternative to classical methods for predicting dynamical systems, offering faster and more generalizable solutions. However, existing models, including recurrent neural networks (RNNs), transformers, and neural operators, face challenges such as long-time integration, long-range dependencies, chaotic dynamics, and extrapolation, to name a few. To this end, this paper introduces state-space models implemented in Mamba for accurate and efficient dynamical system operator learning. Mamba addresses the limitations of existing architectures by dynamically capturing long-range dependencies and enhancing computational efficiency through reparameterization techniques. To extensively test Mamba and compare against another 11 baselines, we introduce several strict extrapolation testbeds that go beyond the standard interpolation benchmarks. We demonstrate Mamba's superior performance in both interpolation and challenging extrapolation tasks. Mamba consistently ranks among the top models while maintaining the lowest computational cost and exceptional extrapolation capabilities. Moreover, we demonstrate the good performance of Mamba for a real-world application in quantitative systems pharmacology for assessing the efficacy of drugs in tumor growth under limited data scenarios. Taken together, our findings highlight Mamba's potential as a powerful tool for advancing scientific machine learning in dynamical systems modeling. (The code will be available at https://github.com/zheyuanhu01/State_Space_Model_Neural_Operator upon acceptance.).",
       "authors": [
@@ -9443,5 +9557,5 @@
   ],
   "query_signature": "99c968c60adf51ea1aee6d9dd550c16617e33f3fec561936df509fd0d1063bcc",
   "schema_version": 1,
-  "through": "2026-12-28"
+  "through": "2026-12-29"
 }

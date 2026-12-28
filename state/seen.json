@@ -1,28 +1,28 @@
 {
-  "last_delivery_date_jst": "2026-12-28",
-  "last_notification_url": "https://github.com/Nakamarusan/poppk-ai-literature-monitor/issues/140",
+  "last_delivery_date_jst": "2026-12-29",
+  "last_notification_url": "https://github.com/Nakamarusan/poppk-ai-literature-monitor/issues/141",
   "last_run": {
     "archive": {
-      "cached_candidates_before": 6,
+      "cached_candidates_before": 5,
       "completed_windows": 2,
-      "eligible_candidates": 6,
+      "eligible_candidates": 5,
       "exhausted": false,
       "note": "Screening counts are per retrieved page; a record can recur across queries or split windows.",
-      "pending_windows": 1328,
+      "pending_windows": 1347,
       "repeated_pages": 0,
       "requests": 0,
       "screening": {},
       "split_windows": 0
     },
-    "checked_at": "2026-12-28 08:15 JST",
+    "checked_at": "2026-12-29 07:59 JST",
     "delivery_status": "sent",
     "notification_urls": [
-      "https://github.com/Nakamarusan/poppk-ai-literature-monitor/issues/140"
+      "https://github.com/Nakamarusan/poppk-ai-literature-monitor/issues/141"
     ],
     "recent_coverage": {
       "Crossref": {
         "failed_queries": 0,
-        "limited_queries": 17,
+        "limited_queries": 14,
         "pages": 35
       },
       "Europe PMC": {
@@ -38,12 +38,12 @@
     },
     "recent_screening": {
       "already_reported": 1,
-      "duplicates": 2459,
-      "excluded_publication_type": 157,
-      "missing_ai_evidence": 5,
-      "missing_pk_evidence": 2449,
-      "retrieved": 5071,
-      "unique": 2612
+      "duplicates": 2506,
+      "excluded_publication_type": 132,
+      "missing_ai_evidence": 2,
+      "missing_pk_evidence": 2381,
+      "retrieved": 5022,
+      "unique": 2516
     },
     "selected_count": 1,
     "selection_status": "selected",
@@ -51,13 +51,13 @@
     "source_status": "ok",
     "warnings": {}
   },
-  "last_selection_date_jst": "2026-12-28",
-  "last_success_utc": "2026-12-27T23:15:14.417545+00:00",
+  "last_selection_date_jst": "2026-12-29",
+  "last_success_utc": "2026-12-28T22:59:17.394876+00:00",
   "pending_notifications": [],
   "scheduled_scan": {
     "attempt": 1,
-    "date": "2026-12-28",
-    "started_at": "2026-12-28T08:15:14.417545+09:00"
+    "date": "2026-12-29",
+    "started_at": "2026-12-29T07:59:17.394876+09:00"
   },
   "schema_version": 1,
   "seen": {
@@ -347,6 +347,12 @@
       "doi": "10.1016/j.jiac.2026.103058",
       "notified_at": "2026-08-28T10:06:33.122254+00:00",
       "title": "Development and validation of machine learning model for selecting the optimal population pharmacokinetic model for vancomycin."
+    },
+    "doi:10.1016/j.neunet.2025.108496": {
+      "doi": "10.1016/j.neunet.2025.108496",
+      "selected_at": "2026-12-28T22:59:17.394876+00:00",
+      "selection_type": "historical",
+      "title": "State-space models are accurate and efficient neural operators for dynamical systems."
     },
     "doi:10.1021/acs.jcim.5c00107": {
       "doi": "10.1021/acs.jcim.5c00107",
@@ -1174,6 +1180,12 @@
       "selection_type": "historical",
       "title": "Predicting prolonged dalbavancin exposure using machine learning: a validated strategy for individualized redosing."
     },
+    "source:europe pmc:med:41447828": {
+      "doi": "10.1016/j.neunet.2025.108496",
+      "selected_at": "2026-12-28T22:59:17.394876+00:00",
+      "selection_type": "historical",
+      "title": "State-space models are accurate and efficient neural operators for dynamical systems."
+    },
     "source:europe pmc:med:41521293": {
       "doi": "10.1186/s13321-026-01152-2",
       "selected_at": "2026-10-05T00:22:56.559712+00:00",
@@ -1983,6 +1995,12 @@
       "selection_type": "historical",
       "title": "From Pharmacovigilance Signals to Mechanistic Phenotypes: Integrating ADMET, PK/PD, and Network Context to Interpret Antiviral Safety in Pregnancy."
     },
+    "title:6b4ffcd980f2dc1079eff9c3": {
+      "doi": "10.1016/j.neunet.2025.108496",
+      "selected_at": "2026-12-28T22:59:17.394876+00:00",
+      "selection_type": "historical",
+      "title": "State-space models are accurate and efficient neural operators for dynamical systems."
+    },
     "title:6b90cfdd1787bac5ccd036cb": {
       "doi": "10.1007/s13318-025-00942-7",
       "selected_at": "2026-11-24T05:42:22.080573+00:00",
@@ -2427,21 +2445,21 @@
     }
   },
   "source_attempt_dates": {
-    "arxiv": "2026-12-28"
+    "arxiv": "2026-12-29"
   },
   "source_health": {
     "arxiv": {
-      "last_attempt_utc": "2026-12-27T23:15:14.417545+00:00",
+      "last_attempt_utc": "2026-12-28T22:59:17.394876+00:00",
       "records": 0,
       "status": "ok"
     },
     "crossref": {
-      "last_attempt_utc": "2026-12-27T23:15:14.417545+00:00",
-      "records": 5069,
+      "last_attempt_utc": "2026-12-28T22:59:17.394876+00:00",
+      "records": 5020,
       "status": "ok"
     },
     "europe_pmc": {
-      "last_attempt_utc": "2026-12-27T23:15:14.417545+00:00",
+      "last_attempt_utc": "2026-12-28T22:59:17.394876+00:00",
       "records": 2,
       "status": "ok"
     }

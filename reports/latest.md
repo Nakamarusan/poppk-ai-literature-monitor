@@ -2,7 +2,7 @@
 
 # PopPK × AI Methodology Literature Report
 
-Run time: 2026-12-28 08:15 JST
+Run time: 2026-12-29 07:59 JST
 Source retrieval: **Complete**
 New articles: **0**
 Archive selections: **1** (unreported papers published since 2020)
@@ -11,7 +11,7 @@ Evidence basis: titles and abstracts are used for screening; all interpretations
 
 Source counts and warnings describe this run. Daily selections are retained when a later retry refreshes the report status.
 
-Recent-search records: Crossref 5069, Europe PMC 2, arXiv 0
+Recent-search records: Crossref 5020, Europe PMC 2, arXiv 0
 
 ## Selection and search coverage
 
@@ -20,36 +20,36 @@ Papers selected in this run: **1**
 Retrieval success does not mean that a paper was selected or that all literature was searched.
 
 - Europe PMC: 1 pages; 0 capped queries; 0 failed queries.
-- Crossref: 35 pages; 17 capped queries; 0 failed queries.
+- Crossref: 35 pages; 14 capped queries; 0 failed queries.
 - arXiv: 1 pages; 0 capped queries; 0 failed queries.
 
 Recent screening (one exclusion reason per unique record):
-- retrieved: 5071
-- unique: 2612
-- duplicates: 2459
+- retrieved: 5022
+- unique: 2516
+- duplicates: 2506
 - already reported: 1
-- excluded publication type: 157
-- missing pk evidence: 2449
-- missing ai evidence: 5
+- excluded publication type: 132
+- missing pk evidence: 2381
+- missing ai evidence: 2
 
-Archive candidates available: 6; unvisited/unfinished windows: 1328; completed windows: 2.
+Archive candidates available: 5; unvisited/unfinished windows: 1347; completed windows: 2.
 Unfinished date windows are resumed on the next eligible run. API cursors are not stored across days.
 
 
-## 1. [From Pharmacovigilance Signals to Mechanistic Phenotypes: Integrating ADMET, PK/PD, and Network Context to Interpret Antiviral Safety in Pregnancy.](https://europepmc.org/article/MED/41901296)
+## 1. [State-space models are accurate and efficient neural operators for dynamical systems.](https://europepmc.org/article/MED/41447828)
 
 - **Selection:** Archive article (2020+ fallback)
-- **Authors:** Costa B, Vale N
-- **Venue/source:** Pharmaceuticals (Basel, Switzerland)
-- **Publication date:** 2026-03-11
-- **DOI:** 10.3390/ph19030450
+- **Authors:** Hu Z, Daryakenari NA, Shen Q, Kawaguchi K, Karniadakis GE
+- **Venue/source:** Neural networks : the official journal of the International Neural Network Society
+- **Publication date:** 2025-12-19
+- **DOI:** 10.1016/j.neunet.2025.108496
 
 ### Abstract-only interpretation
 
-- **Prior limitation:** Not stated in the available abstract.
-- **Methodological contribution:** These signals are rarely interpreted within an integrated mechanistic framework.
-- **What becomes possible:** A composite mechanistic vulnerability index showed moderate concordance with empirical burden (Spearman's ρ = 0.65), while regimen-level prioritisation of drug-drug interactions (DDIs) identified no high-priority combinations.
-- **Why it matters:** Not stated in the available abstract.
+- **Prior limitation:** However, existing models, including recurrent neural networks (RNNs), transformers, and neural operators, face challenges such as long-time integration, long-range dependencies, chaotic dynamics, and extrapolation, to name a few.
+- **Methodological contribution:** To extensively test Mamba and compare against another 11 baselines, we introduce several strict extrapolation testbeds that go beyond the standard interpolation benchmarks.
+- **What becomes possible:** Not stated in the available abstract.
+- **Why it matters:** Physics-informed machine learning (PIML) has emerged as a promising alternative to classical methods for predicting dynamical systems, offering faster and more generalizable solutions.
 
 - **Relevance score:** 30/100 — PK 10, AI 10, method 10, title intersection 0
 - **Summary method:** Abstract-only extractive summary
@@ -57,10 +57,10 @@ Unfinished date windows are resumed on the next eligible run. API cursors are no
 <details>
 <summary>Abstract and screening evidence</summary>
 
-- **Abstract:** Background: Antiviral therapies are widely used during pregnancy and are generally considered safe, pregnancy-specific severe safety signals continue to be observed in post-marketing pharmacovigilance data. These signals are rarely interpreted within an integrated mechanistic framework. Methods: We analysed pregnancy-related EudraVigilance reports (2015-2025) using a previously network-based pharmacovigilance framework. Established ADR clusters were treated as fixed phenotypes and integrated with in silico ADMET liabilities, literature-derived pregnancy pharmacokinetic/pharmacodynamic (PK/PD) parameters, polypharmacy and co-medication network metrics, and exploratory statistical, machine-learning, and exposure-liability analyses for mechanistic prioritisation. Results: Phenotype membership explained 22.3% of the variance in composite ADMET risk (intraclass correlation coefficient = 0.223; p p -10 ). One phenotype showed pronounced enrichment, with 13 antivirals over-represented. Polypharmacy strongly modified seriousness, with odds of serious outcomes increasing by ~5% per additional co-reported active drug (OR 1.05, 95% CI 1.04-1.05). A composite mechanistic vulnerability index showed moderate concordance with empirical burden (Spearman's ρ = 0.65), while regimen-level prioritisation of drug-drug interactions (DDIs) identified no high-priority combinations. Conclusions: Pregn…
-- **PopPK/pharmacometrics terms:** pharmacometric
-- **AI/ML terms:** machine learning
-- **Method terms:** framework
+- **Abstract:** Physics-informed machine learning (PIML) has emerged as a promising alternative to classical methods for predicting dynamical systems, offering faster and more generalizable solutions. However, existing models, including recurrent neural networks (RNNs), transformers, and neural operators, face challenges such as long-time integration, long-range dependencies, chaotic dynamics, and extrapolation, to name a few. To this end, this paper introduces state-space models implemented in Mamba for accurate and efficient dynamical system operator learning. Mamba addresses the limitations of existing architectures by dynamically capturing long-range dependencies and enhancing computational efficiency through reparameterization techniques. To extensively test Mamba and compare against another 11 baselines, we introduce several strict extrapolation testbeds that go beyond the standard interpolation benchmarks. We demonstrate Mamba's superior performance in both interpolation and challenging extrapolation tasks. Mamba consistently ranks among the top models while maintaining the lowest computational cost and exceptional extrapolation capabilities. Moreover, we demonstrate the good performance of Mamba for a real-world application in quantitative systems pharmacology for assessing the efficacy of drugs in tumor growth under limited data scenarios. Taken together, our findings highlight Mamba…
+- **PopPK/pharmacometrics terms:** quantitative systems pharmacology
+- **AI/ML terms:** machine learning, scientific machine learning, physics informed
+- **Method terms:** None
 
 </details>
 
