@@ -1,38 +1,34 @@
 {
   "archive": {},
-  "checked_at": "2026-12-30 07:00 JST",
+  "checked_at": "2026-12-31 09:00 JST",
   "delivery_status": "sent",
   "notification_urls": [
-    "https://github.com/Nakamarusan/poppk-ai-literature-monitor/issues/142"
+    "https://github.com/Nakamarusan/poppk-ai-literature-monitor/issues/143"
   ],
   "recent_coverage": {
     "Crossref": {
       "failed_queries": 0,
-      "limited_queries": 14,
+      "limited_queries": 16,
       "pages": 35
     },
     "Europe PMC": {
       "failed_queries": 0,
       "limited_queries": 0,
       "pages": 1
-    },
-    "arXiv": {
-      "failed_queries": 0,
-      "limited_queries": 0,
-      "pages": 1
     }
   },
   "recent_screening": {
-    "already_reported": 2,
-    "duplicates": 2457,
-    "eligible_unreported": 2,
-    "excluded_publication_type": 136,
-    "missing_ai_evidence": 5,
-    "missing_pk_evidence": 2375,
-    "retrieved": 4977,
-    "unique": 2520
+    "already_reported": 4,
+    "duplicates": 2496,
+    "eligible_unreported": 1,
+    "excluded_publication_type": 143,
+    "missing_ai_evidence": 4,
+    "missing_pk_evidence": 2452,
+    "outside_publication_window": 1,
+    "retrieved": 5101,
+    "unique": 2605
   },
-  "selected_count": 2,
+  "selected_count": 1,
   "selection_status": "selected",
   "selection_type": "new",
   "source_status": "ok",
