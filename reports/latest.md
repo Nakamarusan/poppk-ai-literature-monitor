@@ -2,7 +2,7 @@
 
 # PopPK × AI Methodology Literature Report
 
-Run time: 2026-12-31 09:00 JST
+Run time: 2027-01-01 07:12 JST
 Source retrieval: **Complete**
 New articles: **1**
 Archive selections: **0** (unreported papers published since 2020)
@@ -11,7 +11,7 @@ Evidence basis: titles and abstracts are used for screening; all interpretations
 
 Source counts and warnings describe this run. Daily selections are retained when a later retry refreshes the report status.
 
-Recent-search records: Crossref 5094, Europe PMC 7
+Recent-search records: Crossref 5090, Europe PMC 9, arXiv 0
 
 ## Selection and search coverage
 
@@ -20,45 +20,46 @@ Papers selected in this run: **1**
 Retrieval success does not mean that a paper was selected or that all literature was searched.
 
 - Europe PMC: 1 pages; 0 capped queries; 0 failed queries.
-- Crossref: 35 pages; 16 capped queries; 0 failed queries.
+- Crossref: 35 pages; 15 capped queries; 0 failed queries.
+- arXiv: 1 pages; 0 capped queries; 0 failed queries.
 
 Recent screening (one exclusion reason per unique record):
-- retrieved: 5101
-- unique: 2605
-- duplicates: 2496
-- outside publication window: 1
-- already reported: 4
-- excluded publication type: 143
-- missing pk evidence: 2452
-- missing ai evidence: 4
+- retrieved: 5099
+- unique: 2584
+- duplicates: 2515
+- already reported: 5
+- missing method evidence: 2
 - eligible unreported: 1
+- excluded publication type: 129
+- missing pk evidence: 2441
+- missing ai evidence: 6
 
 
-## 1. [From model averaging to deep learning: precision dosing of amoxicillin in intensive care](https://doi.org/10.64898/2026.12.18.775225)
+## 1. [Beyond the Draw: How Agentic AI Lets Pharmacometricians Follow NONMEM's No-U-Turn Sampler Step by Step.](https://europepmc.org/article/MED/43254728)
 
 - **Selection:** New article
-- **Authors:** Mihaly Leiwolf, Nicolas Gregoire, Jean-Baptiste Woillard, Vincent Aranzana-Climent
-- **Venue/source:** []
-- **Publication date:** 2026-12-30
-- **DOI:** 10.64898/2026.12.18.775225
+- **Authors:** Li Y
+- **Venue/source:** Journal of clinical pharmacology
+- **Publication date:** 2027-01-01
+- **DOI:** 10.1002/jcph.70352
 
 ### Abstract-only interpretation
 
-- **Prior limitation:** Averaging and direct endpoint approaches (XGBoost, NN) had an accuracy (median absolute percentage error) of 4-20%, whereas, time series methods (LSTM, SMINN) in most cases, achieved slightly lower predictive performance, but in some instances, surpassed averaging and direct endpoint methods, especially NN.
-- **Methodological contribution:** Our objective was to compare and evaluate PopPK model averaging, ML (XGBoost) and DL (neural network (NN), long short-term memory (LSTM) network, semi-mechanistically informed neural network (SMINN)) a posteriori MIPD methods on simulated data based on their capacity to predict secondary PK parameters (AUC, Cmax, Cmin…
-- **What becomes possible:** SMINN's potential was demonstrated to compete with model averaging after further optimization.
-- **Why it matters:** Model averaging addresses the question of model selection for model-informed precision dosing (MIPD) by combining individual predictions from multiple population pharmacokinetic (PopPK) models.
+- **Prior limitation:** Bayesian estimation in NONMEM, particularly its Hamiltonian Monte Carlo implementation, METHOD = NUTS, remains uncommon in pharmacometric practice.
+- **Methodological contribution:** Not stated in the available abstract.
+- **What becomes possible:** This commentary illustrates how agentic AI can substantially lower the technical barrier to understanding how pharmacometric tools work, providing a practical route from NONMEM user to NONMEM expert through direct exploration and numerical verification.
+- **Why it matters:** Not stated in the available abstract.
 
-- **Relevance score:** 50/100 — PK 10, AI 30, method 10, title intersection 0
+- **Relevance score:** 70/100 — PK 10, AI 30, method 30, title intersection 0
 - **Summary method:** Abstract-only extractive summary
 
 <details>
 <summary>Abstract and screening evidence</summary>
 
-- **Abstract:** Model averaging addresses the question of model selection for model-informed precision dosing (MIPD) by combining individual predictions from multiple population pharmacokinetic (PopPK) models. Beyond model averaging, machine learning (ML) and deep learning (DL) methods with different levels of interpretability are increasingly explored for MIPD. Our objective was to compare and evaluate PopPK model averaging, ML (XGBoost) and DL (neural network (NN), long short-term memory (LSTM) network, semi-mechanistically informed neural network (SMINN)) a posteriori MIPD methods on simulated data based on their capacity to predict secondary PK parameters (AUC, Cmax, Cmin) for amoxicillin. Comparison of direct predictive performance is biased by the different level of complexity in the prediction tasks. Averaging and direct endpoint approaches (XGBoost, NN) had an accuracy (median absolute percentage error) of 4-20%, whereas, time series methods (LSTM, SMINN) in most cases, achieved slightly lower predictive performance, but in some instances, surpassed averaging and direct endpoint methods, especially NN. Time series methods, especially those which are ODE-based have better extrapolability and are more interpretable. In addition, SMINN can estimate primary PK parameters, and in most cases with higher accuracy and less bias compared to averaging. Although in most instances, SMINN was over…
-- **PopPK/pharmacometrics terms:** population pharmacokinetic, poppk, model informed precision dosing, mipd
-- **AI/ML terms:** deep learning, machine learning, neural network
-- **Method terms:** optimization, model selection
+- **Abstract:** Bayesian estimation in NONMEM, particularly its Hamiltonian Monte Carlo implementation, METHOD = NUTS, remains uncommon in pharmacometric practice. One reason is the sampler's limited transparency: Routine NONMEM outputs do not provide the per-iteration diagnostics familiar to Stan users, such as the number of leapfrog steps, tree depth, and step size. Two previous perspectives showed that agentic AI assistants enable modelers without Fortran experience to observe and even rewrite parts of NONMEM's estimation engine; here we turn to its Bayesian engine. A probe, generated by an agentic AI assistant through plain-language "vibe" programming dialogue, records the sampler's entries into the model code together with its internal state. The probe is confirmatory: It leaves the sampler and its settings untouched. In every iteration, the captured coordinates of the retained draw matched a trajectory point evaluated earlier through $PRED. Across warmup, the typical number of leapfrog steps per iteration fell from 63 to 7, without a proportional change in trajectory reach. Three scalars were identified as the dual-averaging controller's running acceptance-error statistic, current step size, and smoothed step size, with the corresponding recursion reproduced with a maximum relative error of 7 × 10 - 14 . The dialogue that produced the probe also supported understanding: The assistant ex…
+- **PopPK/pharmacometrics terms:** pharmacometric
+- **AI/ML terms:** agentic
+- **Method terms:** estimation
 
 </details>
 
