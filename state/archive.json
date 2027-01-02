@@ -1,30 +1,32 @@
 {
-  "completed_windows": 2,
+  "completed_windows": 3,
   "cycle_started": "2026-10-01",
-  "last_check": "2026-12-29",
+  "last_check": "2027-01-02",
   "last_run": {
-    "cached_candidates_before": 5,
-    "completed_windows": 2,
-    "eligible_candidates": 5,
+    "cached_candidates_before": 4,
+    "completed_windows": 3,
+    "eligible_candidates": 34,
     "exhausted": false,
     "note": "Screening counts are per retrieved page; a record can recur across queries or split windows.",
-    "pending_windows": 1347,
+    "pending_windows": 1384,
     "repeated_pages": 0,
-    "requests": 0,
-    "screening": {},
+    "requests": 1,
+    "screening": {
+      "already_reported": 3,
+      "duplicates": 3,
+      "eligible_unreported": 30,
+      "excluded_publication_type": 15,
+      "missing_method_evidence": 7,
+      "missing_pk_evidence": 1,
+      "retrieved": 59,
+      "unique": 56
+    },
     "split_windows": 0
   },
   "pending": [
     {
       "content_type": "",
       "query": "",
-      "since": "2024-01-01",
-      "source": "europe_pmc",
-      "until": "2024-12-31"
-    },
-    {
-      "content_type": "",
-      "query": "",
       "since": "2023-01-01",
       "source": "europe_pmc",
       "until": "2023-12-31"
@@ -9443,31 +9445,275 @@
       "since": "2026-12-29",
       "source": "crossref",
       "until": "2026-12-29"
+    },
+    {
+      "content_type": "",
+      "query": "",
+      "since": "2027-01-01",
+      "source": "europe_pmc",
+      "until": "2027-01-02"
+    },
+    {
+      "content_type": "",
+      "query": "",
+      "since": "2026-12-30",
+      "source": "europe_pmc",
+      "until": "2026-12-31"
+    },
+    {
+      "content_type": "journal-article",
+      "query": "population pharmacokinetic machine learning",
+      "since": "2027-01-01",
+      "source": "crossref",
+      "until": "2027-01-02"
+    },
+    {
+      "content_type": "posted-content",
+      "query": "population pharmacokinetic machine learning",
+      "since": "2027-01-01",
+      "source": "crossref",
+      "until": "2027-01-02"
+    },
+    {
+      "content_type": "journal-article",
+      "query": "population pharmacokinetics artificial intelligence",
+      "since": "2027-01-01",
+      "source": "crossref",
+      "until": "2027-01-02"
+    },
+    {
+      "content_type": "posted-content",
+      "query": "population pharmacokinetics artificial intelligence",
+      "since": "2027-01-01",
+      "source": "crossref",
+      "until": "2027-01-02"
+    },
+    {
+      "content_type": "journal-article",
+      "query": "pharmacometrics machine learning",
+      "since": "2027-01-01",
+      "source": "crossref",
+      "until": "2027-01-02"
+    },
+    {
+      "content_type": "posted-content",
+      "query": "pharmacometrics machine learning",
+      "since": "2027-01-01",
+      "source": "crossref",
+      "until": "2027-01-02"
+    },
+    {
+      "content_type": "journal-article",
+      "query": "nonlinear mixed effects neural network pharmacokinetics",
+      "since": "2027-01-01",
+      "source": "crossref",
+      "until": "2027-01-02"
+    },
+    {
+      "content_type": "posted-content",
+      "query": "nonlinear mixed effects neural network pharmacokinetics",
+      "since": "2027-01-01",
+      "source": "crossref",
+      "until": "2027-01-02"
+    },
+    {
+      "content_type": "journal-article",
+      "query": "model informed precision dosing artificial intelligence",
+      "since": "2027-01-01",
+      "source": "crossref",
+      "until": "2027-01-02"
+    },
+    {
+      "content_type": "posted-content",
+      "query": "model informed precision dosing artificial intelligence",
+      "since": "2027-01-01",
+      "source": "crossref",
+      "until": "2027-01-02"
+    },
+    {
+      "content_type": "journal-article",
+      "query": "federated learning pharmacokinetics",
+      "since": "2027-01-01",
+      "source": "crossref",
+      "until": "2027-01-02"
+    },
+    {
+      "content_type": "posted-content",
+      "query": "federated learning pharmacokinetics",
+      "since": "2027-01-01",
+      "source": "crossref",
+      "until": "2027-01-02"
+    },
+    {
+      "content_type": "journal-article",
+      "query": "quantitative systems pharmacology machine learning",
+      "since": "2027-01-01",
+      "source": "crossref",
+      "until": "2027-01-02"
+    },
+    {
+      "content_type": "posted-content",
+      "query": "quantitative systems pharmacology machine learning",
+      "since": "2027-01-01",
+      "source": "crossref",
+      "until": "2027-01-02"
+    },
+    {
+      "content_type": "journal-article",
+      "query": "neural ordinary differential equation pharmacokinetics",
+      "since": "2027-01-01",
+      "source": "crossref",
+      "until": "2027-01-02"
+    },
+    {
+      "content_type": "posted-content",
+      "query": "neural ordinary differential equation pharmacokinetics",
+      "since": "2027-01-01",
+      "source": "crossref",
+      "until": "2027-01-02"
+    },
+    {
+      "content_type": "journal-article",
+      "query": "mechanistic machine learning pharmacometrics",
+      "since": "2027-01-01",
+      "source": "crossref",
+      "until": "2027-01-02"
+    },
+    {
+      "content_type": "posted-content",
+      "query": "mechanistic machine learning pharmacometrics",
+      "since": "2027-01-01",
+      "source": "crossref",
+      "until": "2027-01-02"
+    },
+    {
+      "content_type": "journal-article",
+      "query": "population pharmacokinetic machine learning",
+      "since": "2026-12-30",
+      "source": "crossref",
+      "until": "2026-12-31"
+    },
+    {
+      "content_type": "posted-content",
+      "query": "population pharmacokinetic machine learning",
+      "since": "2026-12-30",
+      "source": "crossref",
+      "until": "2026-12-31"
+    },
+    {
+      "content_type": "journal-article",
+      "query": "population pharmacokinetics artificial intelligence",
+      "since": "2026-12-30",
+      "source": "crossref",
+      "until": "2026-12-31"
+    },
+    {
+      "content_type": "posted-content",
+      "query": "population pharmacokinetics artificial intelligence",
+      "since": "2026-12-30",
+      "source": "crossref",
+      "until": "2026-12-31"
+    },
+    {
+      "content_type": "journal-article",
+      "query": "pharmacometrics machine learning",
+      "since": "2026-12-30",
+      "source": "crossref",
+      "until": "2026-12-31"
+    },
+    {
+      "content_type": "posted-content",
+      "query": "pharmacometrics machine learning",
+      "since": "2026-12-30",
+      "source": "crossref",
+      "until": "2026-12-31"
+    },
+    {
+      "content_type": "journal-article",
+      "query": "nonlinear mixed effects neural network pharmacokinetics",
+      "since": "2026-12-30",
+      "source": "crossref",
+      "until": "2026-12-31"
+    },
+    {
+      "content_type": "posted-content",
+      "query": "nonlinear mixed effects neural network pharmacokinetics",
+      "since": "2026-12-30",
+      "source": "crossref",
+      "until": "2026-12-31"
+    },
+    {
+      "content_type": "journal-article",
+      "query": "model informed precision dosing artificial intelligence",
+      "since": "2026-12-30",
+      "source": "crossref",
+      "until": "2026-12-31"
+    },
+    {
+      "content_type": "posted-content",
+      "query": "model informed precision dosing artificial intelligence",
+      "since": "2026-12-30",
+      "source": "crossref",
+      "until": "2026-12-31"
+    },
+    {
+      "content_type": "journal-article",
+      "query": "federated learning pharmacokinetics",
+      "since": "2026-12-30",
+      "source": "crossref",
+      "until": "2026-12-31"
+    },
+    {
+      "content_type": "posted-content",
+      "query": "federated learning pharmacokinetics",
+      "since": "2026-12-30",
+      "source": "crossref",
+      "until": "2026-12-31"
+    },
+    {
+      "content_type": "journal-article",
+      "query": "quantitative systems pharmacology machine learning",
+      "since": "2026-12-30",
+      "source": "crossref",
+      "until": "2026-12-31"
+    },
+    {
+      "content_type": "posted-content",
+      "query": "quantitative systems pharmacology machine learning",
+      "since": "2026-12-30",
+      "source": "crossref",
+      "until": "2026-12-31"
+    },
+    {
+      "content_type": "journal-article",
+      "query": "neural ordinary differential equation pharmacokinetics",
+      "since": "2026-12-30",
+      "source": "crossref",
+      "until": "2026-12-31"
+    },
+    {
+      "content_type": "posted-content",
+      "query": "neural ordinary differential equation pharmacokinetics",
+      "since": "2026-12-30",
+      "source": "crossref",
+      "until": "2026-12-31"
+    },
+    {
+      "content_type": "journal-article",
+      "query": "mechanistic machine learning pharmacometrics",
+      "since": "2026-12-30",
+      "source": "crossref",
+      "until": "2026-12-31"
+    },
+    {
+      "content_type": "posted-content",
+      "query": "mechanistic machine learning pharmacometrics",
+      "since": "2026-12-30",
+      "source": "crossref",
+      "until": "2026-12-31"
     }
   ],
   "pool": [
-    {
-      "abstract": "Physics-informed machine learning (PIML) has emerged as a promising alternative to classical methods for predicting dynamical systems, offering faster and more generalizable solutions. However, existing models, including recurrent neural networks (RNNs), transformers, and neural operators, face challenges such as long-time integration, long-range dependencies, chaotic dynamics, and extrapolation, to name a few. To this end, this paper introduces state-space models implemented in Mamba for accurate and efficient dynamical system operator learning. Mamba addresses the limitations of existing architectures by dynamically capturing long-range dependencies and enhancing computational efficiency through reparameterization techniques. To extensively test Mamba and compare against another 11 baselines, we introduce several strict extrapolation testbeds that go beyond the standard interpolation benchmarks. We demonstrate Mamba's superior performance in both interpolation and challenging extrapolation tasks. Mamba consistently ranks among the top models while maintaining the lowest computational cost and exceptional extrapolation capabilities. Moreover, we demonstrate the good performance of Mamba for a real-world application in quantitative systems pharmacology for assessing the efficacy of drugs in tumor growth under limited data scenarios. Taken together, our findings highlight Mamba's potential as a powerful tool for advancing scientific machine learning in dynamical systems modeling. (The code will be available at https://github.com/zheyuanhu01/State_Space_Model_Neural_Operator upon acceptance.).",
-      "authors": [
-        "Hu Z",
-        "Daryakenari NA",
-        "Shen Q",
-        "Kawaguchi K",
-        "Karniadakis GE"
-      ],
-      "date": "2025-12-19",
-      "doi": "10.1016/j.neunet.2025.108496",
-      "publication_type": "Journal Article",
-      "source_ids": [
-        "MED:41447828"
-      ],
-      "sources": [
-        "Europe PMC"
-      ],
-      "title": "State-space models are accurate and efficient neural operators for dynamical systems.",
-      "url": "https://europepmc.org/article/MED/41447828",
-      "venue": "Neural networks : the official journal of the International Neural Network Society"
-    },
     {
       "abstract": "Model-informed precision dosing (MIPD) utilizes pharmacokinetic/pharmacodynamic (PK/PD) models to optimize drug therapy. However, conventional MIPD often requires manual simulation and regimen selection, which are time-consuming and demand specialized expertise. Reinforcement learning (RL), in which an agent learns optimal decisions through iterative interactions with an environment, offers a scalable and automated alternative. In this study, we developed a model-informed Deep Q-Network (DQN) to personalize infliximab dosing for patients with Crohn's disease. The DQN was trained in a simulation environment incorporating a population PK model, inter-individual variability, and assay error. Virtual patients with randomly and independently sampled covariates from log-normal distributions were used to explore dosing strategies at Infusions 1, 3, and 4. Doses ranged from 1 to 10 mg/kg at Infusion 1 and from 1 to 20 mg/kg thereafter, with intervals of 4-12 weeks. The reward function prioritized achieving trough concentrations of 18-26 μg/mL before Infusion 3 and 5-10 μg/mL before Infusions 4 and 5, while penalizing overtreatment and additional infusions. The DQN policy converged after 80,000 episodes, yielding target attainment probabilities (PTAs) of 92.9% and 98.4% at Infusions 4 and 5, respectively, in 1000 virtual patients. High doses (11-20 mg/kg) were selected in only 0.2% of cases. At Infusion 4, 66.8% of patients received an 8-week interval, and 57.3% at Infusion 5. Retrospective real-world validation showed that patients whose actual doses matched DQN recommendations had trough levels significantly closer to target ranges. These findings support the feasibility of using DQN-based agents to enhance and automate infliximab individualized dosing in pediatric populations.",
       "authors": [
@@ -9553,9 +9799,738 @@
       "title": "Uncovering Population PK Covariates from VAE-Generated Latent Spaces.",
       "url": "https://europepmc.org/article/MED/41336851",
       "venue": "Annual International Conference of the IEEE Engineering in Medicine and Biology Society. IEEE Engineering in Medicine and Biology Society. Annual International Conference"
+    },
+    {
+      "abstract": "Current treatment recommendations mainly rely on rule-based protocols defined from evidence-based clinical guidelines, which are difficult to adapt for high-risk patients such as those with renal impairment. Consequently, unsuccessful therapies and the occurrence of adverse drug reactions are common. Within the context of personalized medicine, that tries to deliver the right treatment dose to maximize efficacy and minimize toxicity, the concept of model-informed precision dosing proposes the use of mechanistic models, like physiologically based pharmacokinetic (PBPK) modeling, to predict drug regimes outcomes. Nonetheless, PBPK models have limited capability when computing patients' centric optimized drug doses. Consequently, reinforcement learning (RL) has been previously used to personalize drug dosage. In this work we propose the first PBPK and RL-based precision dosing system for an orally taken drug (benazepril) considering a virtual population of patients with renal disease. Population based PBPK modeling is used in combination with RL for obtaining patient tailored dose regimes. We also perform patient stratification and feature selection to better handle dose tailoring problems. Based on patients' characteristics with best predictive capabilities, benazepril dose regimes are obtained for a population with features' diversity. Obtained regimes are evaluated based on PK parameters considered. Results show that the proof-of-concept approach herein is capable of learning good dosing regimes for most patients. The use of a PopPBPK model allowed to account for intervariability of patient characteristics and be more inclusive considering also non-frequent patients. Impact analysis of patients' features reveals that renal impairment is the main driver affecting RL capabilities.",
+      "authors": [
+        "Vigueras G",
+        "Muñoz-Gil L",
+        "Reinisch V",
+        "Pinto JT"
+      ],
+      "date": "2024-12-11",
+      "doi": "10.1007/s10928-024-09953-4",
+      "publication_type": "Research Support, Non-U.S. Gov't, Journal Article",
+      "source_ids": [
+        "MED:39663294"
+      ],
+      "sources": [
+        "Europe PMC"
+      ],
+      "title": "A PopPBPK-RL approach for precision dosing of benazepril in renal impaired patients.",
+      "url": "https://europepmc.org/article/MED/39663294",
+      "venue": "Journal of pharmacokinetics and pharmacodynamics"
+    },
+    {
+      "abstract": "The pharmaceutical industry has increasingly adopted model-informed drug discovery and development (MID3) to enhance productivity in drug discovery and development. Quantitative systems pharmacology (QSP), which integrates drug action mechanisms and disease complexities to predict clinical endpoints and biomarkers is central to MID3. QSP modeling has proven successful in metabolic and cardiovascular diseases and has expanded into oncology, immunotherapy, and infectious diseases. Despite its benefits, QSP model validation through clinical trial simulations using virtual patients (VPs) is challenging because of parameter variability and high computational costs. To address these challenges, this study proposes a hybrid method that combines Bayesian optimization with machine learning for efficient parameter screening. Our approach achieved an acceptance rate of 27.5% in QSP simulations, which is in sharp contrast with the 2.5% rate of conventional random search methods, indicating more than 10-fold improvement in efficiency. By facilitating faster and more diverse VPs generation, this method promises to advance clinical trial simulations and accelerate drug development in pharmaceutical research.",
+      "authors": [
+        "Iwata H",
+        "Saito R"
+      ],
+      "date": "2024-12-04",
+      "doi": "10.1002/psp4.13288",
+      "publication_type": "research-article, Journal Article",
+      "source_ids": [
+        "MED:39630593"
+      ],
+      "sources": [
+        "Europe PMC"
+      ],
+      "title": "Accelerating virtual patient generation with a Bayesian optimization and machine learning surrogate model.",
+      "url": "https://europepmc.org/article/MED/39630593",
+      "venue": "CPT: pharmacometrics & systems pharmacology"
+    },
+    {
+      "abstract": "Neural ordinary differential equations (NODEs) are an emerging machine learning (ML) method to model pharmacometric (PMX) data. Combining mechanism-based components to describe \"known parts\" and neural networks to learn \"unknown parts\" is a promising ML-based PMX approach. In this work, the implementation of low-dimensional NODEs in two widely applied PMX software packages (Monolix and NONMEM) is explained. Inter-individual variability is introduced to NODEs and proposals for the practical implementation of NODEs in such software are presented. The potential of such implementations is shown on various demonstrational datasets available in the Monolix model library, including pharmacokinetic (PK), pharmacodynamic (PD), target-mediated drug disposition (TMDD), and survival analyses. All datasets were fitted with NODEs in Monolix and NONMEM and showed comparable results to classical modeling approaches. Model codes for demonstrated PK, PKPD, TMDD applications are made available, allowing a reproducible and straight-forward implementation of NODEs in available PMX software packages.",
+      "authors": [
+        "Bräm DS",
+        "Steiert B",
+        "Pfister M",
+        "Steffens B",
+        "Koch G"
+      ],
+      "date": "2024-11-17",
+      "doi": "10.1002/psp4.13265",
+      "publication_type": "other, Journal Article",
+      "source_ids": [
+        "MED:39552211"
+      ],
+      "sources": [
+        "Europe PMC"
+      ],
+      "title": "Low-dimensional neural ordinary differential equations accounting for inter-individual variability implemented in Monolix and NONMEM.",
+      "url": "https://europepmc.org/article/MED/39552211",
+      "venue": "CPT: pharmacometrics & systems pharmacology"
+    },
+    {
+      "abstract": "Abstract Background The pharmacokinetics of vancomycin exhibit significant interindividual variability, particularly among elderly patients. This study aims to develop a predictive model that integrates machine learning with population pharmacokinetics (popPK) to facilitate personalized medication management for this demographic. Methods A retrospective analysis incorporating 33 variables, including popPK parameters such as clearance and volume of distribution. A combination of multiple algorithms and Shapley Additive Explanations was utilized for feature selection to identify the most influential factors affecting drug concentrations. Results Models incorporating popPK parameters consistently outperformed those without. Our final ensemble model, composed of support vector regression, light gradient boosting machine, and categorical boosting in a 6:3:1 ratio, included 16 optimized variables. This model demonstrated superior predictive accuracy compared to models utilizing all variables, with validation metrics including an R ² of 0.635, mean square error of 4.067, mean absolute error of 29.877, absolute accuracy within ± 5 mg/L of 64.86%, and relative accuracy within ± 30% of 75.68%. Conclusions This study presents a rapid and cost-effective predictive model for estimating vancomycin plasma concentrations in elderly patients. The model offers a valuable tool for clinicians to accurately determine effective plasma concentration ranges and tailor individualized dosing regimens, thereby enhancing therapeutic outcomes and safety.",
+      "authors": [
+        "Ma P",
+        "Ma H",
+        "Liu R",
+        "Wen H",
+        "Li H",
+        "Huang Y",
+        "Li Y",
+        "Xiong L",
+        "Xie L",
+        "Wang Q"
+      ],
+      "date": "2024-11-08",
+      "doi": "10.1038/s41598-024-78558-1",
+      "publication_type": "research-article, Journal Article",
+      "source_ids": [
+        "MED:39511378",
+        "PPR:PPR867100"
+      ],
+      "sources": [
+        "Europe PMC",
+        "Europe PMC"
+      ],
+      "title": "Prediction of vancomycin plasma concentration in elderly patients based on multi-algorithm mining combined with population pharmacokinetics.",
+      "url": "https://europepmc.org/article/MED/39511378",
+      "venue": "Scientific reports"
+    },
+    {
+      "abstract": "Background Teicoplanin has been widely used in patients with infections caused by Staphylococcus aureus, especially for critically ill patients. The pharmacokinetics (PK) of teicoplanin vary between individuals and within the same individual. We aim to establish a prediction model via a combination of machine learning and population PK (PPK) to support personalized medication decisions for critically ill patients. Methods A retrospective study was performed incorporating 33 variables, including PPK parameters (clearance and volume of distribution). Multiple algorithms and Shapley additive explanations were employed for feature selection of variables to determine the strongest driving factors. Results The performance of each algorithm with PPK parameters was superior to that without PPK parameters. The composition of support vector regression, categorical boosting and a backpropagation neural network (7:2:1) with the highest R2 (0.809) was determined as the final ensemble model. The model included 15 variables after feature selection, of which the predictive performance was superior to that of models considering all variables or using only PPK. The R2, mean absolute error, mean squared error, absolute accuracy (±5 mg/L) and relative accuracy (±30%) of external validation were 0.649, 3.913, 28.347, 76.12% and 76.12%, respectively. Conclusions Our study offers a non-invasive, fast and cost-effective prediction model of teicoplanin plasma concentration in critically ill patients. The model serves as a fundamental tool for clinicians to determine the effective plasma concentration range of teicoplanin and formulate individualized dosing regimens accordingly.",
+      "authors": [
+        "Ma P",
+        "Shang S",
+        "Liu R",
+        "Dong Y",
+        "Wu J",
+        "Gu W",
+        "Yu M",
+        "Liu J",
+        "Li Y",
+        "Chen Y"
+      ],
+      "date": "2024-11-01",
+      "doi": "10.1093/jac/dkae292",
+      "publication_type": "Research Support, Non-U.S. Gov't, Journal Article",
+      "source_ids": [
+        "MED:39207798"
+      ],
+      "sources": [
+        "Europe PMC"
+      ],
+      "title": "Prediction of teicoplanin plasma concentration in critically ill patients: a combination of machine learning and population pharmacokinetics.",
+      "url": "https://europepmc.org/article/MED/39207798",
+      "venue": "The Journal of antimicrobial chemotherapy"
+    },
+    {
+      "abstract": "Patients with metastatic triple-negative breast cancer (TNBC) show variable responses to PD-1 inhibition. Efficient patient selection by predictive biomarkers would be desirable but is hindered by the limited performance of existing biomarkers. Here, we leveraged in silico patient cohorts generated using a quantitative systems pharmacology model of metastatic TNBC, informed by transcriptomic and clinical data, to explore potential ways to improve patient selection. We evaluated and quantified the performance of 90 biomarker candidates, including various cellular and molecular species, at different cutoffs by a cutoff-based biomarker testing algorithm combined with machine learning-based feature selection. Combinations of pretreatment biomarkers improved the specificity compared to single biomarkers at the cost of reduced sensitivity. On the other hand, early on-treatment biomarkers, such as the relative change in tumor diameter from baseline measured at two weeks after treatment initiation, achieved remarkably higher sensitivity and specificity. Further, blood-based biomarkers had a comparable ability to tumor- or lymph node-based biomarkers in identifying a subset of responders, potentially suggesting a less invasive way for patient selection.",
+      "authors": [
+        "Arulraj T",
+        "Wang H",
+        "Deshpande A",
+        "Varadhan R",
+        "Emens LA",
+        "Jaffee EM",
+        "Fertig EJ",
+        "Santa-Maria CA",
+        "Popel AS"
+      ],
+      "date": "2024-10-28",
+      "doi": "10.1073/pnas.2410911121",
+      "publication_type": "research-article, Journal Article, Research Support, N.I.H., Extramural",
+      "source_ids": [
+        "MED:39467131",
+        "PPR:PPR856359"
+      ],
+      "sources": [
+        "Europe PMC",
+        "Europe PMC"
+      ],
+      "title": "Virtual patient analysis identifies strategies to improve the performance of predictive biomarkers for PD-1 blockade.",
+      "url": "https://europepmc.org/article/MED/39467131",
+      "venue": "Proceedings of the National Academy of Sciences of the United States of America"
+    },
+    {
+      "abstract": "Population pharmacokinetic (PK) modeling serves as the cornerstone for understanding drug behavior within a specific population. It integrates subject covariates to elucidate the variability in PK parameters, thus enhancing predictive accuracy. However, covariate modeling within this framework can be intricate and time-consuming due to the often obscure structural relationship between covariates and PK parameters. Previous attempts, such as deep compartment modeling (DCM), aimed to streamline this process using machine learning techniques. Nonetheless, DCM fell short in assessing residual errors and interindividual variability (IIV), potentially leading to model misspecification and overfitting. Furthermore, DCM lacked the ability to quantify model uncertainty. To address these limitations, we introduce hierarchical deep compartment modeling (HDCM) as an advancement of DCM. HDCM harnesses machine learning to discern the interplay between covariates and PK parameters while simultaneously evaluating diverse levels of random effects and quantifying uncertainty through Bayesian inference. This tutorial provides a comprehensive application of the HDCM workflow using open-source Julia tools.",
+      "authors": [
+        "Elmokadem A",
+        "Wiens M",
+        "Knab T",
+        "Utsey K",
+        "Callisto SP",
+        "Kirouac D"
+      ],
+      "date": "2024-10-01",
+      "doi": "10.1111/cts.70045",
+      "publication_type": "other, Research Support, Non-U.S. Gov't, Journal Article",
+      "source_ids": [
+        "MED:39402751"
+      ],
+      "sources": [
+        "Europe PMC"
+      ],
+      "title": "Hierarchical deep compartment modeling: A workflow to leverage machine learning and Bayesian inference for hierarchical pharmacometric modeling.",
+      "url": "https://europepmc.org/article/MED/39402751",
+      "venue": "Clinical and translational science"
+    },
+    {
+      "abstract": "In the context of in silico clinical trials, mechanistic computer models for pathophysiology and pharmacology (here Quantitative Systems Pharmacology models, QSP) can greatly support the decision making for drug candidates and elucidate the (potential) response of patients to existing and novel treatments. These models are built on disease mechanisms and then parametrized using (clinical study) data. Clinical variability among patients is represented by alternative model parameterizations, called virtual patients. Despite the complexity of disease modeling itself, using individual patient data to build these virtual patients is particularly challenging given the high-dimensional, potentially sparse and noisy clinical trial data. In this work, we investigate the applicability of simulation-based inference (SBI), an advanced probabilistic machine learning approach, for virtual patient generation from individual patient data and we develop and evaluate the concept of nearest patient fits (SBI NPF), which further enhances the fitting performance. At the example of rheumatoid arthritis where prediction of treatment response is notoriously difficult, our experiments demonstrate that the SBI approaches can capture large inter-patient variability in clinical data and can compete with standard fitting methods in the field. Moreover, since SBI learns a probability distribution over the virtual patient parametrization, it naturally provides the probability for alternative parametrizations. The learned distributions allow us to generate highly probable alternative virtual patient populations for rheumatoid arthritis, which could potentially enhance the assessment of drug candidates if used for in silico trials.",
+      "authors": [
+        "Paul N",
+        "Karamitsou V",
+        "Giegerich C",
+        "Sadeghi A",
+        "Lücke M",
+        "Wagenhuber B",
+        "Kister A",
+        "Rehberg M"
+      ],
+      "date": "2024-09-12",
+      "doi": "10.3389/fsysb.2024.1444912",
+      "publication_type": "methods-article, Journal Article",
+      "source_ids": [
+        "MED:40809131"
+      ],
+      "sources": [
+        "Europe PMC"
+      ],
+      "title": "Building virtual patients using simulation-based inference.",
+      "url": "https://europepmc.org/article/MED/40809131",
+      "venue": "Frontiers in systems biology"
+    },
+    {
+      "abstract": "Intravenous ganciclovir and oral valganciclovir display significant variability in ganciclovir pharmacokinetics, particularly in children. Therapeutic drug monitoring currently relies on the area under the concentration-time (AUC). Machine-learning (ML) algorithms represent an interesting alternative to Maximum-a-Posteriori Bayesian-estimators for AUC estimation. The goal of our study was to develop and validate an ML-based limited sampling strategy (LSS) approach to determine ganciclovir AUC 0-24 after administration of either intravenous ganciclovir or oral valganciclovir in children. Pharmacokinetic parameters from four published population pharmacokinetic models, in addition to the World Health Organization growth curve for children, were used in the mrgsolve R package to simulate 10,800 pharmacokinetic profiles of children. Different ML algorithms were trained to predict AUC 0-24 based on different combinations of two or three samples. Performances were evaluated in a simulated test set and in an external data set of real patients. The best estimation performances in the test set were obtained with the Xgboost algorithm using a 2 and 6 hours post dose LSS for oral valganciclovir (relative mean prediction error [rMPE] = 0.4% and relative root mean square error [rRMSE] = 5.7%) and 0 and 2 hours post dose LSS for intravenous ganciclovir (rMPE = 0.9% and rRMSE = 12.4%). In the external data set, the performance based on these two sample LSS was acceptable: rMPE = 0.2% and rRMSE = 16.5% for valganciclovir and rMPE = -9.7% and rRMSE = 17.2% for intravenous ganciclovir. The Xgboost algorithm developed resulted in a clinically relevant individual estimation using only two blood samples. This will improve the implementation of AUC-targeted ganciclovir therapeutic drug monitoring in children.",
+      "authors": [
+        "Ponthier L",
+        "Franck B",
+        "Autmizguine J",
+        "Labriffe M",
+        "Ovetchkine P",
+        "Marquet P",
+        "Åsberg A",
+        "Woillard J-B"
+      ],
+      "date": "2024-08-28",
+      "doi": "10.1128/aac.00860-24",
+      "publication_type": "research-article, Journal Article",
+      "source_ids": [
+        "MED:39194260"
+      ],
+      "sources": [
+        "Europe PMC"
+      ],
+      "title": "Application of machine-learning models to predict the ganciclovir and valganciclovir exposure in children using a limited sampling strategy.",
+      "url": "https://europepmc.org/article/MED/39194260",
+      "venue": "Antimicrobial agents and chemotherapy"
+    },
+    {
+      "abstract": "The generation of synthetic patient data that reflect the statistical properties of real data plays a fundamental role in today's world because of its potential to (i) be enable proprietary data access for statistical and research purposes and (ii) increase available data (e.g., in low-density regions-i.e., for patients with under-represented characteristics). Generative methods employ a family of solutions for generating synthetic data. The objective of this research is to benchmark numerous state-of-the-art deep-learning generative methods across different scenarios and clinical datasets comprising patient covariates and several pharmacokinetic/pharmacodynamic endpoints. We did this by implementing various probabilistic models aimed at generating synthetic data, such as the Multi-layer Perceptron Conditioning Generative Adversarial Neural Network (MLP cGAN), Time-series Generative Adversarial Networks (TimeGAN), and a more traditional approach like Probabilistic Autoregressive (PAR). We evaluated their performance by calculating discriminative and predictive scores. Furthermore, we conducted comparisons between the distributions of real and synthetic data using Kolmogorov-Smirnov and Chi-square statistical tests, focusing respectively on covariate and output variables of the models. Lastly, we employed pharmacometrics-related metric to enhance interpretation of our results specific to our investigated scenarios. Results indicate that multi-layer perceptron-based conditional generative adversarial networks (MLP cGAN) exhibit the best overall performance for most of the considered metrics. This work highlights the opportunities to employ synthetic data generation in the field of clinical pharmacology for augmentation and sharing of proprietary data across institutions.",
+      "authors": [
+        "Jiang Y",
+        "García-Durán A",
+        "Losada IB",
+        "Girard P",
+        "Terranova N"
+      ],
+      "date": "2024-08-27",
+      "doi": "10.1007/s10928-024-09935-6",
+      "publication_type": "Journal Article",
+      "source_ids": [
+        "MED:39192091"
+      ],
+      "sources": [
+        "Europe PMC"
+      ],
+      "title": "Generative models for synthetic data generation: application to pharmacokinetic/pharmacodynamic data.",
+      "url": "https://europepmc.org/article/MED/39192091",
+      "venue": "Journal of pharmacokinetics and pharmacodynamics"
+    },
+    {
+      "abstract": "Background Valproic acid (VPA) is a commonly used broad-spectrum antiepileptic drug. For elderly epileptic patients, VPA plasma concentrations have a considerable variation. We aim to establish a prediction model via a combination of machine learning and population pharmacokinetics (PPK) for VPA plasma concentration. Methods A retrospective study was performed incorporating 43 variables, including PPK parameters. Recursive Feature Elimination with Cross-Validation was used for feature selection. Multiple algorithms were employed for ensemble model, and the model was interpreted by Shapley Additive exPlanations. Results The inclusion of PPK parameters significantly enhances the performance of individual algorithm model. The composition of categorical boosting, light gradient boosting machine, and random forest (7:2:1) with the highest R 2 (0.74) was determined as the ensemble model. The model included 11 variables after feature selection, of which the predictive performance was comparable to the model that incorporated all variables. Conclusions Our model was specifically tailored for elderly epileptic patients, providing an efficient and cost-effective approach to predict VPA plasma concentration. The model combined classical PPK with machine learning, and underwent optimization through feature selection and algorithm integration. Our model can serve as a fundamental tool for clinicians in determining VPA plasma concentration and individualized dosing regimens accordingly.",
+      "authors": [
+        "Ma P",
+        "Shang S",
+        "Huang Y",
+        "Liu R",
+        "Yu H",
+        "Zhou F",
+        "Yu M",
+        "Xiao Q",
+        "Zhang Y",
+        "Ding Q",
+        "Nie Y",
+        "Wang Z",
+        "Chen Y",
+        "Yu A",
+        "Shi Q"
+      ],
+      "date": "2024-08-10",
+      "doi": "10.1016/j.ejps.2024.106876",
+      "publication_type": "Journal Article",
+      "source_ids": [
+        "MED:39128815"
+      ],
+      "sources": [
+        "Europe PMC"
+      ],
+      "title": "Joint use of population pharmacokinetics and machine learning for prediction of valproic acid plasma concentration in elderly epileptic patients.",
+      "url": "https://europepmc.org/article/MED/39128815",
+      "venue": "European journal of pharmaceutical sciences : official journal of the European Federation for Pharmaceutical Sciences"
+    },
+    {
+      "abstract": "Abstract This study investigates the potential of AI generative models in pharmacometrics, focusing on developing a two-compartment population pharmacokinetic (PK) model using data from Hosseini et al. (2018). Artificial Intelligence (AI) generative models assist non-professional programmers in learning programming languages, techniques, and skills relevant to PK modelling. To evaluate free AI generative models like ChatGPT 3.5 (ChatGPT), Microsoft Copilot v4.0 (Copilot), and Bard v4.0 (Gemini), PK models were constructed in R Studio, addressing essential tasks in pharmacometrics and clinical pharmacology, including model descriptions, necessary inputs, results, and code generation, focusing on reproducibility. ChatGPT and Copilot outperformed Gemini, demonstrating strong foundational knowledge, advanced concepts, and practical skills, including PK code structure and syntax. Validation showed high accuracy in estimated and simulated plots, with negligible differences in Cl and Q (6.89 ± 0.2 and 45.5 ± 17.4 [reference] vs. 7.02 ± 0.78 and 50.55 ± 0.5 [AI models]), and volumes Vc and Vp (49.15 ± 3.8 and 34.61 ± 5.2 [reference] vs. 49.86 ± 1.43 and 33.14 ± 1.33 [AI models]). Metrics results showed AFE, AAFE, and MPE values of 0.99, 1.14, and -1.85, respectively. AI generative models can accurately retrieve PK parameters from literature, develop population PK models in R, and create interactive Shiny applications for result visualization. However, recognizing the limitations and challenges of AI generative models, including accuracy, reliability, transparency, and reproducibility of AI-generated data and code, is crucial.",
+      "authors": [
+        "Herrero SS",
+        "Calvet L"
+      ],
+      "date": "2024-07-31",
+      "doi": "10.21203/rs.3.rs-4693613/v1",
+      "publication_type": "Preprint",
+      "source_ids": [
+        "PPR:PPR889665"
+      ],
+      "sources": [
+        "Europe PMC"
+      ],
+      "title": "Generative Artificial Intelligence Models inPharmacokinetics: A Study on aTwo-Compartment Population Model",
+      "url": "https://europepmc.org/article/PPR/PPR889665",
+      "venue": ""
+    },
+    {
+      "abstract": "Introduction Isoniazid is a first-line antituberculosis agent with high variability, which would profit from individualized dosing. Concentrations of isoniazid at 2 h (C 2h ), as an indicator of safety and efficacy, are important for optimizing therapy. Objective The objective of this study was to establish machine learning (ML) models to predict the C 2h , that can be used for establishing an individualized dosing regimen in clinical practice. Methods Published population pharmacokinetic (PopPK) models for adults were searched based on PubMed and ultimately four reliable models were selected for simulating individual C 2h datasets under different conditions (demographics, genotype, ethnicity, etc.). Machine learning models were trained on simulated C 2h obtained from the four PopPK models. Five different algorithms were used for ML model building to predict C 2h . Real-world data were used for predictive performance evaluations. Virtual trials were used to compare ML-optimized doses with PopPK model-optimized doses. Results Categorical boosting (CatBoost) exhibited the highest prediction ability. Target C 2h can be predicted using the ML model combined with the dosing regimen and three covariates (N-acetyltransferase 2 [NAT2] genotypes, weight and race [Asians and Africans]). Real-world data validation results showed that the ML model can achieve an overall prediction accuracy of 93.4%. Using the final ML model, the mean absolute prediction error value decreased by 45.7% relative to the average of PopPK models. Using the ML-optimized dosing regimen, the probability of target attainment increased by 43.7% relative to the PopPK model-optimized dosing regimens. Conclusion Machine learning models were developed with great predictive performance, which can be used to determine the individualized initial dose of isoniazid in adult patients.",
+      "authors": [
+        "Tang BH",
+        "Zhang XF",
+        "Fu SM",
+        "Yao BF",
+        "Zhang W",
+        "Wu YE",
+        "Zheng Y",
+        "Zhou Y",
+        "van den Anker J",
+        "Huang HR",
+        "Hao GX",
+        "Zhao W"
+      ],
+      "date": "2024-07-11",
+      "doi": "10.1007/s40262-024-01400-4",
+      "publication_type": "Research Support, Non-U.S. Gov't, Journal Article",
+      "source_ids": [
+        "MED:38990504"
+      ],
+      "sources": [
+        "Europe PMC"
+      ],
+      "title": "Machine Learning Approach in Dosage Individualization of Isoniazid for Tuberculosis.",
+      "url": "https://europepmc.org/article/MED/38990504",
+      "venue": "Clinical pharmacokinetics"
+    },
+    {
+      "abstract": "Chronic kidney disease mineral bone disorder (CKD-MBD) is a complex clinical syndrome responsible for the accelerated cardiovascular mortality seen in individuals afflicted with CKD. Current approaches to therapy have failed to improve clinical outcomes adequately, likely due to targeting surrogate biochemical parameters as articulated by the guideline developer, Kidney Disease: Improving Global Outcomes (KDIGO). We hypothesized that using a Systems Biology Approach combining machine learning with mathematical modeling, we could test a novel approach to therapy targeting the abnormal movement of mineral out of bone and into soft tissue that is characteristic of CKD-MBD. The mathematical model describes the movement of calcium and phosphate between body compartments in response to standard therapeutic agents. The machine-learning technique we applied is reinforcement learning (RL). We compared calcium, phosphate, parathyroid hormone (PTH), and mineral movement out of bone and into soft tissue under four scenarios: standard approach (KDIGO), achievement of KDIGO guidelines using RL (RLKDIGO), targeting abnormal mineral flux (RLFLUX), and combining achievement of KDIGO guidelines with minimization of abnormal mineral flux (RLKDIGOFLUX). We demonstrate through simulations that explicitly targeting abnormal mineral flux significantly decreases abnormal mineral movement compared with standard approach while achieving acceptable biochemical outcomes. These investigations highlight the limitations of current therapeutic targets, primarily secondary hyperparathyroidism, and emphasize the central role of deranged phosphate homeostasis in the genesis of the CKD-MBD syndrome. NEW & NOTEWORTHY Artificial intelligence is a powerful tool for exploration of complex processes but application to clinical syndromes is challenging. Using a mathematical model describing the movement of calcium and phosphate between body compartments combined with machine learning, we show the feasibility of testing alternative goals of therapy for Chronic Kidney Disease Mineral Bone Disorder while maintaining acceptable biochemical outcomes. These simulations demonstrate the potential for using this platform to generate and test hypotheses in silico rapidly, inexpensively, and safely.",
+      "authors": [
+        "Gaweda A",
+        "Brier M",
+        "Lederer E"
+      ],
+      "date": "2024-07-04",
+      "doi": "10.1152/ajprenal.00050.2024",
+      "publication_type": "research-article, Research Support, U.S. Gov't, Non-P.H.S., Journal Article",
+      "source_ids": [
+        "MED:38961848"
+      ],
+      "sources": [
+        "Europe PMC"
+      ],
+      "title": "Leveraging quantitative systems pharmacology and artificial intelligence to advance treatment of chronic kidney disease mineral bone disorder.",
+      "url": "https://europepmc.org/article/MED/38961848",
+      "venue": "American journal of physiology. Renal physiology"
+    },
+    {
+      "abstract": "Forward addition/backward elimination (FABE) has been the standard for population pharmacokinetic model selection (PPK) since NONMEM® was introduced. We investigated five machine learning (ML) algorithms (Genetic algorithm [GA], Gaussian process [GP], random forest [RF], gradient boosted random tree [GBRT], and particle swarm optimization [PSO]) as alternatives to FABE. These algorithms were applied to PPK model selection with a focus on comparing the efficiency and robustness of each of them. All machine learning algorithms included the combination of ML algorithms with a local downhill search. The local downhill search consisted of systematically changing one or two \"features\" at a time (a one-bit or a two-bit local search), alternating with the ML methods. An exhaustive search (all possible combinations of model features, N = 1,572,864 models) was the gold standard for robustness, and the number of models examined leading prior to identification of the final model was the metric for efficiency.All algorithms identified the optimal model when combined with the two-bit local downhill search. GA, RF, GBRT, and GP identified the optimal model with only a one-bit local search. PSO required the two-bit local downhill search. In our analysis, GP was the most efficient algorithm as measured by the number of models examined prior to finding the optimal (495 models), and PSO exhibited the least efficiency, requiring 1710 unique models before finding the best solution. Additionally, GP was also the algorithm that needed the longest elapsed time of 2975.6 min, in comparison with GA, which only required 321.8 min.",
+      "authors": [
+        "Li X",
+        "Sale M",
+        "Nieforth K",
+        "Craig J",
+        "Wang F",
+        "Solit D",
+        "Feng K",
+        "Hu M",
+        "Bies R",
+        "Zhao L"
+      ],
+      "date": "2024-06-28",
+      "doi": "10.1007/s10928-024-09932-9",
+      "publication_type": "Comparative Study, Research Support, U.S. Gov't, P.H.S., research-article, Journal Article",
+      "source_ids": [
+        "MED:38941056"
+      ],
+      "sources": [
+        "Europe PMC"
+      ],
+      "title": "pyDarwin machine learning algorithms application and comparison in nonlinear mixed-effect model selection and optimization.",
+      "url": "https://europepmc.org/article/MED/38941056",
+      "venue": "Journal of pharmacokinetics and pharmacodynamics"
+    },
+    {
+      "abstract": "Background Accurate prediction of the optimal dose for β-lactam antibiotics in neonatal sepsis is challenging. We aimed to evaluate whether a reliable clinical decision support system (CDSS) based on machine learning (ML) can assist clinicians in making optimal dose selections. Methods Five β-lactam antibiotics (amoxicillin, ceftazidime, cefotaxime, meropenem and latamoxef), commonly used to treat neonatal sepsis, were selected. The CDSS was constructed by incorporating the drug, patient, dosage, pharmacodynamic, and microbiological factors. The CatBoost ML algorithm was used to build the CDSS. Real-world studies were used to evaluate the CDSS performance. Virtual trials were used to compare the CDSS-optimized doses with guideline-recommended doses. Findings For a specific drug, by entering the patient characteristics and pharmacodynamic (PD) target (50%/70%/100% fraction of time that the free drug concentration is above the minimal inhibitory concentration [fT > MIC]), the CDSS can determine whether the planned dosing regimen will achieve the PD target and suggest an optimal dose. The prediction accuracy of all five drugs was >80.0% in the real-world validation. Compared with the PopPK model, the overall accuracy, precision, recall, and F1-Score improved by 10.7%, 22.1%, 64.2%, and 43.1%, respectively. Using the CDSS-optimized doses, the average probability of target concentration attainment increased by 58.2% compared to the guideline-recommended doses. Interpretation An ML-based CDSS was successfully constructed to assist clinicians in selecting optimal β-lactam antibiotic doses. Funding This work was supported by the National Natural Science Foundation of China; Distinguished Young and Middle-aged Scholar of Shandong University; National Key Research and Development Program of China.",
+      "authors": [
+        "Tang BH",
+        "Yao BF",
+        "Zhang W",
+        "Zhang XF",
+        "Fu SM",
+        "Hao GX",
+        "Zhou Y",
+        "Sun DQ",
+        "Liu G",
+        "van den Anker J",
+        "Wu YE",
+        "Zheng Y",
+        "Zhao W"
+      ],
+      "date": "2024-06-24",
+      "doi": "10.1016/j.ebiom.2024.105221",
+      "publication_type": "research-article, Journal Article",
+      "source_ids": [
+        "MED:38917512"
+      ],
+      "sources": [
+        "Europe PMC"
+      ],
+      "title": "Optimal use of β-lactams in neonates: machine learning-based clinical decision support system.",
+      "url": "https://europepmc.org/article/MED/38917512",
+      "venue": "EBioMedicine"
+    },
+    {
+      "abstract": "We address the problem of model misspecification in population pharmacokinetics (PopPK), by modeling residual unexplained variability (RUV) by machine learning (ML) methods in a postprocessing step after conventional model building. The practical purpose of the method is the generation of realistic virtual patient profiles and the quantification of the extent of model misspecification, by introducing an appropriate metric, to be used as an additional diagnostic of model quality. The proposed methodology consists of the following steps: After developing a PopPK model, the individual residual errors IRES = DV-IPRED, are computed, where DV are the observations and IPRED the individual predictions and are modeled by ML to obtain IRES ML . Correction of the IPREDs can then be carried out as DV ML = IPRED + IRES ML . The methodology was tested in a PK study of ropinirole, for which a PopPK model was developed while a second deliberately misspecified model was also considered. Various supervised ML algorithms were tested, among which Random Forest gave the best results. The ML model was able to correct individual predictions as inspected in diagnostic plots and most importantly it simulated realistic profiles that resembled the real data and canceled out the artifacts introduced by the elevated RUV, even in the case of the heavily misspecified model. Furthermore, a metric to quantify the extent of model misspecification was introduced based on the R 2 between IRES and IRES ML , following the rationale that the greater the extent of variability explained by the ML model, the higher the degree of model misspecification present in the original model.",
+      "authors": [
+        "Kaikousidis C",
+        "Bies RR",
+        "Dokoumetzidis A"
+      ],
+      "date": "2024-06-14",
+      "doi": "10.1002/psp4.13182",
+      "publication_type": "research-article, Journal Article",
+      "source_ids": [
+        "MED:38877660"
+      ],
+      "sources": [
+        "Europe PMC"
+      ],
+      "title": "Simulating realistic patient profiles from pharmacokinetic models by a machine learning postprocessing correction of residual variability.",
+      "url": "https://europepmc.org/article/MED/38877660",
+      "venue": "CPT: pharmacometrics & systems pharmacology"
+    },
+    {
+      "abstract": "Glioblastoma is currently associated to a dismal prognosis despite intensive treatment involving maximal-safe surgery, radiotherapy and temozolomide (TMZ)-based chemotherapy. Disease progression or relapse is often due to initial or acquired resistance to temozolomide, which may be mediated by the over-expression of the repair enzyme MGMT. To design TMZ-based drug combinations circumventing the initial resistance of MGMT-overexpressing cells, a quantitative systems pharmacology (QSP) model representing TMZ cellular pharmacokinetics-pharmacodynamics and their connection to the most altered pathways in GBM was developed. This digital network representation of TMZ cellular pharmacology successfully integrates, in a mechanistic fashion, multi-type time- and dose-resolved datasets, available in control or MGMT-overexpressing cells. In silico target inhibition screening identified an optimal antitumor strategy consisting in priming cancer cells with inhibitors of the base excision repair and of the homologous recombination pathway prior to TMZ exposure. This drug combination was validated in dedicated experiments, thus allowing to re-sensitize cells which were initially resistant to TMZ. Using machine learning, functional signatures of response to such optimal multiagent therapy were derived to assist decision making about administering it to other cancer cell lines or patients. The developed framework can be extended to account for additional patientspecific altered pathways and may be translated towards the clinics by representing the tumor micro-environment and drug whole-body pharmacokinetics. Overall, we successfully demonstrated the relevance of combined QSP and machine learning to design multi-agent pharmacotherapies circumventing initial tumor resistance. One Sentence Summary An integrated in vitro - in silico approach allowed to design optimal drug combinations re-sensitizing temozolomide-resistant glioblastoma cells.",
+      "authors": [
+        "Corridore S",
+        "Verreault M",
+        "Martin H",
+        "Delobel T",
+        "Carrère C",
+        "Idbaih A",
+        "Ballesta A"
+      ],
+      "date": "2024-06-03",
+      "doi": "10.1101/2024.05.31.596811",
+      "publication_type": "Preprint",
+      "source_ids": [
+        "PPR:PPR861003"
+      ],
+      "sources": [
+        "Europe PMC"
+      ],
+      "title": "Circumventing glioblastoma resistance to temozolomide through optimal drug combinations designed by quantitative systems pharmacology and machine learning",
+      "url": "https://europepmc.org/article/PPR/PPR861003",
+      "venue": ""
+    },
+    {
+      "abstract": "Stepwise covariate modeling (SCM) has a high computational burden and can select the wrong covariates. Machine learning (ML) has been proposed as a screening tool to improve the efficiency of covariate selection, but little is known about how to apply ML on actual clinical data. First, we simulated datasets based on clinical data to compare the performance of various ML and traditional pharmacometrics (PMX) techniques with and without accounting for highly-correlated covariates. This simulation step identified the ML algorithm and the number of top covariates to select when using the actual clinical data. A previously developed desipramine population-pharmacokinetic model was used to simulate virtual subjects. Fifteen covariates were considered with four having an effect included. Based on the F1 score (an accuracy measure), ridge regression was the most accurate ML technique on 200 simulated datasets (F1 score = 0.475 ± 0.231), a performance which almost doubled when highly-correlated covariates were accounted for (F1 score = 0.860 ± 0.158). These performances were better than forwards selection with SCM (F1 score = 0.251 ± 0.274 and 0.499 ± 0.381 without/with correlations respectively). In terms of computational cost, ridge regression (0.42 ± 0.07 seconds/simulated dataset, 1 thread) was ~20,000 times faster than SCM (2.30 ± 2.29 hours, 15 threads). On the clinical dataset, prescreening with the selected ML algorithm reduced SCM runtime by 42.86% (from 1.75 to 1.00 days) and produced the same final model as SCM only. In conclusion, we have demonstrated that accounting for highly-correlated covariates improves ML prescreening accuracy. The choice of ML method and the proportion of important covariates (unknown a priori) can be guided by simulations.",
+      "authors": [
+        "Asiimwe IG",
+        "S'fiso Ndzamba B",
+        "Mouksassi S",
+        "Pillai GC",
+        "Lombard A",
+        "Lang J"
+      ],
+      "date": "2024-05-30",
+      "doi": "10.1208/s12248-024-00934-6",
+      "publication_type": "Research Support, Non-U.S. Gov't, Journal Article",
+      "source_ids": [
+        "MED:38816519"
+      ],
+      "sources": [
+        "Europe PMC"
+      ],
+      "title": "Machine-Learning Assisted Screening of Correlated Covariates: Application to Clinical Data of Desipramine.",
+      "url": "https://europepmc.org/article/MED/38816519",
+      "venue": "The AAPS journal"
+    },
+    {
+      "abstract": "Background Longitudinal data in health informatics studies often present challenges due to sparse observations from each subject, limiting the application of contemporary deep learning for prediction. This issue is particularly relevant in predicting birthweight, a crucial factor in identifying conditions such as macrosomia and large-for-gestational age (LGA). Previous approaches have relied on empirical formulas for estimated fetal weights (EFWs) from ultrasound measurements and mixed-effects models for interim predictions. Method The proposed novel supervised longitudinal learning procedure features a three-step approach. First, EFWs are generated using empirical formulas from ultrasound measurements. Second, nonlinear mixed-effects models are applied to create augmented sequences of EFWs, spanning daily gestational timepoints. This augmentation transforms sparse longitudinal data into a dense parallel sequence suitable for training recurrent neural networks (RNNs). A tailored RNN architecture is then devised to incorporate the augmented sequential EFWs along with non-sequential maternal characteristics. Results The RNNs are trained on augmented data to predict birthweights, which are further classified for macrosomia and LGA. Application of this supervised longitudinal learning procedure to the Successive Small-for-Gestational-Age Births study yields improved performance in classification metrics. Specifically, sensitivity, area under the receiver operation characteristic curve, and Youden's Index demonstrate enhanced results, indicating the effectiveness of the proposed approach in overcoming sparsity challenges in longitudinal health informatics data. Conclusions The integration of mixed-effects models for temporal data augmentation and RNNs on augmented sequences shows effective in accurately predicting birthweights, particularly in the context of identifying excessive fetal growth conditions.",
+      "authors": [
+        "Liu R",
+        "Yao Y",
+        "Zhang C",
+        "Zhang B"
+      ],
+      "date": "2024-05-27",
+      "doi": "10.1016/j.compbiomed.2024.108665",
+      "publication_type": "Journal Article",
+      "source_ids": [
+        "MED:38820775"
+      ],
+      "sources": [
+        "Europe PMC"
+      ],
+      "title": "An innovative supervised longitudinal learning procedure of recurrent neural networks with temporal data augmentation: Insights from predicting fetal macrosomia and large-for-gestational age.",
+      "url": "https://europepmc.org/article/MED/38820775",
+      "venue": "Computers in biology and medicine"
+    },
+    {
+      "abstract": "Serum creatinine in neonates follows complex dynamics due to maturation processes, most pronounced in the first few weeks of life. The development of a mechanism-based model describing complex dynamics requires high expertise in pharmacometric (PMX) modeling and substantial model development time. A recently published machine learning (ML) approach of low-dimensional neural ordinary differential equations (NODEs) is capable of modeling such data from newborns automatically. However, this efficient data-driven approach in itself does not result in a clinically interpretable model. In this work, an approach to deriving an interpretable model with reasonable PMX-type functions is presented. This \"translation\" was applied to derive a PMX model for serum creatinine in neonates considering maturation processes and covariates. The developed model was compared to a previously published mechanism-based PMX model whereas both models had similar mechanistic structures. The developed model was then utilized to simulate serum creatinine concentrations in the first few weeks of life considering different covariate values for gestational age and birth weight. The reference serum creatinine values derived from these simulations are consistent with observed serum creatinine values and previously published reference values. Thus, the presented NODE-based ML approach to model complex serum creatinine dynamics in newborns and derive interpretable, mathematical-statistical components similar to those in a conventional PMX model demonstrates a novel, viable approach to facilitate the modeling of complex dynamics in clinical settings and pediatric drug development.",
+      "authors": [
+        "Bräm DS",
+        "Koch G",
+        "Allegaert K",
+        "van den Anker J",
+        "Pfister M"
+      ],
+      "date": "2024-05-16",
+      "doi": "10.1002/jcph.2460",
+      "publication_type": "Research Support, Non-U.S. Gov't, Journal Article",
+      "source_ids": [
+        "MED:38752504"
+      ],
+      "sources": [
+        "Europe PMC"
+      ],
+      "title": "Applying Neural ODEs to Derive a Mechanism-Based Model for Characterizing Maturation-Related Serum Creatinine Dynamics in Preterm Newborns.",
+      "url": "https://europepmc.org/article/MED/38752504",
+      "venue": "Journal of clinical pharmacology"
+    },
+    {
+      "abstract": "Purpose To investigate the pharmacokinetic changes of linezolid in patients with hepatic impairment and to explore a method to predict linezolid exposure. Methods Patients with hepatic impairment who received linezolid were recruited. A population pharmacokinetic model (PPK) was then built using NONMEM software. And based on the final model, virtual patients with rich concentration values was constructed through Monte Carlo simulations (MCS), which were used to build machine learning (ML) models to predict linezolid exposure levels. Finally, we investigated the risk factors for thrombocytopenia in patients included. Results A PPK model with population typical values of 3.83 L/h and 34.1 L for clearance and volume of distribution was established, and the severe hepatic impairment was identified as a significant covariate of clearance. Then, we built a series of ML models to predict the area under 0 -24 h concentration-time curve (AUC 0-24 ) of linezolid based on virtual patients from MCS. The results showed that the Xgboost models showed the best predictive performance and were superior to the methods for estimating linezolid AUC 0-24 based on though concentration or daily dose. Finally, we found that baseline platelet count, linezolid AUC 0-24 , and combination with fluoroquinolones were independent risk factors for thrombocytopenia, and based on this, we proposed a method for calculating the toxicity threshold of linezolid. Conclusion In this study, we successfully constructed a PPK model for patients with hepatic impairment and used ML algorithm to estimate linezolid AUC 0-24 based on limited data. Finally, we provided a method to determine the toxicity threshold of linezolid.",
+      "authors": [
+        "Liao R",
+        "Chen L",
+        "Cheng X",
+        "Li H",
+        "Wang T",
+        "Dong Y",
+        "Dong H"
+      ],
+      "date": "2024-05-08",
+      "doi": "10.1007/s00228-024-03698-2",
+      "publication_type": "Journal Article",
+      "source_ids": [
+        "MED:38717625"
+      ],
+      "sources": [
+        "Europe PMC"
+      ],
+      "title": "Estimation of linezolid exposure in patients with hepatic impairment using machine learning based on a population pharmacokinetic model.",
+      "url": "https://europepmc.org/article/MED/38717625",
+      "venue": "European journal of clinical pharmacology"
+    },
+    {
+      "abstract": "Levothyroxine is one of the most prescribed drugs in the western world. Dosing is challenging due to high-interindividual differences in effective dosage and the narrow therapeutic window. Model-informed precision dosing (MIPD) using machine learning could assist general practitioners (GPs), but no such models exist for primary care. Furthermore, introduction of decision-support algorithms in healthcare is limited due to the substantial gap between developers and clinicians' perspectives. We report the development, validation, and a clinical simulation trial of the first MIPD application for primary care. Stable maintenance dosage of levothyroxine was the model target. The multiclass model generates predictions for individual patients, for different dosing classes. Random forest was trained and tested on a national primary care database (n = 19,004) with a final weighted AUC across dosing options of 0.71, even in subclinical hypothyroidism. TSH, fT4, weight, and age were most predictive. To assess the safety, feasibility, and clinical impact of MIPD for levothyroxine, we performed clinical simulation studies in GPs and compared MIPD to traditional prescription. Fifty-one GPs selected starting dosages for 20 primary hypothyroidism cases without and then with MIPD 2 weeks later. Overdosage and underdosage were defined as higher and lower than 12.5 μg relative to stable maintenance dosage. MIPD decreased overdosage in number (30.5 to 23.9%, P < 0.01) and magnitude (median 50 to 37.5 μg, P < 0.01) and increased optimal starting dosages (18.3 to 30.2%, P < 0.01). GPs considered lab results more often with MIPD and most would use the model frequently. This study demonstrates the clinical relevance, safety, and effectiveness of MIPD for levothyroxine in primary care.",
+      "authors": [
+        "Janssen Daalen JM",
+        "Doesburg D",
+        "Hunik L",
+        "Kessel R",
+        "Herngreen T",
+        "Knol D",
+        "Ruys T",
+        "van den Bemt BJF",
+        "Schers HJ"
+      ],
+      "date": "2024-05-06",
+      "doi": "10.1002/cpt.3293",
+      "publication_type": "Research Support, Non-U.S. Gov't, Validation Study, Journal Article",
+      "source_ids": [
+        "MED:38711388"
+      ],
+      "sources": [
+        "Europe PMC"
+      ],
+      "title": "Model-Informed Precision Dosing Using Machine Learning for Levothyroxine in General Practice: Development, Validation and Clinical Simulation Trial.",
+      "url": "https://europepmc.org/article/MED/38711388",
+      "venue": "Clinical pharmacology and therapeutics"
+    },
+    {
+      "abstract": "Computer models of the human ventricular cardiomyocyte action potential (AP) have reached a level of detail and maturity that has led to an increasing number of applications in the pharmaceutical sector. However, interfacing the models with experimental data can become a significant computational burden. To mitigate the computational burden, the present study introduces a neural network (NN) that emulates the AP for given maximum conductances of selected ion channels, pumps, and exchangers. Its applicability in pharmacological studies was tested on synthetic and experimental data. The NN emulator potentially enables massive speed-ups compared to regular simulations and the forward problem (find drugged AP for pharmacological parameters defined as scaling factors of control maximum conductances) on synthetic data could be solved with average root-mean-square errors (RMSE) of 0.47 mV in normal APs and of 14.5 mV in abnormal APs exhibiting early afterdepolarizations (72.5% of the emulated APs were alining with the abnormality, and the substantial majority of the remaining APs demonstrated pronounced proximity). This demonstrates not only very fast and mostly very accurate AP emulations but also the capability of accounting for discontinuities, a major advantage over existing emulation strategies. Furthermore, the inverse problem (find pharmacological parameters for control and drugged APs through optimization) on synthetic data could be solved with high accuracy shown by a maximum RMSE of 0.22 in the estimated pharmacological parameters. However, notable mismatches were observed between pharmacological parameters estimated from experimental data and distributions obtained from the Comprehensive in vitro Proarrhythmia Assay initiative. This reveals larger inaccuracies which can be attributed particularly to the fact that small tissue preparations were studied while the emulator was trained on single cardiomyocyte data. Overall, our study highlights the potential of NN emulators as powerful tool for an increased efficiency in future quantitative systems pharmacology studies.",
+      "authors": [
+        "Grandits T",
+        "Augustin CM",
+        "Haase G",
+        "Jost N",
+        "Mirams GR",
+        "Niederer SA",
+        "Plank G",
+        "Varró A",
+        "Virág L",
+        "Jung A"
+      ],
+      "date": "2024-04-10",
+      "doi": "10.7554/elife.91911",
+      "publication_type": "Research Support, Non-U.S. Gov't, research-article, Journal Article, Research Support, N.I.H., Extramural",
+      "source_ids": [
+        "MED:38598284"
+      ],
+      "sources": [
+        "Europe PMC"
+      ],
+      "title": "Neural network emulation of the human ventricular cardiomyocyte action potential for more efficient computations in pharmacological studies.",
+      "url": "https://europepmc.org/article/MED/38598284",
+      "venue": "eLife"
+    },
+    {
+      "abstract": "Daptomycin is a concentration-dependent lipopeptide antibiotic for which exposure/effect relationships have been shown. Machine learning (ML) algorithms, developed to predict the individual exposure to drugs, have shown very good performances in comparison to maximum a posteriori Bayesian estimation (MAP-BE). The aim of this work was to predict the area under the blood concentration curve (AUC) of daptomycin from two samples and a few covariates using XGBoost ML algorithm trained on Monte Carlo simulations. Five thousand one hundred fifty patients were simulated from two literature population pharmacokinetics models. Data from the first model were split into a training set (75%) and a testing set (25%). Four ML algorithms were built to learn AUC based on daptomycin blood concentration samples at pre-dose and 1 h post-dose. The XGBoost model (best ML algorithm) with the lowest root mean square error (RMSE) in a 10-fold cross-validation experiment was evaluated in both the test set and the simulations from the second population pharmacokinetic model (validation). The ML model based on the two concentrations, the differences between these concentrations, and five other covariates (sex, weight, daptomycin dose, creatinine clearance, and body temperature) yielded very good AUC estimation in the test (relative bias/RMSE = 0.43/7.69%) and validation sets (relative bias/RMSE = 4.61/6.63%). The XGBoost ML model developed allowed accurate estimation of daptomycin AUC using C0, C1h, and a few covariates and could be used for exposure estimation and dose adjustment. This ML approach can facilitate the conduct of future therapeutic drug monitoring (TDM) studies.",
+      "authors": [
+        "Codde C",
+        "Rivals F",
+        "Destere A",
+        "Fromage Y",
+        "Labriffe M",
+        "Marquet P",
+        "Benoist C",
+        "Ponthier L",
+        "Faucher J-F",
+        "Woillard J-B"
+      ],
+      "date": "2024-03-19",
+      "doi": "10.1128/aac.01415-23",
+      "publication_type": "Research Support, Non-U.S. Gov't, research-article, Journal Article",
+      "source_ids": [
+        "MED:38501807"
+      ],
+      "sources": [
+        "Europe PMC"
+      ],
+      "title": "A machine learning approach to predict daptomycin exposure from two concentrations based on Monte Carlo simulations.",
+      "url": "https://europepmc.org/article/MED/38501807",
+      "venue": "Antimicrobial agents and chemotherapy"
+    },
+    {
+      "abstract": "Background and objectives Ganciclovir (GCV) and valganciclovir (VGCV) show large interindividual pharmacokinetic variability, particularly in children. The objectives of this study were (1) to develop machine learning (ML) algorithms trained on simulated pharmacokinetics profiles obtained by Monte Carlo simulations to estimate the best ganciclovir or valganciclovir starting dose in children and (2) to compare its performances on real-world profiles to previously published equation derived from literature population pharmacokinetic (POPPK) models achieving about 20% of profiles within the target. Materials and methods The pharmacokinetic parameters of four literature POPPK models in addition to the World Health Organization (WHO) growth curve for children were used in the mrgsolve R package to simulate 10,800 pharmacokinetic profiles. ML algorithms were developed and benchmarked to predict the probability to reach the steady-state, area-under-the-curve target (AUC 0-24 within 40-60 mg × h/L) based on demographic characteristics only. The best ML algorithm was then used to calculate the starting dose maximizing the target attainment. Performances were evaluated for ML and literature formula in a test set and in an external set of 32 and 31 actual patients (GCV and VGCV, respectively). Results A combination of Xgboost, neural network, and random forest algorithms yielded the best performances and highest target attainment in the test set (36.8% for GCV and 35.3% for the VGCV). In actual patients, the best GCV ML starting dose yielded the highest target attainment rate (25.8%) and performed equally for VGCV with the Franck model formula (35.3% for both). Conclusion The ML algorithms exhibit good performances in comparison with previously validated models and should be evaluated prospectively.",
+      "authors": [
+        "Ponthier L",
+        "Autmizguine J",
+        "Franck B",
+        "Åsberg A",
+        "Ovetchkine P",
+        "Destere A",
+        "Marquet P",
+        "Labriffe M",
+        "Woillard JB"
+      ],
+      "date": "2024-03-16",
+      "doi": "10.1007/s40262-024-01362-7",
+      "publication_type": "Journal Article",
+      "source_ids": [
+        "MED:38492206"
+      ],
+      "sources": [
+        "Europe PMC"
+      ],
+      "title": "Optimization of Ganciclovir and Valganciclovir Starting Dose in Children by Machine Learning.",
+      "url": "https://europepmc.org/article/MED/38492206",
+      "venue": "Clinical pharmacokinetics"
+    },
+    {
+      "abstract": "Background Vancomycin pharmacokinetics are highly variable in patients with critical illnesses, and clinicians commonly use population pharmacokinetic (PPK) models based on a Bayesian approach to dose. However, these models are population-dependent, may only sometimes meet the needs of individual patients, and are only used by experienced clinicians as a reference for making treatment decisions. To assist real-world clinicians, we developed a deep learning-based decision-making system that predicts vancomycin therapeutic drug monitoring (TDM) levels in patients in intensive care unit. Objective This study aimed to establish joint multilayer perceptron (JointMLP), a new deep-learning model for predicting vancomycin TDM levels, and compare its performance with the PPK models, extreme gradient boosting (XGBoost), and TabNet. Methods We used a 977-case data set split into training and testing groups in a 9:1 ratio. We performed external validation of the model using 1429 cases from Kangwon National University Hospital and 2394 cases from the Medical Information Mart for Intensive Care-IV (MIMIC-IV). In addition, we performed 10-fold cross-validation on the internal training data set and calculated the 95% CIs using the metric. Finally, we evaluated the generalization ability of the JointMLP model using the MIMIC-IV data set. Results Our JointMLP model outperformed other models in predicting vancomycin TDM levels in internal and external data sets. Compared to PPK, the JointMLP model improved predictive power by up to 31% (mean absolute error [MAE] 6.68 vs 5.11) on the internal data set and 81% (MAE 11.87 vs 6.56) on the external data set. In addition, the JointMLP model significantly outperforms XGBoost and TabNet, with a 13% (MAE 5.75 vs 5.11) and 14% (MAE 5.85 vs 5.11) improvement in predictive accuracy on the inner data set, respectively. On both the internal and external data sets, our JointMLP model performed well compared to XGBoost and TabNet, achieving prediction accuracy improvements of 34% and 14%, respectively. Additionally, our JointMLP model showed higher robustness to outlier data than the other models, as evidenced by its higher root mean squared error performance across all data sets. The mean errors and variances of the JointMLP model were close to zero and smaller than those of the PPK model in internal and external data sets. Conclusions Our JointMLP approach can help optimize treatment outcomes in patients with critical illnesses in an intensive care unit setting, reducing side effects associated with suboptimal vancomycin administration. These include increased risk of bacterial resistance, extended hospital stays, and increased health care costs. In addition, the superior performance of our model compared to existing models highlights its potential to help real-world clinicians.",
+      "authors": [
+        "Kim D",
+        "Choi HS",
+        "Lee D",
+        "Kim M",
+        "Kim Y",
+        "Han SS",
+        "Heo Y",
+        "Park JH",
+        "Park J"
+      ],
+      "date": "2024-03-08",
+      "doi": "10.2196/45202",
+      "publication_type": "research-article, Journal Article",
+      "source_ids": [
+        "MED:38152042"
+      ],
+      "sources": [
+        "Europe PMC"
+      ],
+      "title": "A Deep Learning-Based Approach for Prediction of Vancomycin Treatment Monitoring: Retrospective Study Among Patients With Critical Illness.",
+      "url": "https://europepmc.org/article/MED/38152042",
+      "venue": "JMIR formative research"
+    },
+    {
+      "abstract": "In rare diseases, such as hemophilia A, the development of accurate population pharmacokinetic (PK) models is often hindered by the limited availability of data. Most PK models are specific to a single recombinant factor VIII (rFVIII) concentrate or measurement assay, and are generally unsuited for answering counterfactual (\"what-if\") queries. Ideally, data from multiple hemophilia treatment centers are combined but this is generally difficult as patient data are kept private. In this work, we utilize causal inference techniques to produce a hybrid machine learning (ML) PK model that corrects for differences between rFVIII concentrates and measurement assays. Next, we augment this model with a generative model that can simulate realistic virtual patients as well as impute missing data. This model can be shared instead of actual patient data, resolving privacy issues. The hybrid ML-PK model was trained on chromogenic assay data of lonoctocog alfa and predictive performance was then evaluated on an external data set of patients who received octocog alfa with FVIII levels measured using the one-stage assay. The model presented higher accuracy compared with three previous PK models developed on data similar to the external data set (root mean squared error = 14.6 IU/dL vs. mean of 17.7 IU/dL). Finally, we show that the generative model can be used to accurately impute missing data (< 18% error). In conclusion, the proposed approach introduces interesting new possibilities for model development. In the context of rare disease, the introduction of generative models facilitates sharing of synthetic data, enabling the iterative improvement of population PK models.",
+      "authors": [
+        "Janssen A",
+        "Smalbil L",
+        "Bennis FC",
+        "Cnossen MH",
+        "Mathôt RAA"
+      ],
+      "date": "2024-02-19",
+      "doi": "10.1002/cpt.3203",
+      "publication_type": "Research Support, Non-U.S. Gov't, Journal Article",
+      "source_ids": [
+        "MED:38372445"
+      ],
+      "sources": [
+        "Europe PMC"
+      ],
+      "title": "A Generative and Causal Pharmacokinetic Model for Factor VIII in Hemophilia A: A Machine Learning Framework for Continuous Model Refinement.",
+      "url": "https://europepmc.org/article/MED/38372445",
+      "venue": "Clinical pharmacology and therapeutics"
+    },
+    {
+      "abstract": "The integration of pharmacokinetic-pharmacodynamic (PK-PD) modeling and simulations with artificial intelligence/machine learning algorithms is one of the most attractive areas of the pharmacometric research. These hybrid techniques are currently under investigation to perform several tasks, among which precision dosing. In this scenario, this paper presents and evaluates a new framework embedding PK-PD models into a reinforcement learning (RL) algorithm, Q-learning (QL), to personalize pharmacological treatment. Each patient is represented with a set of PK-PD parameters and has a personal QL agent which optimizes the individual treatment. In the training phase, leveraging PK-PD simulations, the QL agent assesses different actions, defined consistently with the clinical knowledge to consider only plausible dose-adjustments, in order to find the optimal rules. The proposed framework was evaluated to optimize the erdafitinib treatment in patients with metastatic urothelial carcinoma. This drug was approved by the US Food and Drug Administration (FDA) with a dose-adaptive protocol based on monitoring the levels of serum phosphate, which represent a biomarker of both treatment efficacy and toxicity. To evaluate the flexibility of the methodology, a heterogeneous virtual population of 141 patients was generated using an erdafitinib population PK (PopPK)-PD literature model. For each patient, treatment response was simulated by using both QL-optimized protocol and the clinical one. QL agents outperform the approved dose-adaptive rules, increasing more than 10% the efficacy and the safety of treatment at each end point. Results confirm the great potentialities of the integration of PopPK-PD models and RL algorithms to optimize precision dosing tasks.",
+      "authors": [
+        "De Carlo A",
+        "Tosca EM",
+        "Fantozzi M",
+        "Magni P"
+      ],
+      "date": "2024-02-09",
+      "doi": "10.1002/cpt.3176",
+      "publication_type": "Research Support, Non-U.S. Gov't, Journal Article",
+      "source_ids": [
+        "MED:38339803"
+      ],
+      "sources": [
+        "Europe PMC"
+      ],
+      "title": "Reinforcement Learning and PK-PD Models Integration to Personalize the Adaptive Dosing Protocol of Erdafitinib in Patients with Metastatic Urothelial Carcinoma.",
+      "url": "https://europepmc.org/article/MED/38339803",
+      "venue": "Clinical pharmacology and therapeutics"
+    },
+    {
+      "abstract": "Quantitative Systems Pharmacology (QSP) models are increasingly being applied for target discovery and dose selection in immuno-oncology (IO). Typical application involves virtual trial, a simulation of a virtual population of hundreds of model instances with model inputs reflecting individual variability. While the structure of the model and initial parameterisation are based on literature describing the underlying biology, calibration of the virtual population by existing clinical data is frequently required to create tumour and patient population specific model instances. Since comparison of a virtual trial with clinical output requires hundreds of large-scale, non-linear model evaluations, the inference of a virtual population is computationally expensive, frequently becoming a bottleneck. Here, we present novel approach to virtual population inference in IO using emulation of the QSP model and an objective function based on Kolmogorov-Smirnov statistics to maximise congruence of simulated and observed clinical tumour size distributions. We sample the parameter space of a QSP IO model to collect a set of tumour growth time profiles. We evaluate performance of several machine learning approaches in interpolating these time profiles and create a surrogate model, which computes tumor growth profiles faster than the original model and allows examination of tens of millions of virtual patients. We use the surrogate model to infer a virtual population maximising congruence with the waterfall plot of a pembrolizumab clinical trial. We believe that our approach is applicable not only in QSP IO, but also in other applications where virtual populations need to be inferred for computationally expensive mechanistic models.",
+      "authors": [
+        "Pawłowski T",
+        "Bokota G",
+        "Lazarou G",
+        "Kierzek AM",
+        "Sroka J"
+      ],
+      "date": "2024-01-19",
+      "doi": "10.1016/j.ymeth.2023.12.006",
+      "publication_type": "Journal Article",
+      "source_ids": [
+        "MED:38246229"
+      ],
+      "sources": [
+        "Europe PMC"
+      ],
+      "title": "Emulation of Quantitative Systems Pharmacology models to accelerate virtual population inference in immuno-oncology.",
+      "url": "https://europepmc.org/article/MED/38246229",
+      "venue": "Methods (San Diego, Calif.)"
     }
   ],
   "query_signature": "99c968c60adf51ea1aee6d9dd550c16617e33f3fec561936df509fd0d1063bcc",
   "schema_version": 1,
-  "through": "2026-12-29"
+  "through": "2027-01-02"
 }
